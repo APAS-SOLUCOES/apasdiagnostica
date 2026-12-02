@@ -52,7 +52,7 @@
         },
         "2": {
           "titulo": "Compromisso com limites verificáveis",
-          "leitura": "A primeira posição da Dominância presente indica acesso frequente à assertividade, sem intensidade elevada. Ao negociar um prazo, há condição de defender uma entrega viável e buscar definição.",
+          "leitura": "A assertividade pode ajudar a buscar uma decisão sem recorrer a uma cobrança impositiva. Ao negociar um prazo, há condição de defender uma entrega viável e buscar definição.",
           "atencao": "O impulso de resolver pode antecipar o compromisso à verificação de capacidade.",
           "acao": "Exija uma checagem de recursos antes da confirmação e acompanhe por 30 dias a consistência dos prazos assumidos.",
           "status": "rascunho"
@@ -66,7 +66,7 @@
         },
         "4": {
           "titulo": "Autonomia para ordenar demandas",
-          "leitura": "O primeiro lugar com intensidade presente oferece iniciativa sem tornar necessária uma condução impositiva. Quando a prioridade muda, a resposta pode incluir uma proposta de sequência para as entregas.",
+          "leitura": "A iniciativa pode aparecer na organização do trabalho, com espaço para ouvir alternativas. Quando a prioridade muda, a resposta pode incluir uma proposta de sequência para as entregas.",
           "atencao": "A reorganização rápida pode desconsiderar compromissos já assumidos com outras áreas.",
           "acao": "Delegue a revisão da sequência com consulta às áreas afetadas e confira em 30 dias se as dependências foram preservadas.",
           "status": "rascunho"
@@ -101,7 +101,7 @@
         },
         "4": {
           "titulo": "Defesa de condições com escuta",
-          "leitura": "A posição principal da Dominância marcante sustenta firmeza na defesa de condições de trabalho. Em negociação entre áreas, pode haver insistência em uma solução considerada necessária para avançar.",
+          "leitura": "A defesa das condições de trabalho conta com firmeza acentuada e disposição para insistir num encaminhamento. Em negociação entre áreas, pode haver insistência em uma solução considerada necessária para avançar.",
           "atencao": "A sustentação da proposta pode reduzir a exploração de alternativas igualmente viáveis.",
           "acao": "Oriente a comparação de duas alternativas antes de fechar o acordo e avalie em 30 dias a estabilidade dos compromissos negociados.",
           "status": "rascunho"
@@ -122,7 +122,7 @@
         },
         "2": {
           "titulo": "Firmeza com margem de composição",
-          "leitura": "A primeira posição com intensidade muito marcante favorece defesa persistente das próprias condições. Em uma negociação de recursos, a condução pode buscar uma definição rápida e pouco flexível.",
+          "leitura": "Defender as próprias condições é uma resposta enfática diante de exigências que dificultam a execução. Em uma negociação de recursos, a condução pode buscar uma definição rápida e pouco flexível.",
           "atencao": "A insistência pode produzir concessões frágeis que não se sustentam na execução.",
           "acao": "Peça uma alternativa apresentada pela outra área antes de autorizar o fechamento e acompanhe os acordos por 30 dias.",
           "status": "rascunho"
@@ -171,7 +171,7 @@
         },
         "4": {
           "titulo": "Conflito sem concentração de autoridade",
-          "leitura": "A intensidade dominante na posição principal favorece sustentação intensa da própria direção. Em conflito sobre responsabilidades, pode haver tentativa de resolver a divergência concentrando a decisão.",
+          "leitura": "A necessidade de sustentar o próprio rumo se manifesta com grande força em desacordos sobre o trabalho. Em conflito sobre responsabilidades, pode haver tentativa de resolver a divergência concentrando a decisão.",
           "atencao": "Encerrar o conflito por autoridade pode ocultar responsabilidades mal definidas.",
           "acao": "Estabeleça mediação e registre responsabilidades antes de autorizar a solução. Em 30 dias, observe reincidência e liberdade para discordar.",
           "status": "rascunho"
@@ -185,14 +185,14 @@
       "variants": {
         "1": {
           "titulo": "Suporte inicial para recusar excessos",
-          "leitura": "A Dominância quase ausente em segundo lugar oferece pouco impulso para imposição direta de limites, apesar da posição relativa. Ao negociar uma demanda adicional, pode haver aceitação antes de explicitar a capacidade disponível.",
+          "leitura": "A afirmação direta de limites pode depender de apoio, com pouco impulso espontâneo para confrontar uma demanda. Ao negociar uma demanda adicional, pode haver aceitação antes de explicitar a capacidade disponível.",
           "atencao": "A falta de objeção pode ser tratada como confirmação de viabilidade.",
           "acao": "Prepare um roteiro de recusa com alternativa e acompanhe as primeiras negociações. Em 30 dias, observe a comunicação de restrições antes do aceite.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Decisão pequena com acompanhamento",
-          "leitura": "A segunda posição não torna intensa a Dominância quase ausente. Em uma tarefa delegada sem critérios, pode ser necessário apoio para escolher um encaminhamento e sustentá-lo.",
+          "leitura": "Escolher um rumo sem orientação pode exigir segurança adicional para assumir a decisão. Em uma tarefa delegada sem critérios, pode ser necessário apoio para escolher um encaminhamento e sustentá-lo.",
           "atencao": "Cobrar autonomia ampla sem preparação pode prolongar a busca de autorização.",
           "acao": "Ofereça duas opções de baixo risco e defina a margem de escolha. Avalie em 30 dias a redução da necessidade de confirmação.",
           "status": "rascunho"
@@ -227,7 +227,7 @@
         },
         "2": {
           "titulo": "Autonomia com referência acessível",
-          "leitura": "A intensidade discreta limita o impulso de condução da Dominância secundária. Ao receber uma delegação, pode haver preferência por confirmar o caminho antes de iniciar.",
+          "leitura": "Tomar a frente pode ser pouco espontâneo quando não há orientação clara sobre o caminho a seguir. Ao receber uma delegação, pode haver preferência por confirmar o caminho antes de iniciar.",
           "atencao": "Instruções abertas demais podem gerar consultas sucessivas sobre escolhas simples.",
           "acao": "Defina uma decisão autônoma e um canal de apoio sem aprovação prévia obrigatória. Acompanhe por 30 dias quais escolhas foram sustentadas.",
           "status": "rascunho"
@@ -262,7 +262,7 @@
         },
         "2": {
           "titulo": "Iniciativa progressiva na delegação",
-          "leitura": "A segunda posição com intensidade moderada-baixa não implica condução espontânea de situações abertas. Em uma entrega delegada, a iniciativa pode aumentar quando resultado e autoridade estão claros.",
+          "leitura": "Conduzir uma situação ainda sem definição pode ser menos espontâneo do que executar um pedido delimitado. Em uma entrega delegada, a iniciativa pode aumentar quando resultado e autoridade estão claros.",
           "atencao": "A ambiguidade da atribuição pode ser confundida com falta de disposição.",
           "acao": "Delegue uma escolha reversível com critério de sucesso e amplie o escopo após observar sua sustentação por 30 dias.",
           "status": "rascunho"
@@ -276,7 +276,7 @@
         },
         "4": {
           "titulo": "Negociação de responsabilidades com suporte",
-          "leitura": "A intensidade moderada-baixa da Dominância secundária permite posicionamento, mas pode requerer mobilização adicional. Em conflito sobre divisão de tarefas, a defesa do próprio escopo pode aparecer de forma indireta.",
+          "leitura": "Defender o próprio escopo pode exigir preparação para transformar uma ressalva em uma solicitação direta. Em conflito sobre divisão de tarefas, a defesa do próprio escopo pode aparecer de forma indireta.",
           "atencao": "Responsabilidades indefinidas podem permanecer acumuladas sem contestação clara.",
           "acao": "Ofereça um roteiro para explicitar atribuições e pedir um acordo registrado. Revise em 30 dias a distribuição efetiva do trabalho.",
           "status": "rascunho"
@@ -297,7 +297,7 @@
         },
         "2": {
           "titulo": "Negociação com escopo reconhecido",
-          "leitura": "A segunda posição e a intensidade equilibrada indicam assertividade acessível como apoio. Na negociação de prazo, há recurso para delimitar condições sem fazer da pressão a abordagem central.",
+          "leitura": "A assertividade pode ajudar a delimitar condições enquanto outras necessidades da interação são consideradas. Na negociação de prazo, há recurso para delimitar condições sem fazer da pressão a abordagem central.",
           "atencao": "Uma expectativa de enfrentamento constante pode exigir intensidade pouco compatível com esse recurso.",
           "acao": "Atribua uma negociação rotineira com limites claros e avalie em 30 dias a sustentação das condições pactuadas.",
           "status": "rascunho"
@@ -311,7 +311,7 @@
         },
         "4": {
           "titulo": "Priorização com autoridade delimitada",
-          "leitura": "A intensidade equilibrada da Dominância fornece suporte à tomada de posição sem comandar o conjunto. Quando a prioridade muda, pode ajudar a organizar a transição se a margem de decisão estiver definida.",
+          "leitura": "O posicionamento objetivo pode apoiar uma transição sem substituir a participação dos demais envolvidos. Quando a prioridade muda, pode ajudar a organizar a transição se a margem de decisão estiver definida.",
           "atencao": "A falta de autoridade explícita pode levar a encaminhamentos que dependem de validação posterior.",
           "acao": "Esclareça quais trocas podem ser decididas sem consulta e revise em 30 dias a necessidade de escalonamento.",
           "status": "rascunho"
@@ -346,7 +346,7 @@
         },
         "4": {
           "titulo": "Posicionamento em conflitos de execução",
-          "leitura": "A intensidade presente da Dominância secundária oferece firmeza para defender condições operacionais. Em conflito sobre responsabilidades, pode contribuir para explicitar limites e propor uma divisão viável.",
+          "leitura": "A firmeza está disponível para esclarecer responsabilidades e resguardar condições operacionais. Em conflito sobre responsabilidades, pode contribuir para explicitar limites e propor uma divisão viável.",
           "atencao": "A gestão pode deixar de delegar a conversa por presumir que só o recurso principal será utilizado.",
           "acao": "Delegue a discussão de uma responsabilidade com critérios de acordo e avalie em 30 dias a clareza da solução obtida.",
           "status": "rascunho"
@@ -367,7 +367,7 @@
         },
         "2": {
           "titulo": "Firmeza na negociação de capacidade",
-          "leitura": "A posição secundária não reduz a força marcante da Dominância. Ao negociar prazos, há recurso consistente para defender limites e exigir condições de execução.",
+          "leitura": "A firmeza para defender condições de execução é expressiva quando uma entrega encontra obstáculos. Ao negociar prazos, há recurso consistente para defender limites e exigir condições de execução.",
           "atencao": "Uma defesa rígida da capacidade pode encerrar prematuramente a busca de alternativas.",
           "acao": "Solicite uma opção de ajuste de escopo antes de recusar o prazo e acompanhe em 30 dias a viabilidade dos acordos.",
           "status": "rascunho"
@@ -381,7 +381,7 @@
         },
         "4": {
           "titulo": "Transição de prioridades com consulta",
-          "leitura": "A intensidade marcante do segundo recurso permite mobilizar mudanças com firmeza. Diante de nova prioridade, a atuação pode pressionar pela reorganização imediata das tarefas.",
+          "leitura": "A mobilização de mudanças conta com firmeza expressiva para cobrar um novo encaminhamento. Diante de nova prioridade, a atuação pode pressionar pela reorganização imediata das tarefas.",
           "atencao": "O impulso de avançar pode subestimar dependências do trabalho interrompido.",
           "acao": "Exija a identificação das entregas afetadas antes de liberar a transição e monitore em 30 dias os impactos não previstos.",
           "status": "rascunho"
@@ -430,14 +430,14 @@
       "variants": {
         "1": {
           "titulo": "Cobrança intensa com verificação de viabilidade",
-          "leitura": "A Dominância dominante em segundo lugar constitui um recurso de alta intensidade, mesmo sem ocupar a frente. Diante de atraso, pode ampliar fortemente a cobrança para assegurar uma definição.",
+          "leitura": "A busca de definição e controle participa intensamente da resposta a obstáculos no trabalho. Diante de atraso, pode ampliar fortemente a cobrança para assegurar uma definição.",
           "atencao": "A pressão excessiva pode produzir promessas defensivas em vez de estimativas confiáveis.",
           "acao": "Exija evidências de capacidade antes de aceitar a nova data e acompanhe por 30 dias a diferença entre compromisso e execução.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Negociação sem coerção",
-          "leitura": "A intensidade dominante da Dominância secundária dá grande força à defesa de interesses. Em uma negociação de escopo, pode haver insistência até obter adesão às condições propostas.",
+          "leitura": "A defesa de interesses recebe grande investimento e pode se traduzir em insistência por adesão. Em uma negociação de escopo, pode haver insistência até obter adesão às condições propostas.",
           "atencao": "A adesão obtida sem espaço real de recusa pode comprometer a cooperação posterior.",
           "acao": "Institua uma rodada de restrições sem contestação imediata e observe em 30 dias a sustentação espontânea dos acordos.",
           "status": "rascunho"
@@ -451,7 +451,7 @@
         },
         "4": {
           "titulo": "Conflito tratado além da autoridade",
-          "leitura": "A segunda posição com intensidade dominante mantém elevada força de confronto e controle. Em conflito sobre método, pode haver tentativa de encerrar a divergência por exigência de obediência.",
+          "leitura": "O confronto de métodos pode despertar forte necessidade de controle e de definição imediata. Em conflito sobre método, pode haver tentativa de encerrar a divergência por exigência de obediência.",
           "atencao": "A disputa pode deslocar a atenção do resultado para a preservação de autoridade.",
           "acao": "Dê feedback sobre a distinção entre discordância técnica e descumprimento de acordo e estabeleça mediação para impasses recorrentes. Observe em 30 dias a qualidade das soluções e a abertura para questionamentos.",
           "status": "rascunho"

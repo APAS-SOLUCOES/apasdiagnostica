@@ -17,7 +17,7 @@
         },
         "2": {
           "titulo": "Feedback com tempo de elaboração",
-          "leitura": "Na terceira posição, a Estabilidade quase ausente pode indicar reduzida disposição inicial para acompanhar o tempo de assimilação de orientações. Durante um feedback corretivo, a conversa pode mudar de tema antes de conferir como a orientação foi recebida.",
+          "leitura": "Acompanhar o tempo de assimilação de uma orientação pode exigir um esforço consciente de escuta. Durante um feedback corretivo, a conversa pode mudar de tema antes de conferir como a orientação foi recebida.",
           "atencao": "A rapidez da cobrança pode ser confundida com clareza e impedir a identificação de dúvidas.",
           "acao": "Apoie a preparação de uma conversa com pausas e ensaie uma pergunta de compreensão após cada orientação. Em 30 dias, verifique se os ajustes combinados foram entendidos sem sucessivas reformulações.",
           "status": "rascunho"
@@ -31,7 +31,7 @@
         },
         "4": {
           "titulo": "Escuta assistida no desacordo",
-          "leitura": "A terceira posição com Estabilidade quase ausente sugere pouca paciência inicial para acompanhar versões divergentes. Em um conflito sobre distribuição de tarefas, pode haver tentativa de encerrar a discussão antes de compreender as necessidades da equipe.",
+          "leitura": "Ouvir versões divergentes até o fim pode depender de apoio para sustentar a paciência. Em um conflito sobre distribuição de tarefas, pode haver tentativa de encerrar a discussão antes de compreender as necessidades da equipe.",
           "atencao": "Pressionar por conciliação rápida pode ocultar dificuldades que reaparecem na execução.",
           "acao": "Faça a mediação inicial e treine a reformulação do pedido de cada parte antes de propor soluções. Em 30 dias, observe se os acordos passaram a contemplar as dificuldades relatadas.",
           "status": "rascunho"
@@ -101,7 +101,7 @@
         },
         "4": {
           "titulo": "Disponibilidade para ouvir divergências",
-          "leitura": "A terceira posição da Estabilidade moderada-baixa sugere paciência acessível, porém sensível à duração dos desacordos. Num conflito de atendimento, pode haver escuta inicial seguida de pressa para encerrar a discussão.",
+          "leitura": "A paciência pode estar disponível no início de um desacordo e diminuir quando a conversa se prolonga. Num conflito de atendimento, pode haver escuta inicial seguida de pressa para encerrar a discussão.",
           "atencao": "O encerramento prematuro pode manter ressentimentos que prejudicam o apoio entre turnos.",
           "acao": "Ofereça suporte para delimitar a conversa e treine a confirmação das necessidades antes do acordo. Em 30 dias, observe se o apoio entre turnos se manteve após a mediação.",
           "status": "rascunho"
@@ -171,7 +171,7 @@
         },
         "4": {
           "titulo": "Conciliação sem ocultar diferenças",
-          "leitura": "A terceira posição com Estabilidade presente sugere disposição consistente para preservar cooperação em situações de tensão. Em um conflito sobre cobertura de ausências, pode haver esforço para acomodar necessidades e manter a convivência.",
+          "leitura": "Há disposição consistente para preservar a cooperação quando necessidades da equipe entram em tensão. Em um conflito sobre cobertura de ausências, pode haver esforço para acomodar necessidades e manter a convivência.",
           "atencao": "Evitar desconforto a qualquer custo pode distribuir concessões de forma desigual.",
           "acao": "Peça que as necessidades sejam ouvidas e cobre critérios explícitos para repartir a cobertura. Em 30 dias, observe se o acordo foi cumprido sem concentrar concessões nos mesmos integrantes.",
           "status": "rascunho"
@@ -206,7 +206,7 @@
         },
         "4": {
           "titulo": "Acolhimento que libera autonomia",
-          "leitura": "A terceira posição da Estabilidade marcante sugere elevada constância no suporte durante a adaptação de novos integrantes. Na integração de um colega, pode haver acompanhamento próximo e prolongado para evitar desconfortos da aprendizagem.",
+          "leitura": "A constância no suporte à aprendizagem é elevada e pode prolongar o acompanhamento de novos integrantes. Na integração de um colega, pode haver acompanhamento próximo e prolongado para evitar desconfortos da aprendizagem.",
           "atencao": "Proteger de toda dificuldade pode reduzir oportunidades de experimentar e aprender com segurança.",
           "acao": "Estabeleça tarefas de prática independente e dê feedback sobre a retirada gradual do suporte. Em 30 dias, confira se o colega passou a resolver situações usuais antes de solicitar ajuda.",
           "status": "rascunho"
@@ -227,7 +227,7 @@
         },
         "2": {
           "titulo": "Feedback dividido em etapas",
-          "leitura": "Na quarta posição, a Estabilidade quase ausente pode sinalizar pouca constância espontânea no acompanhamento de uma orientação. Num feedback de adaptação à função, pode haver expectativa de ajuste imediato após uma única conversa.",
+          "leitura": "Retomar uma orientação ao longo do tempo pode depender de lembretes e de encontros definidos. Num feedback de adaptação à função, pode haver expectativa de ajuste imediato após uma única conversa.",
           "atencao": "Cobrar assimilação instantânea pode aumentar insegurança e esconder necessidades de treino.",
           "acao": "Disponibilize apoio prático e ensaie a divisão da orientação em passos verificáveis. Em 30 dias, verifique se cada passo recebeu acompanhamento antes da exigência seguinte.",
           "status": "rascunho"
@@ -241,7 +241,7 @@
         },
         "4": {
           "titulo": "Tolerância assistida à tensão",
-          "leitura": "A quarta posição com Estabilidade quase ausente sugere baixa sustentação inicial de escuta paciente sob tensão. Num conflito sobre troca de turno, pode haver tentativa de resolver pela interrupção da conversa.",
+          "leitura": "Sustentar uma escuta paciente sob tensão pode exigir ajuda para não encerrar o diálogo cedo demais. Num conflito sobre troca de turno, pode haver tentativa de resolver pela interrupção da conversa.",
           "atencao": "A pressa em encerrar o atrito pode deixar necessidades de cobertura sem resposta.",
           "acao": "Ofereça mediação e pratique a escuta de uma solicitação completa antes de avaliar alternativas. Em 30 dias, observe se os envolvidos conseguiram explicitar necessidades sem interrupções recorrentes.",
           "status": "rascunho"
@@ -276,7 +276,7 @@
         },
         "4": {
           "titulo": "Integração além do primeiro dia",
-          "leitura": "A quarta posição da Estabilidade discreta pode favorecer ajuda eventual sem continuidade consolidada na integração. Na chegada de um colega, a disponibilidade inicial pode não se repetir durante as primeiras dificuldades práticas.",
+          "leitura": "A ajuda pode ser oferecida de forma eventual, sem que o acompanhamento se mantenha espontaneamente. Na chegada de um colega, a disponibilidade inicial pode não se repetir durante as primeiras dificuldades práticas.",
           "atencao": "A falta de retomadas pode ser percebida como ausência de apoio mesmo após uma recepção cordial.",
           "acao": "Ofereça um plano curto de acompanhamento e pratique a revisão de uma dificuldade por encontro. Em 30 dias, acompanhe se as dúvidas iniciais tiveram resolução e retorno confirmados.",
           "status": "rascunho"
@@ -325,28 +325,28 @@
       "variants": {
         "1": {
           "titulo": "Continuidade compatível com autonomia",
-          "leitura": "A Estabilidade equilibrada na quarta posição admite empate de intensidade e não implica ausência de constância. Ao delegar uma rotina de suporte, pode haver acompanhamento previsível sem necessidade de manter todas as decisões centralizadas.",
+          "leitura": "A constância pode apoiar uma rotina compartilhada em um conjunto de fatores com pesos próximos. Ao delegar uma rotina de suporte, pode haver acompanhamento previsível sem necessidade de manter todas as decisões centralizadas.",
           "atencao": "Usar apenas a posição para restringir responsabilidades pode desperdiçar capacidade de sustentar a equipe.",
           "acao": "Delegue a rotina com critérios de escalonamento e cobre a preservação dos retornos combinados. Em 30 dias, verifique se o suporte permaneceu regular com decisões distribuídas.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Pactuação paciente com fechamento",
-          "leitura": "Na quarta posição com intensidade equilibrada, a Estabilidade pode estar empatada com outros fatores e contribuir para negociações pacientes. Ao ajustar responsabilidades entre áreas, pode haver escuta das necessidades e disposição para estabelecer uma rotina viável.",
+          "leitura": "Com fatores de pesos próximos, a escuta paciente pode acompanhar a construção de compromissos viáveis. Ao ajustar responsabilidades entre áreas, pode haver escuta das necessidades e disposição para estabelecer uma rotina viável.",
           "atencao": "A busca de acomodação pode deixar indefinida a responsabilidade por concluir o acordo.",
           "acao": "Defina quem consolida a pactuação e solicite registro das condições de continuidade. Em 30 dias, observe se as responsabilidades acordadas se traduziram em colaboração regular.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Adaptação com referências preservadas",
-          "leitura": "A Estabilidade equilibrada no quarto lugar permite empate de intensidade, preservando recursos para organizar transições. Na mudança de prioridade, pode haver aceitação do novo direcionamento quando as referências de continuidade ficam claras.",
+          "leitura": "A organização da transição pode conciliar continuidade e abertura a um novo rumo, com fatores de pesos próximos. Na mudança de prioridade, pode haver aceitação do novo direcionamento quando as referências de continuidade ficam claras.",
           "atencao": "Tomar pedidos de previsibilidade como oposição pode levar a mudanças com preparação insuficiente.",
           "acao": "Explique os motivos da troca e cobre um plano enxuto para preservar apoios essenciais. Em 30 dias, acompanhe se a equipe adotou a nova direção sem perder as referências de suporte.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Integração gradual com independência",
-          "leitura": "Com intensidade equilibrada e quarta posição, a Estabilidade pode compartilhar intensidade com outros fatores sem perder capacidade de apoio constante. Na integração de um colega, pode haver paciência para acompanhar a aprendizagem e ajustar a frequência de ajuda.",
+          "leitura": "Fatores com pesos próximos permitem recorrer ao suporte continuado junto de outras respostas às necessidades da equipe. Na integração de um colega, pode haver paciência para acompanhar a aprendizagem e ajustar a frequência de ajuda.",
           "atencao": "Subestimar essa disponibilidade pela classificação relativa pode reduzir o suporte oferecido na adaptação.",
           "acao": "Atribua o acompanhamento com momentos de revisão e peça feedback sobre a autonomia adquirida. Em 30 dias, confira se a ajuda diminuiu conforme aumentou a segurança nas atividades usuais.",
           "status": "rascunho"

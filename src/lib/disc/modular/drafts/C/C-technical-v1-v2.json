@@ -417,7 +417,7 @@
         },
         "2": {
           "titulo": "Comparação mínima de alternativas",
-          "leitura": "A comparação estruturada de alternativas costuma depender de demanda explícita, com Conformidade quase ausente. Em aquisições, pode haver tendência a escolher a primeira opção que atende ao requisito básico.",
+          "leitura": "A comparação estruturada de alternativas costuma depender de demanda explícita, com Conformidade quase ausente. Na contratação de manutenção, a primeira proposta que cobre o reparo pode ser aceita sem conferir o custo das visitas adicionais e a disponibilidade do atendimento.",
           "atencao": "Sem comparação estruturada, alternativas de melhor relação custo-benefício são ignoradas.",
           "acao": "Comparar ao menos duas propostas sob os mesmos critérios antes de decidir.",
           "status": "rascunho"
@@ -452,7 +452,7 @@
       "variants": {
         "1": {
           "titulo": "Validação em casos distintos",
-          "leitura": "A Conformidade moderada-baixa, na quarta posição, oferece verificações ocasionais. Soluções tendem a ser consideradas prontas após um único teste bem-sucedido.",
+          "leitura": "A Conformidade moderada-baixa, na quarta posição, oferece verificações ocasionais. Ao liberar uma planilha de controle, um resultado correto no primeiro preenchimento pode ser considerado suficiente, sem testar entradas vazias ou valores inesperados.",
           "atencao": "Cenários menos frequentes podem expor falhas após a entrega.",
           "acao": "Validar a solução em pelo menos um caso diferente do utilizado no desenvolvimento.",
           "status": "rascunho"

@@ -66,7 +66,7 @@
         },
         "4": {
           "titulo": "Seu critério diante de novas urgências",
-          "leitura": "A terceira posição da Dominância, com intensidade discreta, sugere uma firmeza pontual em vez de uma condução frequente. Quando a prioridade muda, você pode acompanhar o movimento antes de perguntar qual entrega deve ser interrompida.",
+          "leitura": "Sua firmeza pode aparecer em intervenções pontuais, sem uma procura frequente por conduzir o trabalho. Quando a prioridade muda, você pode acompanhar o movimento antes de perguntar qual entrega deve ser interrompida.",
           "atencao": "Seguir a nova urgência sem esclarecer a troca pode somar tarefas incompatíveis.",
           "acao": "Leve a lista de atividades para a conversa e pratique a pergunta sobre o que deve sair primeiro.",
           "status": "rascunho"
@@ -171,7 +171,7 @@
         },
         "4": {
           "titulo": "Escolher o que muda de lugar",
-          "leitura": "A intensidade presente da Dominância dá a você recurso para decidir, ainda que ela apareça na terceira posição. Diante de uma mudança de prioridade, você pode considerar o contexto e propor qual atividade deve ceder espaço.",
+          "leitura": "Você pode assumir uma decisão quando entende o que precisa mudar e tem espaço para propor o encaminhamento. Diante de uma mudança de prioridade, você pode considerar o contexto e propor qual atividade deve ceder espaço.",
           "atencao": "Apoiar a mudança sem explicitar essa escolha pode gerar expectativas de entregas simultâneas.",
           "acao": "Apresente a troca que considera viável e confirme com os envolvidos o novo compromisso de cada entrega.",
           "status": "rascunho"
@@ -325,28 +325,28 @@
       "variants": {
         "1": {
           "titulo": "Firmeza entre possibilidades equivalentes",
-          "leitura": "Quando os quatro fatores estão iguais, a Dominância equilibrada em quarto lugar não representa um recurso menor que os demais. Em uma reunião, você pode tanto propor uma direção quanto recorrer à escuta para construir o encaminhamento.",
+          "leitura": "Com fatores de pesos próximos, você pode recorrer à iniciativa junto de outras maneiras de construir uma decisão. Em uma reunião, você pode tanto propor uma direção quanto recorrer à escuta para construir o encaminhamento.",
           "atencao": "Transitar entre abordagens sem explicitar sua proposta pode dificultar que as pessoas reconheçam o que você recomenda.",
           "acao": "Diga qual caminho sugere para aquela situação e convide o grupo a examinar um possível impedimento.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Um limite em meio a outros recursos",
-          "leitura": "Com os quatro fatores iguais, você dispõe de Dominância equilibrada sem que a quarta posição indique menor intensidade. Ao renegociar um prazo, pode defender uma condição e também explorar alternativas com a outra pessoa.",
+          "leitura": "Seus fatores têm pesos próximos, e a firmeza pode dividir espaço com a escuta na busca de uma saída. Ao renegociar um prazo, pode defender uma condição e também explorar alternativas com a outra pessoa.",
           "atencao": "Dar atenção a várias necessidades sem destacar a sua pode deixar o acordo incompleto.",
           "acao": "Nomeie a condição necessária para entregar e verifique quais ajustes permitem preservá-la.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Clareza sem abrir mão do cuidado",
-          "leitura": "Na igualdade entre os quatro fatores, a Dominância equilibrada participa tanto quanto os demais recursos, apesar de aparecer em quarto lugar. Num feedback, você pode formular um pedido direto e considerar como a pessoa recebe a mensagem.",
+          "leitura": "Num perfil com fatores de pesos próximos, você pode combinar um pedido direto com atenção à relação de trabalho. Num feedback, você pode formular um pedido direto e considerar como a pessoa recebe a mensagem.",
           "atencao": "Alternar entre acolher e cobrar sem conectar essas intenções pode produzir uma orientação ambígua.",
           "acao": "Explique o que precisa mudar e ofereça espaço para discutir o apoio necessário à mudança.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Uma prioridade escolhida em conjunto",
-          "leitura": "Se os quatro fatores estão iguais, sua Dominância equilibrada na quarta posição integra uma combinação sem fator predominante. Diante de uma mudança de prioridade, você pode usar a iniciativa junto da análise e da consideração pelos envolvidos.",
+          "leitura": "A iniciativa se articula com outros recursos num conjunto de fatores com pesos próximos. Diante de uma mudança de prioridade, você pode usar a iniciativa junto da análise e da consideração pelos envolvidos.",
           "atencao": "Manter todas as possibilidades abertas pode adiar o início da tarefa que passou a ser mais importante.",
           "acao": "Proponha uma ordem para as entregas e confira com a equipe quais impactos precisam ser acomodados antes de começar.",
           "status": "rascunho"

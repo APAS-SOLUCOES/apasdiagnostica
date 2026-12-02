@@ -242,7 +242,7 @@
       "variants": {
         "1": {
           "titulo": "Ensinar o padrão com leveza",
-          "leitura": "A Conformidade muito marcante quase disputa espaço com o seu traço principal quando o assunto é qualidade. Ao orientar colegas, você explica com riqueza de detalhes como o trabalho deve ser feito.",
+          "leitura": "A qualidade exige bastante da sua atenção, e você busca critérios claros para explicar como uma tarefa deve ser feita. Ao orientar colegas, você explica com riqueza de detalhes como o trabalho deve ser feito.",
           "atencao": "A pessoa pode sentir que qualquer desvio será visto como erro.",
           "acao": "Diga claramente quais pontos são obrigatórios e quais podem ser adaptados.",
           "status": "rascunho"
@@ -417,7 +417,7 @@
         },
         "2": {
           "titulo": "Pesquisa antes da escolha",
-          "leitura": "Comparar opções com calma costuma depender de um motivo claro, já que a Conformidade é o traço que você menos usa. Na compra de um material ou serviço, você pode escolher a primeira opção que atende ao básico.",
+          "leitura": "Comparar opções com calma costuma depender de um motivo claro, já que a Conformidade é o traço que você menos usa. Ao comprar um equipamento para a equipe, você pode escolher o primeiro que atende à necessidade imediata sem comparar a garantia e o prazo de entrega.",
           "atencao": "Sem comparação, uma alternativa mais adequada pode ficar de fora.",
           "acao": "Compare pelo menos duas opções usando os mesmos critérios.",
           "status": "rascunho"
@@ -431,7 +431,7 @@
       "variants": {
         "1": {
           "titulo": "Registro que evita retrabalho",
-          "leitura": "A Conformidade discreta fica em último plano e pode aparecer só quando alguém pede registro. Ao concluir uma etapa do trabalho, você pode seguir para a próxima sem documentar o que foi feito.",
+          "leitura": "Registrar detalhes pode depender de um pedido claro ou de uma necessidade percebida, com Conformidade discreta. Ao concluir uma etapa do trabalho, você pode seguir para a próxima sem documentar o que foi feito.",
           "atencao": "Quem continuar a tarefa pode repetir passos ou desfazer decisões.",
           "acao": "Mantenha por trinta dias um registro curto ao fim de cada etapa concluída.",
           "status": "rascunho"

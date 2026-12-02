@@ -73,7 +73,7 @@
       "label": "1º lugar — muito marcante",
       "variants": {
         "3": {
-          "titulo": "Mudar sem perder a rastreabilidade",
+          "titulo": "Mudar sem perder o histórico do trabalho",
           "leitura": "A Conformidade muito marcante concentra sua atenção na coerência do trabalho. Quando um processo muda, você pode querer saber quais regras foram revistas e como a qualidade será demonstrada.",
           "atencao": "Esperar uma definição para todas as exceções pode impedir uma experiência pequena e controlada.",
           "acao": "Teste a nova rotina em um caso delimitado e anote quais dúvidas realmente surgem na execução.",
@@ -438,7 +438,7 @@
         },
         "4": {
           "titulo": "O detalhe que esclarece a discordância",
-          "leitura": "Você recorre pouco ao exame de critérios, com Conformidade discreta em último plano. Em um conflito sobre entrega, pode discutir o resultado geral sem investigar a condição específica de aceite.",
+          "leitura": "Você recorre pouco ao exame de critérios, com Conformidade discreta em último plano. Em um conflito sobre entrega, pode discutir o resultado geral sem investigar o que foi combinado para considerar a entrega pronta.",
           "atencao": "Sem conhecer a exigência contestada, a conversa vira defesa de percepções diferentes.",
           "acao": "Identifique o item questionado e confira o acordo que estabeleceu sua obrigação.",
           "status": "rascunho"

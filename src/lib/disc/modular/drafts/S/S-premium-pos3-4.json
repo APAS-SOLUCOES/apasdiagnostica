@@ -66,7 +66,7 @@
         },
         "4": {
           "titulo": "Escuta antes de reagir",
-          "leitura": "Na terceira posição e em intensidade discreta, a Estabilidade pode precisar de treino para sustentar serenidade nas divergências. Em um conflito sobre responsabilidades, você pode responder à primeira crítica antes de compreender a sequência dos acontecimentos.",
+          "leitura": "Permanecer com serenidade numa divergência pode pedir prática de escuta antes da resposta. Em um conflito sobre responsabilidades, você pode responder à primeira crítica antes de compreender a sequência dos acontecimentos.",
           "atencao": "Uma resposta imediata pode ampliar a tensão que você gostaria de resolver.",
           "acao": "Ensaie com alguém uma pergunta de esclarecimento e use uma pausa curta para ouvir a resposta inteira.",
           "status": "rascunho"
@@ -101,7 +101,7 @@
         },
         "4": {
           "titulo": "Uma escuta que suporta o desconforto",
-          "leitura": "A terceira posição da Estabilidade, em intensidade moderada-baixa, pode pedir preparo para acompanhar reações sem acelerar a conversa. Durante um feedback delicado, você pode entender o problema e ainda sentir vontade de passar logo ao plano de melhoria.",
+          "leitura": "Acompanhar uma reação difícil sem apressar a conversa pode exigir preparo de você. Durante um feedback delicado, você pode entender o problema e ainda sentir vontade de passar logo ao plano de melhoria.",
           "atencao": "Pular a elaboração da pessoa pode reduzir a clareza sobre o que ela realmente compreendeu.",
           "acao": "Ensaie uma devolutiva com alguém de confiança e pratique resumir a resposta recebida antes de propor próximos passos.",
           "status": "rascunho"
@@ -185,7 +185,7 @@
       "variants": {
         "1": {
           "titulo": "Uma base forte de continuidade",
-          "leitura": "A Estabilidade marcante na terceira posição indica um recurso intenso de constância, ainda que outros fatores venham antes na ordem. Sob um prazo exigente, você pode sustentar um ritmo regular e ajudar colegas a não dispersarem esforços.",
+          "leitura": "Você pode investir bastante em constância para sustentar a equipe durante períodos exigentes. Sob um prazo exigente, você pode sustentar um ritmo regular e ajudar colegas a não dispersarem esforços.",
           "atencao": "A insistência na cadência conhecida pode atrasar a percepção de que o plano precisa mudar.",
           "acao": "Estabeleça sinais concretos para revisar a execução e redistribua as etapas quando esses sinais aparecerem.",
           "status": "rascunho"
@@ -276,7 +276,7 @@
         },
         "4": {
           "titulo": "Uma pausa que favorece o entendimento",
-          "leitura": "A quarta posição da Estabilidade, com intensidade discreta, pode pedir treino para permanecer na conversa quando surge tensão. Em um conflito sobre prioridades, você pode alternar entre responder depressa e sair do assunto.",
+          "leitura": "Escutar sob tensão pode pedir treino para não abandonar o assunto antes de entender o problema. Em um conflito sobre prioridades, você pode alternar entre responder depressa e sair do assunto.",
           "atencao": "A falta de continuidade no diálogo pode deixar as expectativas de cada pessoa indefinidas.",
           "acao": "Ensaie com apoio uma sequência curta de escuta, confirmação do problema e definição de um próximo passo.",
           "status": "rascunho"
@@ -311,7 +311,7 @@
         },
         "4": {
           "titulo": "Organização para mudar de rota",
-          "leitura": "Na quarta posição e em intensidade moderada-baixa, a Estabilidade pode exigir atenção para preservar referências durante uma transição. Diante de uma mudança de prioridade, você pode aderir ao novo pedido e deixar pouco claro o destino das tarefas anteriores.",
+          "leitura": "Preservar referências ao mudar de tarefa pode depender de atenção deliberada ao que continua pendente. Diante de uma mudança de prioridade, você pode aderir ao novo pedido e deixar pouco claro o destino das tarefas anteriores.",
           "atencao": "A equipe pode continuar trabalhando com expectativas que já não correspondem à nova sequência.",
           "acao": "Com apoio do responsável pela demanda, treine comunicar o que continua, o que pausa e quando haverá nova avaliação.",
           "status": "rascunho"
@@ -346,8 +346,8 @@
         },
         "4": {
           "titulo": "Referências compartilhadas na mudança",
-          "leitura": "Quando a quarta posição equilibrada da Estabilidade resulta de empate, você pode encontrar nela um apoio que divide espaço com outros recursos. Em uma mudança de prioridade, pode combinar abertura ao novo com a preservação de referências úteis à equipe.",
-          "atencao": "O empate não garante que você recorrerá à constância em todas as situações de pressão.",
+          "leitura": "Seus fatores têm pesos próximos, e a continuidade pode ajudar você a preservar referências sem impedir a transição. Em uma mudança de prioridade, pode combinar abertura ao novo com a preservação de referências úteis à equipe.",
+          "atencao": "Fatores com pesos próximos não tornam a constância uma resposta obrigatória em situações de pressão.",
           "acao": "Observe quais referências ajudam de fato a transição e combine um momento para rever o novo ritmo de trabalho.",
           "status": "rascunho"
         }

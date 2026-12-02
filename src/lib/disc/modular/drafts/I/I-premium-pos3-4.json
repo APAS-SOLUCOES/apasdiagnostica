@@ -66,7 +66,7 @@
         },
         "4": {
           "titulo": "Um primeiro convite à adesão",
-          "leitura": "A terceira posição da Influência, com intensidade discreta, indica uma persuasão mais pontual do que espontânea. Numa negociação interna, você pode precisar de treino para traduzir sua proposta em benefícios relevantes para a outra área.",
+          "leitura": "Persuadir pela conversa pode ser um recurso pontual que pede preparação para ganhar fluidez. Numa negociação interna, você pode precisar de treino para traduzir sua proposta em benefícios relevantes para a outra área.",
           "atencao": "Listar vantagens apenas para o seu setor pode tornar o convite pouco atraente.",
           "acao": "Escolha uma necessidade do interlocutor e ensaie como sua proposta pode atendê-la, sem prometer além do possível.",
           "status": "rascunho"
@@ -101,7 +101,7 @@
         },
         "4": {
           "titulo": "Um reconhecimento que chega à equipe",
-          "leitura": "Na terceira posição e com intensidade moderada-baixa, a Influência pode aparecer com mais facilidade quando você prepara sua participação. Em uma reunião de encerramento, você pode lembrar das colaborações recebidas e hesitar em reconhecê-las diante do grupo.",
+          "leitura": "Você pode preparar sua fala para tornar mais visível a valorização de quem colaborou com o trabalho. Em uma reunião de encerramento, você pode lembrar das colaborações recebidas e hesitar em reconhecê-las diante do grupo.",
           "atencao": "Um agradecimento genérico pode não mostrar quais atitudes favoreceram o resultado.",
           "acao": "Anote uma colaboração observável e pratique como agradecer sem exageros. Use esse roteiro como apoio, não como uma fala obrigatória.",
           "status": "rascunho"
@@ -171,7 +171,7 @@
         },
         "4": {
           "titulo": "Uma apresentação que convida à troca",
-          "leitura": "A terceira posição da Influência não apaga sua intensidade presente nem sua disponibilidade para comunicar ideias. Em uma apresentação a clientes internos, você pode usar exemplos envolventes e adaptar a linguagem às reações do público.",
+          "leitura": "Você conta com recursos de comunicação para tornar suas ideias próximas de quem precisa compreendê-las. Em uma apresentação a clientes internos, você pode usar exemplos envolventes e adaptar a linguagem às reações do público.",
           "atencao": "Buscar uma reação positiva imediata pode fazer você dar menos atenção a sinais de dúvida.",
           "acao": "Reserve uma pausa para perguntar o que ainda não parece convincente e acolha a resposta antes de complementar a proposta.",
           "status": "rascunho"
@@ -185,7 +185,7 @@
       "variants": {
         "1": {
           "titulo": "Energia social com espaço para escuta",
-          "leitura": "A Influência marcante em terceiro lugar indica forte disponibilidade para mobilizar pela comunicação, ainda que dois fatores estejam à frente. Numa reunião de lançamento, você pode transmitir entusiasmo e estimular conexões entre pessoas de áreas diferentes.",
+          "leitura": "Há bastante energia na sua comunicação para despertar interesse e aproximar pessoas de uma iniciativa. Numa reunião de lançamento, você pode transmitir entusiasmo e estimular conexões entre pessoas de áreas diferentes.",
           "atencao": "A intensidade da sua participação pode dificultar que uma reserva apareça espontaneamente.",
           "acao": "Alterne seus convites à participação com momentos de escuta sem comentários imediatos. Pergunte que preocupação ainda não entrou na conversa.",
           "status": "rascunho"
@@ -276,7 +276,7 @@
         },
         "4": {
           "titulo": "Acolhimento ao encaminhar uma tarefa",
-          "leitura": "A quarta posição da Influência, com intensidade discreta, pode tornar menos espontânea a conversa sobre motivação. Ao delegar uma tarefa, você pode detalhar a atividade sem explorar como a pessoa se sente ao recebê-la.",
+          "leitura": "Conversar sobre o que motiva outra pessoa pode exigir um preparo intencional de você. Ao delegar uma tarefa, você pode detalhar a atividade sem explorar como a pessoa se sente ao recebê-la.",
           "atencao": "Dúvidas ou desinteresse podem ficar ocultos quando a conversa trata apenas da execução.",
           "acao": "Prepare duas perguntas sobre interesse e necessidade de apoio. Pratique ouvi-las sem ter de responder imediatamente a tudo.",
           "status": "rascunho"
@@ -325,28 +325,28 @@
       "variants": {
         "1": {
           "titulo": "Comunicação entre recursos equivalentes",
-          "leitura": "Com os quatro fatores iguais, a Influência equilibrada em quarto lugar não fica abaixo dos demais recursos. Em uma reunião, você pode usar a comunicação para estimular a participação e escolher outras abordagens conforme a necessidade do grupo.",
+          "leitura": "Em um conjunto de fatores com pesos próximos, a conversa pode ajudar você a abrir espaço para a participação. Em uma reunião, você pode usar a comunicação para estimular a participação e escolher outras abordagens conforme a necessidade do grupo.",
           "atencao": "Mudar de abordagem sem indicar o propósito da conversa pode confundir quem espera um convite à troca.",
           "acao": "Explique se aquele momento é para levantar ideias ou esclarecer uma proposta e ajuste sua participação ao propósito combinado.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Reconhecimento em uma combinação equilibrada",
-          "leitura": "Quando os quatro fatores estão iguais, você dispõe de Influência equilibrada sem que a quarta posição signifique menor acesso a ela. Ao oferecer feedback, pode recorrer ao reconhecimento e ao relacionamento em conjunto com outras formas de apoiar o desenvolvimento.",
+          "leitura": "Você pode recorrer ao reconhecimento sem deixar de lado outras formas de apoiar quem trabalha com você, com fatores de pesos próximos. Ao oferecer feedback, pode recorrer ao reconhecimento e ao relacionamento em conjunto com outras formas de apoiar o desenvolvimento.",
           "atencao": "Pressupor que o vínculo já comunica sua valorização pode deixar uma contribuição importante sem reconhecimento explícito.",
           "acao": "Diga qual atitude você aprecia e investigue como a pessoa gostaria de continuar desenvolvendo essa contribuição.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Relacionamento para explorar possibilidades",
-          "leitura": "Na igualdade entre os quatro fatores, a Influência equilibrada participa da sua atuação tanto quanto os outros recursos, apesar da quarta posição. Em uma negociação, você pode construir conexão e explorar benefícios compartilhados sem depender apenas da persuasão.",
+          "leitura": "Seus fatores têm pesos próximos, e a conexão com o outro pode acompanhar a análise das condições de um acordo. Em uma negociação, você pode construir conexão e explorar benefícios compartilhados sem depender apenas da persuasão.",
           "atencao": "Uma conversa cordial pode ocultar diferenças sobre o que cada parte considera vantajoso.",
           "acao": "Pergunte o que tornaria a parceria relevante para o interlocutor e apresente também o valor que você procura construir.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Envolvimento ao comunicar a mudança",
-          "leitura": "Se os quatro fatores estão iguais, sua Influência equilibrada na quarta posição integra um conjunto sem predominância entre eles. Ao comunicar uma mudança de prioridade, você pode mobilizar entusiasmo e relacionamento ao lado de outras maneiras de lidar com a situação.",
+          "leitura": "Com fatores de pesos próximos no seu perfil, você pode comunicar uma transição com entusiasmo e atenção aos demais envolvidos. Ao comunicar uma mudança de prioridade, você pode mobilizar entusiasmo e relacionamento ao lado de outras maneiras de lidar com a situação.",
           "atencao": "Valorizar a nova oportunidade sem ouvir as reações pode deixar o envolvimento da equipe apenas aparente.",
           "acao": "Convide as pessoas a compartilhar expectativas e preocupações antes de elaborar uma mensagem de incentivo conectada ao que você ouviu.",
           "status": "rascunho"
