@@ -10,28 +10,28 @@
       "variants": {
         "1": {
           "titulo": "Conexão com espaço para outros recursos",
-          "leitura": "A Influência está em proporção parecida com a dos outros três fatores, e o primeiro lugar não quer dizer que ela predomine nas suas respostas. Em uma reunião de projeto, você pode aproximar as pessoas pela conversa e também acolher momentos de análise e silêncio.",
+          "leitura": "Conversar é uma das suas maneiras de participar, ao lado de observar, analisar e tomar iniciativa. Em uma reunião de projeto, você pode aproximar as pessoas pela conversa e também acolher momentos de análise e silêncio.",
           "atencao": "Procurar uma conversa agradável para todos pode deixar uma dúvida importante sem nome.",
           "acao": "Convide cada participante a indicar uma dúvida e reúna as respostas antes de buscar uma conclusão.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Reconhecimento na medida da conversa",
-          "leitura": "Expressão, iniciativa, constância e cuidado aparecem em doses próximas no seu perfil, e a Influência é uma entre essas formas de participar. Ao oferecer feedback, pode reconhecer uma contribuição e conversar sobre uma melhoria sem depender apenas do incentivo.",
+          "leitura": "Reconhecer o outro encontra espaço no seu trabalho junto do cuidado com a execução e com os resultados. Ao oferecer feedback, pode reconhecer uma contribuição e conversar sobre uma melhoria sem depender apenas do incentivo.",
           "atencao": "Um elogio muito amplo pode não mostrar à pessoa qual contribuição você realmente valorizou.",
           "acao": "Associe o reconhecimento a uma atitude observável e explique o efeito dela no trabalho.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Relacionamento e critério no acordo",
-          "leitura": "Com fatores muito próximos entre si, a Influência oferece conexão sem ser seu único caminho para construir entendimento. Em uma negociação com um fornecedor, você pode cultivar proximidade e examinar as condições propostas.",
+          "leitura": "Para construir entendimento, você dispõe tanto da aproximação pessoal quanto de outros caminhos de avaliação. Em uma negociação com um fornecedor, você pode cultivar proximidade e examinar as condições propostas.",
           "atencao": "A boa sintonia da conversa não garante que as duas partes tenham entendido o mesmo compromisso.",
           "acao": "Peça que cada parte descreva o que entendeu sobre a entrega antes de registrar o acordo.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Entusiasmo que convive com reflexão",
-          "leitura": "A Influência compartilha espaço de forma equilibrada com os demais fatores no seu modo de trabalhar. Durante uma mudança de prioridade, você pode transmitir ânimo e ainda reservar tempo para compreender as implicações da nova demanda.",
+          "leitura": "Seu entusiasmo convive com a disposição para refletir, dar continuidade ao trabalho e agir. Durante uma mudança de prioridade, você pode transmitir ânimo e ainda reservar tempo para compreender as implicações da nova demanda.",
           "atencao": "Tentar manter o clima positivo pode tornar menos visível uma preocupação legítima da equipe.",
           "acao": "Pergunte o que anima e o que preocupa as pessoas nessa mudança, acolhendo as duas respostas sem corrigir o tom.",
           "status": "rascunho"
@@ -171,7 +171,7 @@
         },
         "4": {
           "titulo": "Persuadir sem ultrapassar o possível",
-          "leitura": "A Influência dominante pode dar enorme força ao seu desejo de conquistar adesão e manter o interesse dos interlocutores. Em uma negociação de parceria, você tende a explorar afinidades e ampliar as possibilidades da proposta com muita expressividade.",
+          "leitura": "Conquistar adesão e sustentar o interesse dos interlocutores recebe um investimento muito alto da sua parte. Em uma negociação de parceria, você tende a explorar afinidades e ampliar as possibilidades da proposta com muita expressividade.",
           "atencao": "O esforço para encantar pode criar expectativas que a operação não consegue atender.",
           "acao": "Submeta qualquer nova condição à verificação de viabilidade e registre por escrito apenas os compromissos já confirmados.",
           "status": "rascunho"
@@ -185,9 +185,9 @@
       "variants": {
         "1": {
           "titulo": "Um começo seguro para participar",
-          "leitura": "A Influência quase ausente oferece pouco apoio espontâneo à sua comunicação relacional, mesmo quando outras formas de atuação estão mais acessíveis. Em uma reunião de equipe, você pode ter algo útil a acrescentar e ainda precisar de bastante preparo para compartilhar.",
+          "leitura": "Compartilhar o que pensa costuma pedir bastante preparo para criar uma aproximação com o grupo. Em uma reunião de equipe, você pode ter algo útil a acrescentar e ainda precisar de bastante preparo para compartilhar.",
           "atencao": "Uma contribuição guardada pode fazer com que colegas desconheçam o que você tem a oferecer.",
-          "acao": "Escreva uma observação curta antes do encontro e combine com alguém de confiança um momento para apresentá-la.",
+          "acao": "Durante a reunião, escolha uma contribuição de um colega, diga com suas palavras o que entendeu e pergunte se captou o ponto principal.",
           "status": "rascunho"
         },
         "2": {
@@ -199,7 +199,7 @@
         },
         "3": {
           "titulo": "Reconhecimento em palavras simples",
-          "leitura": "A Influência quase ausente pode tornar pouco natural expressar apreço, sem indicar falta de consideração pelas pessoas. Ao oferecer feedback a um colega, você pode comentar o trabalho sem verbalizar a contribuição que valorizou.",
+          "leitura": "Sentir apreço por alguém nem sempre vem acompanhado da facilidade de demonstrá-lo em palavras. Ao oferecer feedback a um colega, você pode comentar o trabalho sem verbalizar a contribuição que valorizou.",
           "atencao": "Quem recebe apenas observações sobre a tarefa pode não perceber que seu esforço foi reconhecido.",
           "acao": "Prepare uma frase sobre uma contribuição específica e pratique dizê-la de forma direta, sem exigir de si um tom expansivo.",
           "status": "rascunho"
@@ -234,14 +234,14 @@
         },
         "3": {
           "titulo": "Um convite claro para colaborar",
-          "leitura": "A Influência discreta pode ajudar pontualmente no relacionamento, mas iniciar mobilização talvez não seja tão espontâneo para você. Ao delegar uma atividade, pode explicar o procedimento sem conversar muito sobre o sentido da participação.",
+          "leitura": "O contato pessoal oferece algum apoio, mas despertar a vontade de participar ainda pede esforço. Ao delegar uma atividade, pode explicar o procedimento sem conversar muito sobre o sentido da participação.",
           "atencao": "Uma orientação correta pode não despertar envolvimento quando a pessoa não entende sua contribuição.",
           "acao": "Inclua uma frase sobre a importância da tarefa e pergunte que parte desperta mais interesse ou dúvida.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Preparação para apresentar valor",
-          "leitura": "Você dispõe de uma Influência discreta para dar atratividade àquilo que propõe. Em uma negociação interna por recursos, pode explicar a necessidade com cuidado e explorar pouco os benefícios para a outra área.",
+          "leitura": "Mostrar o que há de atraente numa proposta costuma ocupar pouco espaço na sua argumentação. Em uma negociação interna por recursos, pode explicar a necessidade com cuidado e explorar pouco os benefícios para a outra área.",
           "atencao": "Seu pedido pode parecer restrito ao próprio setor se a conexão com o trabalho do interlocutor não ficar clara.",
           "acao": "Liste um benefício compartilhado e ensaie como apresentá-lo com alguém que conheça as duas áreas.",
           "status": "rascunho"
@@ -255,7 +255,7 @@
       "variants": {
         "1": {
           "titulo": "Uma contribuição que ganha voz",
-          "leitura": "A Influência moderada-baixa oferece algum apoio à comunicação, embora você possa preferir formas menos expostas de participar. Em uma reunião de revisão, pode compartilhar sua avaliação com mais facilidade quando já teve tempo para organizar a fala.",
+          "leitura": "Organizar o que vai dizer ajuda você a participar sem precisar de tanta exposição. Em uma reunião de revisão, pode compartilhar sua avaliação com mais facilidade quando já teve tempo para organizar a fala.",
           "atencao": "Deixar toda contribuição para o fim pode tornar sua perspectiva menos aproveitável na discussão.",
           "acao": "Escolha um ponto para apresentar na primeira parte do encontro e leve uma anotação como apoio.",
           "status": "rascunho"
@@ -276,7 +276,7 @@
         },
         "4": {
           "titulo": "Contato antes do novo pedido",
-          "leitura": "Você conta com a Influência moderada-baixa como um recurso de aproximação que pode ser desenvolvido aos poucos. Diante de uma mudança de prioridade, pode comunicar a nova tarefa sem explorar muito a reação das pessoas.",
+          "leitura": "Há espaço para desenvolver sua aproximação com as pessoas em pequenos passos. Diante de uma mudança de prioridade, pode comunicar a nova tarefa sem explorar muito a reação das pessoas.",
           "atencao": "A ausência de perguntas sobre a mudança pode ser confundida com aceitação tranquila.",
           "acao": "Reserve uma conversa breve para ouvir como a equipe recebeu o pedido e pratique acolher a resposta antes de explicar os motivos.",
           "status": "rascunho"
@@ -290,21 +290,21 @@
       "variants": {
         "1": {
           "titulo": "Comunicação disponível, sem forçar",
-          "leitura": "A Influência equilibrada oferece um apoio acessível à sua maneira principal de atuar. Em uma reunião com outra área, você pode estabelecer contato e explicar seu ponto sem precisar manter uma postura expansiva o tempo todo.",
+          "leitura": "Entrar em contato e sustentar uma troca são recursos disponíveis, sem exigir expansividade constante. Em uma reunião com outra área, você pode estabelecer contato e explicar seu ponto sem precisar manter uma postura expansiva o tempo todo.",
           "atencao": "Uma troca cordial pode terminar sem que as dúvidas menos confortáveis tenham aparecido.",
           "acao": "Pergunte qual parte da proposta ainda merece esclarecimento e espere a resposta sem preencher a pausa.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Incentivo junto da orientação",
-          "leitura": "Você conta com uma Influência equilibrada para tornar suas interações mais próximas quando necessário. Ao delegar uma tarefa, pode demonstrar confiança e conversar sobre o significado daquela contribuição.",
+          "leitura": "Demonstrar confiança e criar proximidade são possibilidades às quais você recorre conforme a necessidade. Ao delegar uma tarefa, pode demonstrar confiança e conversar sobre o significado daquela contribuição.",
           "atencao": "Presumir que a boa relação já garante entendimento pode deixar expectativas implícitas.",
           "acao": "Convide a pessoa a explicar a entrega com as próprias palavras e esclareça o que ainda estiver aberto.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Interesse pelo que o outro precisa",
-          "leitura": "A Influência equilibrada pode apoiar sua capacidade de adaptar a comunicação sem se tornar sua única referência. Em uma negociação de escopo, você pode explorar interesses comuns e apresentar os benefícios de uma alternativa.",
+          "leitura": "Conhecer quem está do outro lado ajuda você a ajustar a mensagem, junto de outros cuidados com o trabalho. Em uma negociação de escopo, você pode explorar interesses comuns e apresentar os benefícios de uma alternativa.",
           "atencao": "Valorizar a afinidade pode fazer uma objeção concreta parecer apenas falta de convencimento.",
           "acao": "Pergunte qual condição impede o aceite e avalie essa informação antes de reformular seus argumentos.",
           "status": "rascunho"
@@ -332,7 +332,7 @@
         },
         "2": {
           "titulo": "Reconhecimento que orienta a continuidade",
-          "leitura": "Você tem na Influência presente um apoio para encorajar e tornar a comunicação mais receptiva. Ao dar feedback após uma entrega, pode demonstrar satisfação e reforçar a contribuição do colega.",
+          "leitura": "O encorajamento aparece com frequência no seu jeito de se relacionar com colegas. Ao dar feedback após uma entrega, pode demonstrar satisfação e reforçar a contribuição do colega.",
           "atencao": "O elogio pode gerar boa sensação sem indicar o comportamento que merece continuidade.",
           "acao": "Relacione sua apreciação a uma escolha concreta feita pela pessoa e pergunte como ela pode repeti-la em outro contexto.",
           "status": "rascunho"
@@ -367,7 +367,7 @@
         },
         "2": {
           "titulo": "Persuasão com condições visíveis",
-          "leitura": "Você dispõe de uma Influência marcante para tornar suas propostas envolventes e cultivar relações profissionais. Numa negociação de serviço, pode associar benefícios a uma conversa próxima e receptiva.",
+          "leitura": "Há bastante desenvoltura no seu jeito de envolver interlocutores e cultivar relações profissionais. Numa negociação de serviço, pode associar benefícios a uma conversa próxima e receptiva.",
           "atencao": "A fluidez do diálogo pode levar você a interpretar interesse como aceite.",
           "acao": "Pergunte o que ainda falta para a decisão e confirme separadamente cada condição discutida.",
           "status": "rascunho"
@@ -430,7 +430,7 @@
       "variants": {
         "1": {
           "titulo": "Uma pausa para a voz do outro",
-          "leitura": "A Influência dominante pode aparecer com enorme intensidade na comunicação, ainda que outra tendência conduza sua atuação. Em uma reunião de acompanhamento, você pode ampliar explicações e histórias para manter todos envolvidos.",
+          "leitura": "A comunicação concentra enorme energia e atenção nas suas trocas de trabalho. Em uma reunião de acompanhamento, você pode ampliar explicações e histórias para manter todos envolvidos.",
           "atencao": "O esforço contínuo para prender a atenção pode cansar o grupo e esconder perguntas não feitas.",
           "acao": "Reduza sua exposição a uma mensagem central e abra uma rodada em que você apenas escute e registre dúvidas.",
           "status": "rascunho"
