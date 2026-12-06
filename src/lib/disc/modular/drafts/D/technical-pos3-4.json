@@ -9,28 +9,28 @@
       "label": "3º lugar — quase ausente",
       "variants": {
         "1": {
-          "titulo": "Reunião com clareza dos critérios",
-          "leitura": "Com a Dominância quase ausente atrás de dois fatores, a iniciativa de conduzir pode depender de critérios claros. Em reunião, apresentar uma ressalva pode exigir preparação prévia.",
+          "titulo": "Preparação para apresentar ressalvas",
+          "leitura": "Na reunião de planejamento, uma etapa sem equipe disponível pode passar sem contestação. Preparar a ressalva com apoio pode facilitar sua apresentação antes da escolha de uma data.",
           "atencao": "Na gestão da Dominância quase ausente em 3º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a clareza dos critérios não for verificada.",
           "acao": "Para desenvolver a clareza dos critérios na Dominância quase ausente em 3º lugar, ofereça apoio e ensaie a apresentação de uma ressalva. Em 30 dias, observe a clareza dos critérios nas situações de reunião acompanhadas no contexto da Dominância quase ausente em 3º lugar.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Feedback com autonomia combinada",
-          "leitura": "A autonomia para pedir ajustes tende a ser pouco espontânea quando a Dominância aparece quase ausente. Em uma conversa de feedback, solicitar uma correção pode exigir roteiro combinado.",
+          "titulo": "Roteiro para solicitar correções",
+          "leitura": "Um relatório chega sem os dados solicitados, mas a devolutiva pode se limitar a comentários gerais. Um roteiro combinado pode ajudar a formular um pedido específico de complemento.",
           "atencao": "Na gestão da Dominância quase ausente em 3º lugar, o ajuste esperado pode permanecer indefinido se a autonomia combinada não for verificada.",
           "acao": "Para desenvolver a autonomia combinada na Dominância quase ausente em 3º lugar, ofereça apoio e ensaie a solicitação de uma correção. Em 30 dias, observe a autonomia combinada nas situações de feedback acompanhadas no contexto da Dominância quase ausente em 3º lugar.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Conflito com expressão dos limites",
+          "titulo": "Apoio para defender acesso a recursos",
           "leitura": "Defender uma condição de trabalho pode exigir ajuda para encontrar as palavras. Quando dois colegas disputam o uso de um equipamento, a necessidade de concluir uma entrega pode ficar sem ser apresentada.",
           "atencao": "Na gestão da Dominância quase ausente em 3º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
           "acao": "Para desenvolver a expressão dos limites na Dominância quase ausente em 3º lugar, ofereça apoio e ensaie a defesa de uma necessidade operacional. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância quase ausente em 3º lugar.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Mudança de prioridade com responsabilidade pelo encaminhamento",
+          "titulo": "Orientação para interromper tarefas",
           "leitura": "Escolher o que deixar de fazer pode depender de uma orientação explícita. Ao receber um pedido urgente durante uma tarefa em curso, pode haver tentativa de acomodar ambos sem avisar qual ficará pendente.",
           "atencao": "Na gestão da Dominância quase ausente em 3º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
           "acao": "Para desenvolver a responsabilidade pelo encaminhamento na Dominância quase ausente em 3º lugar, ofereça apoio e ensaie a definição do trabalho a interromper. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância quase ausente em 3º lugar.",
@@ -44,28 +44,28 @@
       "label": "3º lugar — discreta",
       "variants": {
         "1": {
-          "titulo": "Reunião com clareza dos critérios",
-          "leitura": "A Dominância discreta, na terceira posição, pode ser mobilizada quando os critérios da decisão estão explícitos. Em reunião, uma ressalva pode surgir após um convite direto à manifestação.",
+          "titulo": "Convite à manifestação de restrições",
+          "leitura": "Ao aprovar uma data em reunião, o grupo pode não perceber uma dependência já identificada por quem executa. Um convite direto pode favorecer a apresentação dessa ressalva antes do fechamento.",
           "atencao": "Na gestão da Dominância discreta em 3º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a clareza dos critérios não for verificada.",
           "acao": "Para desenvolver a clareza dos critérios na Dominância discreta em 3º lugar, ofereça apoio e ensaie a apresentação de uma ressalva. Em 30 dias, observe a clareza dos critérios nas situações de reunião acompanhadas no contexto da Dominância discreta em 3º lugar.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Feedback com autonomia combinada",
-          "leitura": "Pedidos de correção costumam ganhar firmeza quando a autonomia está combinada, com Dominância discreta. Ao dar feedback, pode haver suavização inicial antes de apontar o ajuste necessário.",
+          "titulo": "Pedido de ajuste após a devolutiva",
+          "leitura": "A conversa sobre uma planilha incompleta pode começar pela valorização do esforço e demorar a chegar ao que falta. Com autorização clara para solicitar ajustes, o pedido de correção pode ganhar precisão.",
           "atencao": "Na gestão da Dominância discreta em 3º lugar, o ajuste esperado pode permanecer indefinido se a autonomia combinada não for verificada.",
           "acao": "Para desenvolver a autonomia combinada na Dominância discreta em 3º lugar, ofereça apoio e ensaie a solicitação de uma correção. Em 30 dias, observe a autonomia combinada nas situações de feedback acompanhadas no contexto da Dominância discreta em 3º lugar.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Conflito com expressão dos limites",
+          "titulo": "Capacidade organizada antes do desacordo",
           "leitura": "A contestação de uma demanda pode surgir depois de algum preparo. Em um conflito sobre horas de apoio, organizar a capacidade disponível antes da conversa pode facilitar a apresentação de um limite.",
           "atencao": "Na gestão da Dominância discreta em 3º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
           "acao": "Para desenvolver a expressão dos limites na Dominância discreta em 3º lugar, ofereça apoio e ensaie a defesa de uma necessidade operacional. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância discreta em 3º lugar.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Mudança de prioridade com responsabilidade pelo encaminhamento",
+          "titulo": "Comunicação do adiamento ao cliente",
           "leitura": "Questionar uma alteração de rumo pode ser pouco espontâneo. Quando uma nova prioridade substitui a entrega planejada, pode haver adesão inicial antes de perguntar quem informará o cliente sobre o adiamento.",
           "atencao": "Na gestão da Dominância discreta em 3º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
           "acao": "Para desenvolver a responsabilidade pelo encaminhamento na Dominância discreta em 3º lugar, ofereça apoio e ensaie a definição do trabalho a interromper. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância discreta em 3º lugar.",
@@ -93,14 +93,14 @@
           "status": "aprovada"
         },
         "3": {
-          "titulo": "Reunião com expressão dos limites",
+          "titulo": "Espaço para contestar o cronograma",
           "leitura": "Uma ressalva pode ganhar expressão quando há espaço definido para apresentá-la. Na reunião que aprova um cronograma, a inviabilidade de uma etapa pode ser percebida sem ser comunicada até que a liderança peça uma avaliação.",
           "atencao": "Na gestão da Dominância moderada-baixa em 3º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a expressão dos limites não for verificada.",
           "acao": "Para desenvolver a expressão dos limites na Dominância moderada-baixa em 3º lugar, ofereça apoio e ensaie a apresentação de uma ressalva. Em 30 dias, observe a expressão dos limites nas situações de reunião acompanhadas no contexto da Dominância moderada-baixa em 3º lugar.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Feedback com responsabilidade pelo encaminhamento",
+          "titulo": "Do reconhecimento ao pedido de complemento",
           "leitura": "Pedir uma correção pode ser mais acessível com o resultado esperado descrito. Ao receber uma entrega incompleta, a conversa de feedback pode se concentrar no esforço realizado antes de esclarecer o que falta.",
           "atencao": "Na gestão da Dominância moderada-baixa em 3º lugar, o ajuste esperado pode permanecer indefinido se a responsabilidade pelo encaminhamento não for verificada.",
           "acao": "Para desenvolver a responsabilidade pelo encaminhamento na Dominância moderada-baixa em 3º lugar, ofereça apoio e ensaie a solicitação de uma correção. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de feedback acompanhadas no contexto da Dominância moderada-baixa em 3º lugar.",
@@ -114,28 +114,28 @@
       "label": "3º lugar — equilibrada",
       "variants": {
         "1": {
-          "titulo": "Reunião com clareza dos critérios",
-          "leitura": "A Dominância equilibrada mantém disponível um recurso de direção, acionado depois de dois fatores mais intensos. Em reunião, uma ressalva tende a ser apresentada quando os critérios da pauta estão claros.",
+          "titulo": "Ressalva acompanhada de recomendação",
+          "leitura": "Na reunião que define a sequência de testes, é possível apontar uma dependência e sugerir outra ordem, levando em conta as avaliações da equipe. A proposta pode acompanhar a escuta e a análise do grupo.",
           "atencao": "Na gestão da Dominância equilibrada em 3º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a clareza dos critérios não for verificada.",
           "acao": "Para avaliar a clareza dos critérios na Dominância equilibrada em 3º lugar, delegue a apresentação de uma ressalva com critérios explícitos. Em 30 dias, observe a clareza dos critérios nas situações de reunião acompanhadas no contexto da Dominância equilibrada em 3º lugar.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Feedback com autonomia combinada",
-          "leitura": "Em terceiro lugar, a Dominância equilibrada favorece intervenções diretas quando há autonomia definida. Em feedback, a solicitação de correção pode ocorrer de forma objetiva após a escuta inicial.",
+          "titulo": "Correção construída após a escuta",
+          "leitura": "Ouvir como ocorreu um erro de cadastro pode ajudar a formular um pedido objetivo de correção. A conversa pode reunir compreensão do contexto e definição do ajuste, sem que uma dessas abordagens elimine a outra.",
           "atencao": "Na gestão da Dominância equilibrada em 3º lugar, o ajuste esperado pode permanecer indefinido se a autonomia combinada não for verificada.",
           "acao": "Para avaliar a autonomia combinada na Dominância equilibrada em 3º lugar, delegue a solicitação de uma correção com critérios explícitos. Em 30 dias, observe a autonomia combinada nas situações de feedback acompanhadas no contexto da Dominância equilibrada em 3º lugar.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Conflito com expressão dos limites",
+          "titulo": "Divisão viável das tarefas",
           "leitura": "A firmeza pode acompanhar a compreensão dos interesses envolvidos. Em uma disputa pela distribuição de tarefas, há recurso para defender uma divisão viável depois de ouvir as restrições de cada área.",
           "atencao": "Na gestão da Dominância equilibrada em 3º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
           "acao": "Para avaliar a expressão dos limites na Dominância equilibrada em 3º lugar, delegue a defesa de uma necessidade operacional com critérios explícitos. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância equilibrada em 3º lugar.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Mudança de prioridade com responsabilidade pelo encaminhamento",
+          "titulo": "Sequência de retomada negociada",
           "leitura": "Dar um encaminhamento pode coexistir com a consulta aos envolvidos. Quando um pedido novo interrompe a produção, é possível indicar uma sequência de retomada sem assumir todas as decisões da equipe.",
           "atencao": "Na gestão da Dominância equilibrada em 3º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
           "acao": "Para avaliar a responsabilidade pelo encaminhamento na Dominância equilibrada em 3º lugar, delegue a definição do trabalho a interromper com critérios explícitos. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância equilibrada em 3º lugar.",
@@ -163,14 +163,14 @@
           "status": "aprovada"
         },
         "3": {
-          "titulo": "Conflito com expressão dos limites",
+          "titulo": "Defesa da capacidade entre áreas",
           "leitura": "Limites operacionais podem ser defendidos com clareza quando o impacto está visível. Se uma área pede trabalho além da capacidade combinada, há disposição para propor uma divisão de responsabilidades.",
           "atencao": "Na gestão da Dominância presente em 3º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
           "acao": "Para avaliar a expressão dos limites na Dominância presente em 3º lugar, delegue a defesa de uma necessidade operacional com critérios explícitos. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância presente em 3º lugar.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Mudança de prioridade com responsabilidade pelo encaminhamento",
+          "titulo": "Escolha explícita entre entregas",
           "leitura": "A decisão sobre prioridades pode surgir após a avaliação do contexto. Diante de duas entregas concorrentes, há condição de recomendar qual deve avançar e de explicitar o efeito sobre a outra.",
           "atencao": "Na gestão da Dominância presente em 3º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
           "acao": "Para avaliar a responsabilidade pelo encaminhamento na Dominância presente em 3º lugar, delegue a definição do trabalho a interromper com critérios explícitos. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância presente em 3º lugar.",
@@ -184,28 +184,28 @@
       "label": "3º lugar — marcante",
       "variants": {
         "1": {
-          "titulo": "Reunião com clareza dos critérios",
-          "leitura": "A Dominância marcante tem força própria, ainda que dois fatores apareçam antes no perfil. Em reunião sem encaminhamento, pode haver intervenção firme depois de um período de observação.",
+          "titulo": "Intervenção para concluir a pauta",
+          "leitura": "Uma reunião acumula alternativas sem chegar a uma escolha. Depois de ouvir as propostas, a atuação tende a ganhar firmeza: apresenta um critério, recomenda um caminho e cobra a definição necessária para começar.",
           "atencao": "Na gestão da Dominância marcante em 3º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a clareza dos critérios não for verificada.",
           "acao": "Para avaliar a clareza dos critérios na Dominância marcante em 3º lugar, delegue a apresentação de uma ressalva com critérios explícitos. Em 30 dias, observe a clareza dos critérios nas situações de reunião acompanhadas no contexto da Dominância marcante em 3º lugar.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Feedback com autonomia combinada",
-          "leitura": "A capacidade de cobrar resultados é expressiva, mesmo com a Dominância marcante na terceira posição. Em feedback, o pedido de correção tende a ser direto quando o impacto da falha está claro.",
+          "titulo": "Cobrança objetiva de correção",
+          "leitura": "Ao identificar informações incorretas num relatório já enviado, a resposta tende a nomear a falha e cobrar a correção. A conversa busca um compromisso claro sobre o que será revisto e quando a nova versão estará disponível.",
           "atencao": "Na gestão da Dominância marcante em 3º lugar, o ajuste esperado pode permanecer indefinido se a autonomia combinada não for verificada.",
           "acao": "Para avaliar a autonomia combinada na Dominância marcante em 3º lugar, delegue a solicitação de uma correção com critérios explícitos. Em 30 dias, observe a autonomia combinada nas situações de feedback acompanhadas no contexto da Dominância marcante em 3º lugar.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Conflito com expressão dos limites",
+          "titulo": "Exigência de solução para recursos",
           "leitura": "A cobrança ganha firmeza quando uma condição necessária à entrega é desconsiderada. Num desacordo sobre recursos, a atuação pode exigir uma solução concreta em vez de prolongar a troca de justificativas.",
           "atencao": "Na gestão da Dominância marcante em 3º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
           "acao": "Para avaliar a expressão dos limites na Dominância marcante em 3º lugar, delegue a defesa de uma necessidade operacional com critérios explícitos. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância marcante em 3º lugar.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Mudança de prioridade com responsabilidade pelo encaminhamento",
+          "titulo": "Responsáveis definidos na reorganização",
           "leitura": "Intervir no rumo do trabalho é um recurso expressivo quando surge um bloqueio. Ao mudar a prioridade de um projeto, pode haver cobrança direta por responsáveis e prazos de reorganização.",
           "atencao": "Na gestão da Dominância marcante em 3º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
           "acao": "Para avaliar a responsabilidade pelo encaminhamento na Dominância marcante em 3º lugar, delegue a definição do trabalho a interromper com critérios explícitos. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância marcante em 3º lugar.",
@@ -233,14 +233,14 @@
           "status": "aprovada"
         },
         "3": {
-          "titulo": "Reunião com expressão dos limites",
+          "titulo": "Incentivo para sinalizar sobrecarga",
           "leitura": "Apresentar uma objeção pode depender de incentivo individual. Numa reunião que distribui uma demanda extra, a falta de capacidade pode permanecer implícita mesmo quando compromete compromissos já assumidos.",
           "atencao": "Na gestão da Dominância quase ausente em 4º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a expressão dos limites não for verificada.",
           "acao": "Para desenvolver a expressão dos limites na Dominância quase ausente em 4º lugar, ofereça apoio e ensaie a apresentação de uma ressalva. Em 30 dias, observe a expressão dos limites nas situações de reunião acompanhadas no contexto da Dominância quase ausente em 4º lugar.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Feedback com responsabilidade pelo encaminhamento",
+          "titulo": "Preparo para abordar um erro recorrente",
           "leitura": "Solicitar uma mudança no trabalho recebido pode pedir preparação acompanhada. Ao conversar sobre um erro recorrente, pode haver dificuldade para transformar o incômodo em um pedido específico de correção.",
           "atencao": "Na gestão da Dominância quase ausente em 4º lugar, o ajuste esperado pode permanecer indefinido se a responsabilidade pelo encaminhamento não for verificada.",
           "acao": "Para desenvolver a responsabilidade pelo encaminhamento na Dominância quase ausente em 4º lugar, ofereça apoio e ensaie a solicitação de uma correção. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de feedback acompanhadas no contexto da Dominância quase ausente em 4º lugar.",
@@ -268,14 +268,14 @@
           "status": "aprovada"
         },
         "3": {
-          "titulo": "Conflito com expressão dos limites",
+          "titulo": "Disponibilidade clara na cobertura de turno",
           "leitura": "Sustentar uma recusa pode requerer um limite previamente combinado. Num conflito sobre cobertura de turno, a disponibilidade real pode ser comunicada com mais clareza depois de organizar o que é possível assumir.",
           "atencao": "Na gestão da Dominância discreta em 4º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
           "acao": "Para desenvolver a expressão dos limites na Dominância discreta em 4º lugar, ofereça apoio e ensaie a defesa de uma necessidade operacional. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância discreta em 4º lugar.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Mudança de prioridade com responsabilidade pelo encaminhamento",
+          "titulo": "Confirmação da tarefa suspensa",
           "leitura": "A definição de uma interrupção pode precisar de apoio da liderança. Se uma urgência desloca a tarefa do dia, pode haver espera por confirmação antes de informar o que será deixado para depois.",
           "atencao": "Na gestão da Dominância discreta em 4º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
           "acao": "Para desenvolver a responsabilidade pelo encaminhamento na Dominância discreta em 4º lugar, ofereça apoio e ensaie a definição do trabalho a interromper. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância discreta em 4º lugar.",
@@ -289,28 +289,28 @@
       "label": "4º lugar — moderada-baixa",
       "variants": {
         "1": {
-          "titulo": "Reunião com clareza dos critérios",
+          "titulo": "Alternativa preparada para o prazo",
           "leitura": "Uma opinião divergente pode ser apresentada com maior segurança quando os critérios estão claros. Ao discutir uma data de entrega em reunião, preparar uma alternativa viável pode ajudar a não aceitar o prazo sem avaliação.",
           "atencao": "Na gestão da Dominância moderada-baixa em 4º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a clareza dos critérios não for verificada.",
           "acao": "Para desenvolver a clareza dos critérios na Dominância moderada-baixa em 4º lugar, ofereça apoio e ensaie a apresentação de uma ressalva. Em 30 dias, observe a clareza dos critérios nas situações de reunião acompanhadas no contexto da Dominância moderada-baixa em 4º lugar.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Feedback com autonomia combinada",
+          "titulo": "Autorização para cobrar o combinado",
           "leitura": "A cobrança de um ajuste pode depender de autonomia combinada. Durante o feedback sobre uma atividade delegada, há tendência a explicar a dificuldade antes de solicitar a mudança necessária.",
           "atencao": "Na gestão da Dominância moderada-baixa em 4º lugar, o ajuste esperado pode permanecer indefinido se a autonomia combinada não for verificada.",
           "acao": "Para desenvolver a autonomia combinada na Dominância moderada-baixa em 4º lugar, ofereça apoio e ensaie a solicitação de uma correção. Em 30 dias, observe a autonomia combinada nas situações de feedback acompanhadas no contexto da Dominância moderada-baixa em 4º lugar.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Conflito com expressão dos limites",
+          "titulo": "Responsabilidades como base da discordância",
           "leitura": "Intervenções diretas podem ser preparadas em situações delimitadas. Numa discordância sobre a divisão de uma tarefa, identificar a responsabilidade de cada parte pode facilitar a defesa de uma condição de execução.",
           "atencao": "Na gestão da Dominância moderada-baixa em 4º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
           "acao": "Para desenvolver a expressão dos limites na Dominância moderada-baixa em 4º lugar, ofereça apoio e ensaie a defesa de uma necessidade operacional. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância moderada-baixa em 4º lugar.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Mudança de prioridade com responsabilidade pelo encaminhamento",
+          "titulo": "Ensaio para pedir uma escolha de prioridade",
           "leitura": "Pedir uma decisão pode exigir esforço consciente quando o rumo muda. Ao receber uma prioridade adicional, pode ser necessário ensaiar como solicitar a escolha entre demandas que não cabem no mesmo prazo.",
           "atencao": "Na gestão da Dominância moderada-baixa em 4º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
           "acao": "Para desenvolver a responsabilidade pelo encaminhamento na Dominância moderada-baixa em 4º lugar, ofereça apoio e ensaie a definição do trabalho a interromper. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância moderada-baixa em 4º lugar.",
@@ -324,29 +324,29 @@
       "label": "4º lugar — equilibrada",
       "variants": {
         "1": {
-          "titulo": "Reunião com clareza dos critérios",
-          "leitura": "Em um perfil de fatores com pesos próximos, a iniciativa pode se combinar com outras formas de avaliar o trabalho. Na reunião que escolhe um fornecedor, uma ressalva pode ser apresentada junto de uma proposta de encaminhamento.",
+          "titulo": "Critérios discutidos na escolha do fornecedor",
+          "leitura": "Na escolha de um fornecedor, é possível apresentar uma ressalva e sugerir um encaminhamento, sem deixar de ouvir a equipe. A iniciativa se combina com a análise dos critérios e o cuidado com a continuidade do serviço.",
           "atencao": "Na gestão da Dominância equilibrada em 4º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a clareza dos critérios não for verificada.",
           "acao": "Para avaliar a clareza dos critérios na Dominância equilibrada em 4º lugar, delegue a apresentação de uma ressalva com critérios explícitos. Em 30 dias, observe a clareza dos critérios nas situações de reunião acompanhadas no contexto da Dominância equilibrada em 4º lugar.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Feedback com autonomia combinada",
-          "leitura": "Fatores com pesos próximos permitem conciliar firmeza e atenção aos interlocutores. No feedback sobre uma entrega atrasada, é possível pedir um novo compromisso e ouvir os obstáculos antes de definir a retomada.",
+          "titulo": "Novo compromisso após o atraso",
+          "leitura": "O feedback sobre uma entrega atrasada pode reunir um pedido direto de novo compromisso e a escuta dos obstáculos encontrados. A retomada pode considerar tanto o resultado necessário quanto as condições para executá-lo.",
           "atencao": "Na gestão da Dominância equilibrada em 4º lugar, o ajuste esperado pode permanecer indefinido se a autonomia combinada não for verificada.",
           "acao": "Para avaliar a autonomia combinada na Dominância equilibrada em 4º lugar, delegue a solicitação de uma correção com critérios explícitos. Em 30 dias, observe a autonomia combinada nas situações de feedback acompanhadas no contexto da Dominância equilibrada em 4º lugar.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Conflito com expressão dos limites",
-          "leitura": "Com fatores de pesos próximos, a defesa de limites pode conviver com a busca de entendimento. Em um conflito sobre tarefas acumuladas, a capacidade disponível pode ser exposta sem desconsiderar a necessidade da outra área.",
+          "titulo": "Capacidade exposta sem fechar o acordo",
+          "leitura": "Em um conflito sobre tarefas acumuladas, a capacidade disponível pode ser exposta junto da disposição para entender a necessidade da outra área. Defender um limite não precisa encerrar a busca de uma distribuição viável.",
           "atencao": "Na gestão da Dominância equilibrada em 4º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
           "acao": "Para avaliar a expressão dos limites na Dominância equilibrada em 4º lugar, delegue a defesa de uma necessidade operacional com critérios explícitos. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância equilibrada em 4º lugar.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Mudança de prioridade com responsabilidade pelo encaminhamento",
-          "leitura": "A decisão pode dividir espaço com escuta e análise num conjunto de fatores com pesos próximos. Quando uma urgência altera o planejamento, há recurso para indicar o trabalho a suspender e consultar quem depende dele.",
+          "titulo": "Suspensão de trabalho com consulta",
+          "leitura": "Quando uma urgência altera o planejamento, há recurso para indicar o trabalho a suspender e consultar quem depende dele. A proposta pode articular decisão, análise das consequências e consideração pelos envolvidos.",
           "atencao": "Na gestão da Dominância equilibrada em 4º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
           "acao": "Para avaliar a responsabilidade pelo encaminhamento na Dominância equilibrada em 4º lugar, delegue a definição do trabalho a interromper com critérios explícitos. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância equilibrada em 4º lugar.",
           "status": "rascunho"
