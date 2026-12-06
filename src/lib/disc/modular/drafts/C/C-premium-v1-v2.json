@@ -10,17 +10,17 @@
       "label": "1º lugar — equilibrada",
       "variants": {
         "1": {
-          "titulo": "Análise que cabe na reunião",
-          "leitura": "Sua Conformidade equilibrada convive em proporção parecida com os outros três fatores, e o primeiro lugar não indica predominância. Em uma reunião de planejamento, você pode trazer perguntas que ajudam o grupo a enxergar riscos sem travar a conversa.",
-          "atencao": "Perguntas demais no momento errado podem soar como desconfiança da proposta.",
-          "acao": "Agrupe suas dúvidas e apresente-as depois que a ideia principal for exposta.",
+          "titulo": "Uma ausência bem coberta",
+          "leitura": "Ao cobrir as férias de uma colega, você pode consultar as anotações dela e também ouvir quem procura ajuda. Há espaço para cuidar dos detalhes, acolher as pessoas e resolver o que aparece sem transformar cada atendimento em uma investigação.",
+          "atencao": "Você pode seguir uma anotação antiga mesmo quando a pessoa à sua frente traz uma necessidade diferente.",
+          "acao": "Confira com a colega, antes das férias, quais orientações continuam válidas e em que situações procurar outra pessoa.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Relatório claro e confiável",
-          "leitura": "No seu jeito de trabalhar, o cuidado com a precisão divide espaço de forma equilibrada com iniciativa, comunicação e constância. Ao escrever um relatório, você pode equilibrar a clareza da mensagem com a conferência dos dados que a sustentam.",
-          "atencao": "Explicar todos os detalhes pode esconder a conclusão que o leitor precisa.",
-          "acao": "Comece o texto pela conclusão e deixe os detalhes em um anexo.",
+          "titulo": "O endereço certo para cada caixa",
+          "leitura": "Na mudança de sala do escritório, você pode conferir as etiquetas e ajudar a acomodar quem chega com outras sugestões. Organizar bem e ajustar o combinado cabem juntos no seu jeito de participar.",
+          "atencao": "Você pode gastar tempo arrumando materiais pouco usados enquanto alguém ainda está sem mesa para trabalhar.",
+          "acao": "Combine onde ficarão os itens de uso diário e deixe a arrumação do restante para depois de todos se instalarem.",
           "status": "rascunho"
         }
       }
@@ -31,17 +31,17 @@
       "label": "1º lugar — presente",
       "variants": {
         "1": {
-          "titulo": "O cliente que pede segurança",
-          "leitura": "O cuidado com a qualidade aparece com nitidez no seu jeito de trabalhar, apoiado por uma Conformidade presente. Ao atender um cliente exigente, você busca informações concretas antes de prometer uma solução.",
-          "atencao": "O cliente pode interpretar a cautela como falta de interesse.",
-          "acao": "Diga ao cliente o que você vai conferir e quando terá a resposta.",
+          "titulo": "Reembolso sem ida e volta",
+          "leitura": "Quando prepara seu pedido de reembolso, você costuma juntar os comprovantes e relacionar cada gasto ao motivo da viagem. Esse cuidado ajuda você a pedir o que é devido com tranquilidade.",
+          "atencao": "Você pode adiar o pedido inteiro por causa de um comprovante que ainda não encontrou.",
+          "acao": "Envie os gastos já comprovados e pergunte como tratar separadamente o documento que falta.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Indicadores com leitura atenta",
-          "leitura": "Antes de agir, você costuma buscar referências seguras, e a Conformidade presente ajuda a explicar essa preferência. Ao analisar indicadores, você procura entender o que explica a variação antes de tirar conclusões.",
-          "atencao": "Buscar a causa exata pode adiar uma correção simples.",
-          "acao": "Defina um prazo para a análise e proponha uma ação provisória enquanto ela ocorre.",
+          "titulo": "Um nome escrito com cuidado",
+          "leitura": "Ao preparar crachás para um encontro da empresa, você procura confirmar nomes e funções antes da impressão. Para você, receber bem também passa por não expor alguém a uma identificação errada.",
+          "atencao": "Você pode conferir a lista antiga e não perceber que uma pessoa mudou de nome ou de função.",
+          "acao": "Peça a cada participante que confirme como deseja aparecer no crachá antes de fechar a impressão.",
           "status": "rascunho"
         }
       }
@@ -52,17 +52,17 @@
       "label": "1º lugar — marcante",
       "variants": {
         "1": {
-          "titulo": "Reunião que chega a uma decisão",
-          "leitura": "A atenção a regras e detalhes ganha destaque nas suas escolhas, com uma Conformidade marcante. Em reuniões, você tende a examinar cada proposta em profundidade antes de concordar.",
-          "atencao": "O grupo pode sentir que a decisão nunca está pronta para ser tomada.",
-          "acao": "Antes da reunião, defina qual informação seria suficiente para você aprovar.",
+          "titulo": "Arquivos que você consegue encontrar",
+          "leitura": "Pastas cheias de cópias com nomes parecidos costumam incomodar você. Ao organizar as imagens de uma campanha, você dedica bastante atenção a separar o material autorizado do que não deve mais ser usado.",
+          "atencao": "Você pode renomear tudo sozinho e deixar os colegas sem reconhecer os arquivos de que precisam.",
+          "acao": "Avise onde ficará o material autorizado e mantenha uma indicação do nome antigo durante a transição.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Relatório pronto, não perfeito",
-          "leitura": "Conferir, comparar e organizar informações são movimentos frequentes para você, que tem a Conformidade marcante. Ao produzir um relatório, você revisa cada parágrafo e cada número várias vezes.",
-          "atencao": "As revisões repetidas podem atrasar a entrega sem melhorar a qualidade percebida.",
-          "acao": "Limite o relatório a duas revisões e peça a opinião de um colega na segunda.",
+          "titulo": "Cada inscrição no lugar certo",
+          "leitura": "Na preparação de um curso interno, você costuma conferir com cuidado os nomes inscritos, as salas e o material de cada turma. Saber que essas peças se encaixam faz diferença para você trabalhar com segurança.",
+          "atencao": "Você pode continuar acertando a lista enquanto uma pessoa ainda não sabe em qual sala deve entrar.",
+          "acao": "Resolva primeiro as inscrições sem sala e reserve um horário para encerrar as correções de escrita.",
           "status": "rascunho"
         }
       }
@@ -73,17 +73,17 @@
       "label": "1º lugar — muito marcante",
       "variants": {
         "1": {
-          "titulo": "Precisão que tranquiliza o cliente",
-          "leitura": "Com a Conformidade muito marcante, a precisão tende a ser a sua primeira lente para avaliar qualquer tarefa. No contato com clientes, você responde com informações exatas e prefere não prometer o que ainda não verificou.",
-          "atencao": "Respostas muito técnicas podem parecer frias para quem espera acolhimento.",
-          "acao": "Comece a resposta reconhecendo a preocupação do cliente antes de explicar os detalhes.",
+          "titulo": "Um pagamento que merece certeza",
+          "leitura": "Liberar a folha de pagamentos pede muita segurança para você. Você sente forte necessidade de entender descontos e alterações, e dificilmente fica à vontade enquanto um valor permanece sem explicação.",
+          "atencao": "Você pode concentrar todas as dúvidas consigo e deixar quem depende do pagamento sem saber o que está acontecendo.",
+          "acao": "Encaminhe cada diferença à pessoa que pode esclarecê-la e informe quando você voltará com uma resposta.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Indicadores sem paralisia",
-          "leitura": "Padrões claros dão segurança ao seu trabalho, e a Conformidade muito marcante torna essa necessidade bastante visível. Ao acompanhar indicadores, você quer entender cada oscilação antes de propor qualquer ação.",
-          "atencao": "Esperar a explicação completa pode deixar um problema crescer.",
-          "acao": "Durante trinta dias, registre uma ação possível para cada variação relevante, mesmo sem a causa final.",
+          "titulo": "Estoque contado com confiança",
+          "leitura": "Ao acompanhar a contagem do estoque, você precisa de bastante clareza sobre o que foi contado e o que ficou de fora. Uma diferença pequena pode prender sua atenção até você compreender de onde veio.",
+          "atencao": "Você pode mandar recontar prateleiras já confirmadas e desgastar quem está ajudando.",
+          "acao": "Marque os locais com diferença e concentre a nova contagem neles, preservando o registro dos demais.",
           "status": "rascunho"
         }
       }
@@ -94,17 +94,17 @@
       "label": "1º lugar — dominante",
       "variants": {
         "1": {
-          "titulo": "Regras que fazem sentido",
-          "leitura": "Quase tudo o que você entrega passa por um filtro de exatidão, reflexo de uma Conformidade dominante. Quando surge uma exceção a um procedimento, você tende a defender o padrão estabelecido.",
-          "atencao": "Algumas exceções revelam que a regra precisa ser atualizada.",
-          "acao": "Ao encontrar uma exceção, registre-a e avalie se ela se repete antes de rejeitá-la.",
+          "titulo": "Quem pode abrir esta pasta",
+          "leitura": "Dar acesso a documentos de funcionários exige de você uma certeza muito grande sobre quem poderá vê-los. Você sente uma necessidade constante de proteger essas informações e pode ter dificuldade para seguir enquanto houver qualquer dúvida sobre a permissão.",
+          "atencao": "Você pode acabar impedindo também o acesso de quem precisa desses documentos para cuidar das pessoas.",
+          "acao": "Confira a autorização com o responsável pelos documentos e libere somente as pastas necessárias, sem ampliar a permissão por conveniência.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Planejamento que admite ajustes",
-          "leitura": "A Conformidade dominante faz da análise cuidadosa o ponto de partida natural das suas decisões. No planejamento de projetos, você detalha cronogramas, responsáveis e riscos com grande cuidado.",
-          "atencao": "O plano minucioso pode gerar frustração quando a realidade exige mudanças.",
-          "acao": "Defina pontos de revisão no cronograma em que ajustes já são esperados.",
+          "titulo": "A data certa na embalagem",
+          "leitura": "Ao acompanhar a preparação de alimentos para um evento da empresa, você precisa ter absoluta clareza sobre validade, identificação e conservação. Não é fácil para você tolerar uma dúvida nesses cuidados, mesmo quando todos querem começar logo.",
+          "atencao": "Você pode tentar verificar pessoalmente cada embalagem e deixar de perceber um problema na conservação do conjunto.",
+          "acao": "Separe o que está sem identificação, confirme as condições de conservação e peça ajuda para conferir as datas sem interromper os cuidados essenciais.",
           "status": "rascunho"
         }
       }
@@ -115,17 +115,17 @@
       "label": "2º lugar — quase ausente",
       "variants": {
         "1": {
-          "titulo": "Um relatório que pede segunda leitura",
-          "leitura": "Mesmo em segundo lugar, a Conformidade quase ausente tende a ter pouco espaço na sua rotina. Ao finalizar um relatório, você pode enviá-lo assim que a mensagem principal está clara, nem sempre voltando aos números.",
-          "atencao": "Um valor trocado pode enfraquecer a confiança no trabalho inteiro.",
-          "acao": "Antes de enviar, releia somente os números e as datas do documento.",
+          "titulo": "Uma reserva que ainda pede confirmação",
+          "leitura": "Ao reservar hospedagem para uma viagem de trabalho, você talvez se dê por satisfeito ao encontrar um quarto disponível. Pode passar sem muita conferência pelas datas ou pelo nome da unidade, especialmente quando quer resolver logo.",
+          "atencao": "Você pode descobrir só na chegada que a reserva foi feita para outro endereço.",
+          "acao": "Antes de confirmar, compare o endereço do hotel e as noites reservadas com sua agenda da viagem.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Reunião com uma pergunta de verificação",
-          "leitura": "Conferir a origem das informações costuma depender de um lembrete externo, já que a Conformidade aparece quase ausente. Em uma reunião de decisão, você pode aceitar uma proposta que parece boa sem perguntar de onde vieram os dados.",
-          "atencao": "Decisões aprovadas sem origem conhecida podem precisar ser desfeitas mais tarde.",
-          "acao": "Leve para a próxima reunião uma pergunta sobre a fonte dos dados apresentados.",
+          "titulo": "A pessoa certa na cópia",
+          "leitura": "Quando encaminha um convite de entrevista, você pode aproveitar uma conversa antiga sem conferir quem continua entre os destinatários. Essa checagem talvez não apareça por conta própria no momento do envio.",
+          "atencao": "Você pode expor o nome de uma candidatura a quem não participa da seleção.",
+          "acao": "Abra uma mensagem nova e escolha os destinatários diretamente na lista de quem conduzirá a entrevista.",
           "status": "rascunho"
         }
       }
@@ -136,17 +136,17 @@
       "label": "2º lugar — discreta",
       "variants": {
         "1": {
-          "titulo": "O cliente percebe o detalhe",
-          "leitura": "A Conformidade discreta pode aparecer em alguns momentos, mas tende a ter menos peso do que o seu fator mais forte. No atendimento a um cliente, você pode priorizar resolver a conversa e deixar o registro do combinado para depois.",
-          "atencao": "Sem registro, o cliente pode receber uma resposta diferente na próxima vez.",
-          "acao": "Ao encerrar cada atendimento, anote em uma linha o que foi prometido.",
+          "titulo": "O pacote que acabou de chegar",
+          "leitura": "Ao receber uma encomenda no escritório, você pode querer liberar logo a entrada e deixar a conferência para quem vai usar o material. Talvez só olhe com atenção se a caixa estiver visivelmente danificada.",
+          "atencao": "Você pode confirmar o recebimento de uma quantidade que não chegou.",
+          "acao": "Conte os volumes junto com o entregador e anote qualquer falta antes de confirmar o recebimento.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Uma lista curta antes de começar",
-          "leitura": "Com uma Conformidade discreta, a checagem do que recebe tende a acontecer quando a situação pede, não de forma automática. Ao iniciar um projeto, você pode preferir entrar em ação e descobrir as exigências pelo caminho.",
-          "atencao": "Requisitos descobertos tarde costumam custar mais tempo do que uma conversa inicial.",
-          "acao": "Escreva três condições que o resultado precisa cumprir antes do primeiro passo.",
+          "titulo": "A sala está mesmo disponível",
+          "leitura": "Para uma conversa presencial com um candidato, você talvez escolha uma sala que costuma estar vazia sem verificar a reserva. Conferir esse detalhe pode depender de alguém lembrar você.",
+          "atencao": "Você pode precisar interromper a entrevista porque outra equipe reservou o espaço.",
+          "acao": "Consulte a agenda da sala e reserve o período completo, incluindo o tempo de chegada da pessoa.",
           "status": "rascunho"
         }
       }
@@ -157,17 +157,17 @@
       "label": "2º lugar — moderada-baixa",
       "variants": {
         "1": {
-          "titulo": "Planilha conferida por amostra",
-          "leitura": "Ao lado do seu traço mais forte, a Conformidade moderada-baixa traz um cuidado com detalhes que aparece de vez em quando. Quando trabalha com uma planilha, você confia nas fórmulas que já funcionaram uma vez.",
-          "atencao": "Uma fórmula copiada para o lugar errado pode passar despercebida por semanas.",
-          "acao": "Escolha cinco linhas ao acaso e confira o resultado manualmente.",
+          "titulo": "Um brinde com o nome de alguém",
+          "leitura": "Ao separar brindes para os aniversariantes da empresa, você pode perceber um nome estranho e conferir a lista. Fora desses sinais, talvez se apoie no material que recebeu sem olhar cada identificação.",
+          "atencao": "Você pode entregar uma lembrança com o nome de outra pessoa e causar um constrangimento evitável.",
+          "acao": "Compare a etiqueta do presente com o nome da pessoa antes de colocá-lo na mesa dela.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "O manual que ninguém leu",
-          "leitura": "Sua atenção a padrões existe, ainda que em dose moderada-baixa, e costuma surgir quando algo parece fora do lugar. Diante de um novo sistema, você aprende testando e raramente consulta as orientações oficiais.",
-          "atencao": "Atalhos improvisados podem gerar erros que outras pessoas precisarão corrigir.",
-          "acao": "Leia a seção do manual referente à tarefa que você mais executa.",
+          "titulo": "O calendário depois do feriado",
+          "leitura": "Na montagem de uma escala, você pode olhar as datas com mais cuidado quando alguém comenta um feriado. Nos demais dias, tende a aproveitar a sequência habitual sem uma conferência tão demorada.",
+          "atencao": "Você pode manter uma pessoa escalada num dia em que o local estará fechado.",
+          "acao": "Cruze a escala com o calendário de funcionamento antes de divulgar os turnos.",
           "status": "rascunho"
         }
       }
@@ -178,17 +178,17 @@
       "label": "2º lugar — equilibrada",
       "variants": {
         "1": {
-          "titulo": "Um sistema novo aprendido com método",
-          "leitura": "Em segundo lugar e equilibrada, a Conformidade ajuda a dar acabamento ao que o seu fator mais forte inicia. Na implantação de uma ferramenta, você prefere entender as regras de uso antes de adotá-la de vez.",
-          "atencao": "Colegas mais rápidos podem se impacientar com a espera.",
-          "acao": "Compartilhe com a equipe um resumo das regras que você levantou.",
+          "titulo": "Uma passagem entre turnos",
+          "leitura": "Ao assumir a recepção depois de outro turno, você pode conferir os recados e seguir com os atendimentos sem precisar reconstruir toda a manhã. Ter as informações essenciais à mão ajuda você a trabalhar com tranquilidade.",
+          "atencao": "Você pode tratar como resolvido um recado que foi apenas anotado.",
+          "acao": "Pergunte quais recados ainda esperam resposta e identifique quem deve receber seu retorno.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Orçamento com margem de segurança",
-          "leitura": "Você consegue alternar entre agir e conferir, porque a Conformidade equilibrada acompanha de perto o seu traço principal. Ao montar um orçamento, você revisa os valores principais e reserva uma margem para imprevistos.",
-          "atencao": "Margens amplas demais podem tornar a proposta menos competitiva.",
-          "acao": "Justifique cada margem com um risco concreto que ela pretende cobrir.",
+          "titulo": "A foto que pode ser publicada",
+          "leitura": "Antes de colocar uma foto da equipe no mural da empresa, você pode verificar quem aparece e se a imagem está liberada. Esse cuidado cabe na tarefa sem impedir que você contribua com a escolha da foto.",
+          "atencao": "Você pode presumir que participar da foto significa concordar com sua divulgação.",
+          "acao": "Confirme a autorização das pessoas retratadas para o local em que você pretende publicar.",
           "status": "rascunho"
         }
       }
@@ -199,17 +199,17 @@
       "label": "2º lugar — presente",
       "variants": {
         "1": {
-          "titulo": "Padrão que ajuda quem chega",
-          "leitura": "A Conformidade presente reforça o seu traço principal com um cuidado perceptível pela qualidade. Ao receber uma pessoa nova na equipe, você valoriza explicar como as tarefas devem ser feitas.",
-          "atencao": "Muitas regras de uma vez podem deixar a pessoa insegura para começar.",
-          "acao": "Apresente primeiro as três regras mais importantes e as demais ao longo do mês.",
+          "titulo": "Amostras com história conhecida",
+          "leitura": "Ao guardar amostras de tecido no mostruário, você costuma manter junto a identificação de origem e a data de recebimento. Encontrar essas informações depois ajuda você a atender sem depender da memória.",
+          "atencao": "Você pode guardar uma amostra antiga como se ainda estivesse disponível para pedido.",
+          "acao": "Separe as amostras que precisam de confirmação e só as recoloque no mostruário depois da resposta de quem fornece o material.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Apresentação bem fundamentada",
-          "leitura": "Revisar antes de entregar é um hábito que tende a aparecer com frequência, sustentado pela Conformidade presente. Ao preparar uma apresentação, você seleciona dados confiáveis para dar peso aos seus argumentos.",
-          "atencao": "Excesso de números pode cansar a plateia.",
-          "acao": "Escolha um dado central por slide e deixe os demais para perguntas.",
+          "titulo": "Correspondência que chega às mãos certas",
+          "leitura": "Quando distribui correspondências no escritório, você costuma olhar o destinatário com atenção, sobretudo quando há nomes parecidos. Você valoriza que cada pessoa receba o que é seu sem exposição desnecessária.",
+          "atencao": "Você pode abrir uma correspondência para descobrir o setor e ultrapassar um limite de privacidade.",
+          "acao": "Confirme o setor pelo nome no cadastro interno e encaminhe o envelope fechado.",
           "status": "rascunho"
         }
       }
@@ -220,17 +220,17 @@
       "label": "2º lugar — marcante",
       "variants": {
         "1": {
-          "titulo": "Ferramenta nova sem medo de errar",
-          "leitura": "Próxima do seu fator mais forte, a Conformidade marcante deixa a busca por exatidão bem visível no dia a dia. Diante de um sistema novo, você prefere estudar todas as funções antes de usá-lo em tarefas reais.",
-          "atencao": "O estudo prolongado pode atrasar a adaptação da equipe.",
-          "acao": "Use a ferramenta em uma tarefa simples logo na primeira semana.",
+          "titulo": "Pedidos que não se repetem sem querer",
+          "leitura": "Ao cuidar dos pedidos de material de escritório, você costuma comparar o que já foi comprado com as solicitações novas. Uma repetição sem explicação chama bastante sua atenção e faz você voltar aos registros.",
+          "atencao": "Você pode segurar um pedido necessário por receio de duplicar uma compra que ainda não chegou.",
+          "acao": "Confira a previsão da compra anterior e pergunte a quem solicitou se a quantidade pendente atende à necessidade atual.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Orçamento fechado com segurança",
-          "leitura": "Critérios e procedimentos pesam bastante nas suas escolhas, graças a uma Conformidade marcante em segundo lugar. Ao preparar um orçamento, você confere cada item até ter certeza de que nada ficou de fora.",
-          "atencao": "O excesso de conferência pode fazer você perder a janela de aprovação.",
-          "acao": "Defina uma data de fechamento e trate ajustes posteriores como revisão.",
+          "titulo": "A chave de cada armário",
+          "leitura": "Na distribuição de armários da equipe, você dá bastante importância a manter o vínculo correto entre pessoa, número e chave. Uma identificação mal explicada dificulta que você considere a organização concluída.",
+          "atencao": "Você pode insistir no registro completo enquanto alguém precisa guardar seus pertences para começar o turno.",
+          "acao": "Entregue a chave com identificação confirmada e combine um momento no mesmo dia para completar os dados que faltam.",
           "status": "rascunho"
         }
       }
@@ -241,17 +241,17 @@
       "label": "2º lugar — muito marcante",
       "variants": {
         "1": {
-          "titulo": "Ensinar o padrão com leveza",
-          "leitura": "A qualidade exige bastante da sua atenção, e você busca critérios claros para explicar como uma tarefa deve ser feita. Ao orientar colegas, você explica com riqueza de detalhes como o trabalho deve ser feito.",
-          "atencao": "A pessoa pode sentir que qualquer desvio será visto como erro.",
-          "acao": "Diga claramente quais pontos são obrigatórios e quais podem ser adaptados.",
+          "titulo": "Certificados que representam o trabalho",
+          "leitura": "Preparar certificados de um curso exige muita conferência para você: nomes, presença e duração precisam fazer sentido juntos. Você sente forte necessidade de ter como sustentar cada certificado emitido.",
+          "atencao": "Você pode bloquear todos os certificados por causa da presença duvidosa de uma única pessoa.",
+          "acao": "Separe o caso ainda sem confirmação e conclua a emissão dos certificados cujos registros já estão completos.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Apresentação com foco",
-          "leitura": "Mesmo sem estar em primeiro lugar, a análise detalhada ocupa grande parte da sua atenção, com Conformidade muito marcante. Na preparação de uma apresentação, você reúne muitos dados para não deixar nenhuma pergunta sem resposta.",
-          "atencao": "O volume de informação pode diluir a mensagem principal.",
-          "acao": "Escreva em uma frase o que a plateia precisa lembrar e corte o que não a sustenta.",
+          "titulo": "Bagagens prontas para o trabalho",
+          "leitura": "Ao despachar materiais para uma feira, você quer saber com muita segurança o que vai em cada caixa e onde será entregue. Sem essa clareza, é difícil para você confiar que a equipe encontrará tudo de que precisa.",
+          "atencao": "Você pode continuar detalhando a lista quando as caixas já precisam sair para chegar a tempo.",
+          "acao": "Feche a identificação de cada caixa e fotografe seu conteúdo antes da coleta, deixando visível o contato de quem receberá.",
           "status": "rascunho"
         }
       }
@@ -262,17 +262,17 @@
       "label": "2º lugar — dominante",
       "variants": {
         "1": {
-          "titulo": "Comparar sem adiar a escolha",
-          "leitura": "Em segundo lugar, mas com intensidade dominante, a Conformidade torna a precisão uma exigência constante para você. Na escolha de um fornecedor, você analisa propostas em profundidade e busca referências adicionais.",
-          "atencao": "A busca por segurança total pode atrasar uma compra necessária.",
-          "acao": "Estabeleça quantas referências bastam e decida assim que as tiver.",
+          "titulo": "A nota que precisa fechar",
+          "leitura": "Quando uma cobrança de transporte chega com valores diferentes do combinado, você sente uma necessidade muito forte de esclarecer cada diferença. Deixar uma quantia sem explicação pode continuar ocupando sua atenção mesmo depois de outras tarefas chamarem você.",
+          "atencao": "Você pode reter a cobrança inteira, inclusive a parte reconhecida, enquanto busca o último esclarecimento.",
+          "acao": "Leve a diferença ao responsável pelo pagamento e combine como tratar o valor reconhecido sem perder o registro da contestação.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Documentação útil para todos",
-          "leitura": "O desejo de fazer certo tende a acompanhar cada etapa do seu trabalho, movido por uma Conformidade dominante logo atrás do fator principal. Ao registrar processos, você descreve cada passo com precisão para evitar interpretações diferentes.",
-          "atencao": "Documentos extensos podem afastar quem precisa consultá-los rapidamente.",
-          "acao": "Crie uma versão de uma página com os passos essenciais.",
+          "titulo": "Documentos que não podem sumir",
+          "leitura": "Na transferência de documentos físicos para outro prédio, você precisa ter certeza de que cada conjunto poderá ser localizado. A necessidade de manter tudo identificado e recuperável é muito forte para você, e uma caixa sem destino claro pode impedir que se sinta seguro para concluir a mudança.",
+          "atencao": "Você pode exigir acompanhar pessoalmente todo o transporte e ficar sem disponibilidade para resolver os desvios que surgirem.",
+          "acao": "Lacre e numere as caixas, combine quem confirmará a chegada e acompanhe de perto apenas o que não tiver recebimento confirmado.",
           "status": "rascunho"
         }
       }
@@ -283,17 +283,17 @@
       "label": "3º lugar — quase ausente",
       "variants": {
         "1": {
-          "titulo": "Apresentação com números conferidos",
-          "leitura": "A Conformidade quase ausente pode surgir de forma pontual, depois de outros traços mais usados por você. Ao preparar uma apresentação, você pode investir na mensagem e usar números que lembra de memória.",
-          "atencao": "Um dado impreciso diante da plateia chama mais atenção do que o argumento.",
-          "acao": "Confirme cada número dos slides com a fonte original na véspera.",
+          "titulo": "Um visitante na portaria",
+          "leitura": "Ao avisar que receberá uma visita, você talvez informe só o nome pelo qual conhece a pessoa. Pode não ocorrer a você conferir se a portaria precisa de outros dados para autorizar a entrada.",
+          "atencao": "Você pode deixar a visita esperando enquanto tenta completar o cadastro.",
+          "acao": "Pergunte à portaria quais dados são obrigatórios e peça essas informações antes do dia da visita.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Orçamento sem surpresas",
-          "leitura": "O detalhamento costuma depender do contexto, já que a Conformidade aparece quase ausente na terceira posição. Na elaboração de um orçamento, você pode estimar pelo conjunto e deixar os itens pequenos sem detalhamento.",
-          "atencao": "Pequenos custos esquecidos se somam e alteram o resultado final.",
-          "acao": "Liste os itens menores separadamente e revise o total depois disso.",
+          "titulo": "O cupom guardado no bolso",
+          "leitura": "Depois de pagar um táxi a serviço, você pode guardar o comprovante sem reparar se a impressão está legível. Examinar os dados talvez só venha à sua atenção quando precisar pedir o reembolso.",
+          "atencao": "Você pode encontrar um papel apagado quando precisar comprovar a despesa.",
+          "acao": "Fotografe o comprovante assim que o receber e confira se a data e o valor aparecem na imagem.",
           "status": "rascunho"
         }
       }
@@ -304,17 +304,17 @@
       "label": "3º lugar — discreta",
       "variants": {
         "1": {
-          "titulo": "Indicadores que contam a história",
-          "leitura": "Com a Conformidade discreta em terceiro lugar, a atenção a indicadores tende a ser menor do que a outros sinais. Ao acompanhar resultados, você pode se orientar mais pela sensação de progresso do que pelos números.",
-          "atencao": "A impressão de que tudo vai bem pode esconder um atraso que já começou.",
-          "acao": "Durante trinta dias, consulte um indicador fixo toda semana e anote a tendência.",
+          "titulo": "O aviso na porta",
+          "leitura": "Ao colocar um aviso de mudança de horário na entrada, você pode se concentrar na mensagem principal e não notar que o horário antigo continua no mural ao lado. Uma comparação entre os avisos talvez não aconteça sem um lembrete.",
+          "atencao": "Você pode deixar quem chega sem saber em qual informação confiar.",
+          "acao": "Retire o aviso antigo e leia o novo como alguém que não acompanhou a mudança.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Contrato lido até o fim",
-          "leitura": "A leitura minuciosa pode ficar reservada a situações que pareçam arriscadas, com uma Conformidade discreta. Ao receber um documento para assinar, você pode ler os pontos principais e confiar no restante.",
-          "atencao": "Cláusulas secundárias podem criar obrigações que você não esperava.",
-          "acao": "Separe dez minutos para ler as condições de prazo e cancelamento.",
+          "titulo": "Uma chamada com quem está longe",
+          "leitura": "Quando organiza uma conversa por vídeo com uma filial, você talvez escolha o horário pensando na sua própria agenda. Conferir a hora local de quem participa pode ficar para depois.",
+          "atencao": "Você pode marcar a conversa fora do expediente da outra equipe.",
+          "acao": "Veja a hora local da filial e inclua as duas referências de horário no convite.",
           "status": "rascunho"
         }
       }
@@ -325,17 +325,17 @@
       "label": "3º lugar — moderada-baixa",
       "variants": {
         "1": {
-          "titulo": "O processo que protege a equipe",
-          "leitura": "A Conformidade moderada-baixa entra como um recurso de checagem que você usa quando há tempo. Quando um procedimento parece burocrático, você tende a pular etapas para ganhar tempo.",
-          "atencao": "Etapas puladas podem deixar colegas sem a informação de que precisam.",
-          "acao": "Pergunte a quem criou o procedimento qual risco cada etapa evita.",
+          "titulo": "Um contato que mudou",
+          "leitura": "Ao procurar um cliente no cadastro, você pode conferir o telefone se uma ligação não completar, mas nem sempre examinar os outros dados. Seu cuidado com o registro tende a crescer quando aparece um sinal de desatualização.",
+          "atencao": "Você pode corrigir o telefone e manter um endereço antigo para o próximo envio.",
+          "acao": "Ao falar com o cliente, aproveite para confirmar também o endereço usado nas entregas.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Treinar com um exemplo correto",
-          "leitura": "Detalhes recebem sua atenção em momentos escolhidos, com a Conformidade moderada-baixa em terceiro lugar. Ao orientar alguém novo, você explica o objetivo e deixa o padrão de qualidade subentendido.",
-          "atencao": "A pessoa pode entregar algo diferente do esperado sem saber por quê.",
-          "acao": "Mostre um exemplo de trabalho bem feito no início da orientação.",
+          "titulo": "A impressão antes de muitas cópias",
+          "leitura": "Para imprimir apostilas de um encontro, você pode dar uma olhada nas páginas e aprofundar a conferência se algo parecer estranho. Um arquivo de aparência conhecida tende a receber menos atenção.",
+          "atencao": "Você pode descobrir a falta de uma página só depois de imprimir todo o material.",
+          "acao": "Imprima um exemplar e folheie do início ao fim antes de liberar as outras cópias.",
           "status": "rascunho"
         }
       }
@@ -346,17 +346,17 @@
       "label": "3º lugar — equilibrada",
       "variants": {
         "1": {
-          "titulo": "Processo revisado com critério",
-          "leitura": "Depois de dois traços mais fortes, a Conformidade equilibrada oferece um cuidado com padrões que você pode acionar com facilidade. Quando um processo apresenta falhas, você investiga em que etapa o padrão deixou de ser seguido.",
-          "atencao": "Focar na etapa falha pode esconder um problema de desenho do processo.",
-          "acao": "Converse com quem executa e pergunte se a regra faz sentido na prática.",
+          "titulo": "Agenda aberta para o atendimento",
+          "leitura": "Ao abrir horários extras de atendimento, você pode conferir a disponibilidade das salas e de quem vai trabalhar. Essa verificação ajuda você a oferecer opções que possam ser cumpridas sem transformar a agenda numa tarefa demorada.",
+          "atencao": "Você pode conferir a sala e esquecer que a pessoa responsável precisa de uma pausa entre atendimentos.",
+          "acao": "Inclua os intervalos de preparação e descanso antes de disponibilizar os horários.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Compra comparada",
-          "leitura": "Seu senso de método aparece de forma estável, ainda que em terceiro plano, por meio de uma Conformidade equilibrada. Ao escolher um fornecedor, você compara propostas com critérios definidos antes da decisão.",
-          "atencao": "A comparação pode se estender se novos critérios surgirem no meio do caminho.",
-          "acao": "Feche a lista de critérios antes de abrir as propostas.",
+          "titulo": "O material volta a circular",
+          "leitura": "Quando recebe de volta um equipamento emprestado a outra área, você pode verificar seu estado e os acessórios antes de guardá-lo. Você encontra utilidade nessa conferência para que o próximo uso comece bem.",
+          "atencao": "Você pode conferir o aparelho e não notar que a fonte ficou com a outra equipe.",
+          "acao": "Compare o que voltou com a relação de acessórios e peça a devolução do que estiver faltando.",
           "status": "rascunho"
         }
       }
@@ -367,17 +367,17 @@
       "label": "3º lugar — presente",
       "variants": {
         "1": {
-          "titulo": "Documentar o essencial",
-          "leitura": "Mesmo em terceiro lugar, a Conformidade presente traz uma preocupação real com a qualidade. Ao fim de um projeto, você registra aprendizados e decisões para consultas futuras.",
-          "atencao": "Documentos longos tendem a não ser lidos por quem precisa deles.",
-          "acao": "Resuma cada aprendizado em uma frase e uma recomendação.",
+          "titulo": "Uma campanha com informações atuais",
+          "leitura": "Ao atualizar o mural de benefícios da empresa, você costuma conferir contatos e condições de uso. Para você, uma orientação só ajuda de verdade quando a pessoa consegue utilizá-la.",
+          "atencao": "Você pode manter um contato correto, mas divulgar uma condição que já deixou de valer.",
+          "acao": "Confirme a validade do benefício com o responsável e inclua no aviso a data da atualização.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Auditoria preparada com calma",
-          "leitura": "Você tende a perceber inconsistências com facilidade, apoiado por uma Conformidade presente atrás de dois outros traços. Diante de uma auditoria, você organiza comprovações com antecedência e confere se estão completas.",
-          "atencao": "A preparação pode tomar tempo de entregas que também têm prazo.",
-          "acao": "Reserve um horário fixo por semana para a organização, durante trinta dias.",
+          "titulo": "Uma devolução que pode ser acompanhada",
+          "leitura": "Ao devolver um produto comprado para o escritório, você costuma guardar o comprovante de postagem e relacioná-lo ao pedido. Você quer conseguir esclarecer o caminho da devolução se alguém perguntar depois.",
+          "atencao": "Você pode guardar os papéis e presumir que o dinheiro já voltou para a empresa.",
+          "acao": "Acompanhe a devolução até a confirmação do crédito e mantenha essa confirmação junto ao pedido.",
           "status": "rascunho"
         }
       }
@@ -388,17 +388,17 @@
       "label": "3º lugar — marcante",
       "variants": {
         "1": {
-          "titulo": "Revisão que também reconhece",
-          "leitura": "A Conformidade marcante tem força própria, mesmo ocupando a terceira posição entre seus traços. Ao revisar o trabalho da equipe, você costuma encontrar inconsistências que passam despercebidas aos outros.",
-          "atencao": "Apontar muitos pontos de uma vez pode desmotivar quem fez o trabalho.",
-          "acao": "Comente primeiro os dois pontos de maior impacto e reconheça o que está correto.",
+          "titulo": "A versão certa no catálogo",
+          "leitura": "Ao atualizar um catálogo de produtos, você presta bastante atenção às diferenças entre modelos parecidos. Medidas e descrições imprecisas incomodam você porque podem levar alguém a escolher o produto errado.",
+          "atencao": "Você pode continuar ajustando frases sem perceber que uma fotografia ainda mostra o modelo anterior.",
+          "acao": "Compare cada foto com a identificação do produto antes de dedicar mais tempo ao acabamento das descrições.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Testes com fim definido",
-          "leitura": "Normas e critérios fazem diferença para você, e a Conformidade marcante em terceiro lugar mostra isso com clareza. Antes de liberar uma entrega, você testa vários cenários para ter certeza de que nada falhará.",
-          "atencao": "Buscar a ausência total de risco pode impedir que a entrega gere valor.",
-          "acao": "Defina com antecedência quais testes são suficientes para liberar o trabalho.",
+          "titulo": "Uma inscrição sem dados expostos",
+          "leitura": "Na organização de inscrições para uma atividade da empresa, você costuma examinar com cuidado quais informações serão pedidas e quem poderá vê-las. Proteger esses dados importa bastante para você, mesmo que não seja o centro do evento.",
+          "atencao": "Você pode acrescentar perguntas para ter um cadastro completo e acabar recolhendo informações sem uso definido.",
+          "acao": "Retire as perguntas que não ajudam a realizar a atividade e restrinja o acesso às respostas a quem precisa delas.",
           "status": "rascunho"
         }
       }
@@ -409,17 +409,17 @@
       "label": "4º lugar — quase ausente",
       "variants": {
         "1": {
-          "titulo": "E-mail revisado antes do envio",
-          "leitura": "Releituras e conferências tendem a ter pouco espaço na sua rotina, com a Conformidade quase ausente em último lugar. Ao responder mensagens importantes, você pode escrever rápido e enviar sem reler.",
-          "atencao": "Um anexo esquecido ou um nome errado pode gerar retrabalho e constrangimento.",
-          "acao": "Adote uma pausa breve para reler destinatários e anexos antes de enviar.",
+          "titulo": "Um guarda-volumes no fim do evento",
+          "leitura": "Ao recolher objetos esquecidos depois de um evento da empresa, você pode juntá-los num só lugar sem anotar onde foram encontrados. Talvez essa identificação não venha à sua atenção enquanto você libera o espaço.",
+          "atencao": "Você pode ter dificuldade para distinguir objetos parecidos quando alguém vier buscar o seu.",
+          "acao": "Prenda em cada objeto uma etiqueta com o local e o dia em que foi encontrado.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Pesquisa antes da escolha",
-          "leitura": "Comparar opções com calma costuma depender de um motivo claro, já que a Conformidade é o traço que você menos usa. Ao comprar um equipamento para a equipe, você pode escolher o primeiro que atende à necessidade imediata sem comparar a garantia e o prazo de entrega.",
-          "atencao": "Sem comparação, uma alternativa mais adequada pode ficar de fora.",
-          "acao": "Compare pelo menos duas opções usando os mesmos critérios.",
+          "titulo": "O anexo que acompanha o pedido",
+          "leitura": "Ao pedir impressão de um material à gráfica, você talvez escolha depressa um arquivo com o nome conhecido. Conferir a data da versão pode não fazer parte desse movimento inicial.",
+          "atencao": "Você pode mandar imprimir informações que já foram substituídas.",
+          "acao": "Abra o arquivo escolhido e confirme a data do conteúdo antes de anexá-lo ao pedido.",
           "status": "rascunho"
         }
       }
@@ -430,17 +430,17 @@
       "label": "4º lugar — discreta",
       "variants": {
         "1": {
-          "titulo": "Registro que evita retrabalho",
-          "leitura": "Registrar detalhes pode depender de um pedido claro ou de uma necessidade percebida, com Conformidade discreta. Ao concluir uma etapa do trabalho, você pode seguir para a próxima sem documentar o que foi feito.",
-          "atencao": "Quem continuar a tarefa pode repetir passos ou desfazer decisões.",
-          "acao": "Mantenha por trinta dias um registro curto ao fim de cada etapa concluída.",
+          "titulo": "Uma vaga para a visita",
+          "leitura": "Quando recebe alguém que vem de carro ao escritório, você pode se lembrar da vaga sem perguntar as condições de acesso. Essa conferência talvez só surja quando a pessoa estiver chegando.",
+          "atencao": "Você pode oferecer uma vaga que não comporta o veículo ou exige autorização prévia.",
+          "acao": "Confirme com a portaria as condições da vaga e encaminhe as orientações à visita antes da saída dela.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Auditoria sem susto",
-          "leitura": "Organizar papéis com antecedência tende a exigir esforço, porque a Conformidade discreta é o seu recurso menos acionado. Quando uma auditoria se aproxima, você pode reunir os documentos apenas no último momento.",
-          "atencao": "A pressa final aumenta a chance de faltar uma comprovação importante.",
-          "acao": "Guarde os comprovantes em uma pasta única assim que cada tarefa termina.",
+          "titulo": "O tamanho de cada uniforme",
+          "leitura": "Ao recolher pedidos de uniforme, você talvez aceite os tamanhos informados de memória sem consultar a tabela da peça. Comparar medidas pode parecer dispensável até aparecer uma dúvida.",
+          "atencao": "Você pode encaminhar um pedido que não serve, mesmo com o tamanho escrito corretamente.",
+          "acao": "Disponibilize a tabela de medidas do fornecedor e peça a confirmação do tamanho com base nela.",
           "status": "rascunho"
         }
       }
@@ -451,17 +451,17 @@
       "label": "4º lugar — moderada-baixa",
       "variants": {
         "1": {
-          "titulo": "Um teste a mais antes de entregar",
-          "leitura": "A Conformidade moderada-baixa ocupa o último lugar, mas ainda oferece uma checagem ocasional. Ao entregar uma solução, você confia que funciona porque deu certo na primeira tentativa.",
-          "atencao": "Situações menos comuns podem revelar falhas depois da entrega.",
-          "acao": "Teste a solução em um caso diferente daquele que você usou para criá-la.",
+          "titulo": "Uma tradução para quem vai ler",
+          "leitura": "Ao adaptar um aviso para colegas de outra língua, você pode conferir uma expressão que parece estranha e confiar no restante da tradução. Seu cuidado tende a se concentrar no ponto que chama atenção.",
+          "atencao": "Você pode preservar uma frase compreensível para você, mas ambígua para quem precisa seguir a orientação.",
+          "acao": "Peça a alguém fluente que explique, com as próprias palavras, o que o aviso orienta a fazer.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Agenda com informações completas",
-          "leitura": "Procedimentos detalhados ficam em segundo plano para você, com a Conformidade moderada-baixa na quarta posição. Ao marcar compromissos com outras áreas, você combina o essencial e deixa os detalhes para a conversa.",
-          "atencao": "Participantes sem contexto chegam despreparados e a reunião rende menos.",
-          "acao": "Inclua no convite o objetivo e o material que cada pessoa deve trazer.",
+          "titulo": "Doações com destino conhecido",
+          "leitura": "Numa coleta de doações no trabalho, você pode olhar o estado geral dos itens e examinar melhor apenas os que parecem danificados. A adequação de cada peça ao local de destino talvez receba menos atenção.",
+          "atencao": "Você pode encaminhar materiais bem conservados que a instituição não consegue utilizar.",
+          "acao": "Consulte a lista de itens aceitos e separe o que precisa de outro destino antes de embalar.",
           "status": "rascunho"
         }
       }
@@ -472,17 +472,17 @@
       "label": "4º lugar — equilibrada",
       "variants": {
         "1": {
-          "titulo": "Testar o que o usuário vai viver",
-          "leitura": "Mesmo em último lugar, a Conformidade equilibrada mantém um cuidado com padrões ao seu alcance. Antes de entregar uma solução, você testa alguns cenários para confirmar que ela funciona.",
-          "atencao": "Testar casos improváveis pode atrasar o uso de algo já adequado.",
-          "acao": "Priorize os testes pelos cenários que o usuário realmente vai enfrentar.",
+          "titulo": "Um encontro em que todos entram",
+          "leitura": "Ao preparar um encontro presencial da equipe, você pode conferir as condições de acesso ao espaço e fazer ajustes práticos no acolhimento. O cuidado com esses detalhes ajuda você a tornar a participação possível sem complicar a organização.",
+          "atencao": "Você pode considerar apenas a entrada do prédio e esquecer o caminho até a sala.",
+          "acao": "Percorra a entrada, o trajeto e os banheiros, levando em conta as necessidades informadas pelos participantes.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Planejamento com etapas claras",
-          "leitura": "Seus outros traços aparecem antes, mas a Conformidade equilibrada garante uma revisão quando você decide fazê-la. Ao planejar o mês, você define etapas e verifica se os recursos estão disponíveis.",
-          "atencao": "Um plano detalhado demais pode ficar rígido quando algo inesperado acontece.",
-          "acao": "Deixe um espaço livre no planejamento para ajustes semanais.",
+          "titulo": "Um livro que pode ser encontrado",
+          "leitura": "Ao emprestar um livro da biblioteca do escritório, você pode registrar quem levou e combinar a devolução. Essa organização serve como apoio para o uso compartilhado, sem precisar ocupar toda a sua atenção.",
+          "atencao": "Você pode manter o empréstimo em aberto mesmo depois de o livro voltar para uma prateleira diferente.",
+          "acao": "Combine um ponto único de devolução e confira ali os livros antes de encerrar os empréstimos.",
           "status": "rascunho"
         }
       }

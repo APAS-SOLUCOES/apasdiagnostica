@@ -12,7 +12,7 @@
           "titulo": "Pausa apoiada na reunião",
           "leitura": "A Estabilidade quase ausente na terceira posição sugere pouca sustentação espontânea de um ritmo paciente de escuta. Em reunião de acompanhamento, pode haver avanço para o próximo assunto antes da conclusão dos relatos.",
           "atencao": "Cobrar atenção prolongada sem orientar a prática pode aumentar interrupções e deixar impedimentos sem exame.",
-          "acao": "Ofereça apoio com uma pauta curta e treine a espera até o encerramento de cada relato. Em 30 dias, observe se os impedimentos foram ouvidos antes dos encaminhamentos.",
+          "acao": "Ofereça apoio com uma pauta curta e treine a espera até o encerramento de cada relato. Ao fim de 30 dias, confira em quantas reuniões alguém precisou retomar uma dificuldade que tinha ficado sem resposta.",
           "status": "rascunho"
         },
         "2": {
@@ -325,28 +325,28 @@
       "variants": {
         "1": {
           "titulo": "Continuidade compatível com autonomia",
-          "leitura": "A constância pode apoiar uma rotina compartilhada em um conjunto de fatores com pesos próximos. Ao delegar uma rotina de suporte, pode haver acompanhamento previsível sem necessidade de manter todas as decisões centralizadas.",
+          "leitura": "A constância integra um repertório equilibrado, com espaço também para iniciativa, comunicação e análise. Ao delegar uma rotina de suporte, pode haver acompanhamento previsível sem necessidade de manter todas as decisões centralizadas.",
           "atencao": "Usar apenas a posição para restringir responsabilidades pode desperdiçar capacidade de sustentar a equipe.",
           "acao": "Delegue a rotina com critérios de escalonamento e cobre a preservação dos retornos combinados. Em 30 dias, verifique se o suporte permaneceu regular com decisões distribuídas.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Pactuação paciente com fechamento",
-          "leitura": "Com fatores de pesos próximos, a escuta paciente pode acompanhar a construção de compromissos viáveis. Ao ajustar responsabilidades entre áreas, pode haver escuta das necessidades e disposição para estabelecer uma rotina viável.",
+          "leitura": "Ao ajustar responsabilidades entre áreas, você pode ouvir as necessidades sem deixar de buscar o fechamento do acordo. A paciência atua junto de outros recursos do perfil, permitindo combinar consideração pelas rotinas e compromissos viáveis.",
           "atencao": "A busca de acomodação pode deixar indefinida a responsabilidade por concluir o acordo.",
           "acao": "Defina quem consolida a pactuação e solicite registro das condições de continuidade. Em 30 dias, observe se as responsabilidades acordadas se traduziram em colaboração regular.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Adaptação com referências preservadas",
-          "leitura": "A organização da transição pode conciliar continuidade e abertura a um novo rumo, com fatores de pesos próximos. Na mudança de prioridade, pode haver aceitação do novo direcionamento quando as referências de continuidade ficam claras.",
+          "leitura": "A organização da transição pode preservar referências úteis sem afastar a abertura a outro rumo. Na mudança de prioridade, esse equilíbrio permite acolher o novo direcionamento e esclarecer como o trabalho terá continuidade.",
           "atencao": "Tomar pedidos de previsibilidade como oposição pode levar a mudanças com preparação insuficiente.",
           "acao": "Explique os motivos da troca e cobre um plano enxuto para preservar apoios essenciais. Em 30 dias, acompanhe se a equipe adotou a nova direção sem perder as referências de suporte.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Integração gradual com independência",
-          "leitura": "Fatores com pesos próximos permitem recorrer ao suporte continuado junto de outras respostas às necessidades da equipe. Na integração de um colega, pode haver paciência para acompanhar a aprendizagem e ajustar a frequência de ajuda.",
+          "leitura": "Na integração de um colega, acompanhar a aprendizagem pode ser tão acessível quanto cobrar iniciativa ou esclarecer critérios. Esse repertório equilibrado permite ajustar a frequência da ajuda às necessidades observadas.",
           "atencao": "Subestimar essa disponibilidade pela classificação relativa pode reduzir o suporte oferecido na adaptação.",
           "acao": "Atribua o acompanhamento com momentos de revisão e peça feedback sobre a autonomia adquirida. Em 30 dias, confira se a ajuda diminuiu conforme aumentou a segurança nas atividades usuais.",
           "status": "rascunho"

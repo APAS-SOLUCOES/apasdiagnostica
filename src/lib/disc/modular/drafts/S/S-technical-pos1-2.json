@@ -11,28 +11,28 @@
         "1": {
           "titulo": "Delegação com continuidade — equilibrada",
           "leitura": "A Estabilidade equilibrada aparece em proporção próxima à dos demais fatores, sem preferência comportamental predominante. Na delegação de uma rotina, a continuidade da execução pode se ajustar às exigências de cada situação.",
-          "atencao": "Na gestão de delegação com Estabilidade equilibrada, o risco está em impor previsibilidade onde o contexto pede ajuste.",
+          "atencao": "Exigir autorização para cada ajuste da rotina pode esvaziar a autonomia que a delegação deveria criar.",
           "acao": "Combine limites de autonomia e pontos de passagem para a rotina delegada. Ao longo de trinta dias, observe se o acompanhamento ajuda a sustentar a responsabilidade sem restringir ajustes necessários.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Negociação com continuidade — equilibrada",
-          "leitura": "A primeira posição da Estabilidade equilibrada não caracteriza predominância no perfil. Em uma negociação, a busca de compromissos previsíveis pode dividir espaço com iniciativa e análise das condições.",
-          "atencao": "Na gestão de negociação com Estabilidade equilibrada, o risco está em impor previsibilidade onde o contexto pede ajuste.",
+          "leitura": "Na negociação, a busca de compromissos previsíveis pode conviver com iniciativa e análise das condições. A paciência integra esse equilíbrio, sem determinar sozinha a condução do acordo.",
+          "atencao": "Fixar condições antes de ouvir as restrições da outra parte pode produzir um acordo previsível, mas inviável.",
           "acao": "Estabeleça quais condições justificam rever o acordo e acompanhe a viabilidade dos compromissos ao longo de trinta dias. Preserve espaço para negociar mudanças quando as necessidades das partes se alterarem.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Mudança de prioridade com continuidade — equilibrada",
           "leitura": "Ritmo e constância têm peso semelhante ao dos demais recursos, com Estabilidade equilibrada. Diante de uma mudança de prioridade, a preparação para alterar a rotina pode ocorrer sem resistência acentuada.",
-          "atencao": "Na gestão de mudança de prioridade com Estabilidade equilibrada, o risco está em impor previsibilidade onde o contexto pede ajuste.",
+          "atencao": "Conservar todas as atividades anteriores pode sobrepor demandas e deixar a nova prioridade sem capacidade de execução.",
           "acao": "Defina uma sequência de transição e identifique as atividades a interromper. Nas semanas seguintes, verifique se as referências preservadas ajudam a equipe a adotar a nova prioridade.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Integração de colega com continuidade — equilibrada",
           "leitura": "A Estabilidade equilibrada convive com os outros três fatores em proporção semelhante. Na integração de um colega, o suporte paciente à aprendizagem pode ser combinado com cobrança de autonomia.",
-          "atencao": "Na gestão de integração de colega com Estabilidade equilibrada, o risco está em impor previsibilidade onde o contexto pede ajuste.",
+          "atencao": "Um roteiro único de integração pode manter ajuda onde já existe autonomia e faltar justamente na etapa mais difícil.",
           "acao": "Ofereça um roteiro de aprendizagem com retirada gradual do acompanhamento. Confirme, durante o primeiro mês, quais dúvidas ainda exigem suporte e quais tarefas já podem ser realizadas com autonomia.",
           "status": "rascunho"
         }
@@ -45,30 +45,30 @@
       "variants": {
         "1": {
           "titulo": "Reunião com continuidade principal — presente",
-          "leitura": "A Estabilidade presente na primeira posição orienta a atuação pelo ritmo, pela paciência e pela continuidade. Em reunião, a escuta antes dos encaminhamentos tende a favorecer o andamento regular da pauta.",
-          "atencao": "Na gestão de reunião com Estabilidade presente em posição principal, o risco está em ampliar responsabilidades de apoio sem discutir capacidade.",
-          "acao": "Para orientar reunião com esse recurso principal em intensidade presente, delegue a continuidade com espaço para comunicar limites e adote uma pauta com espaço para ouvir e decidir. Observe em 30 dias a participação acompanhada de decisões no contexto de reunião, verificando se o suporte principal em intensidade presente precisa de ajuste.",
+          "leitura": "Em reunião, você tende a dar continuidade à pauta ouvindo os participantes antes de encaminhar decisões. Essa escuta paciente ajuda a manter um andamento regular.",
+          "atencao": "Contar sempre com a mesma pessoa para acolher dúvidas e registrar encaminhamentos pode sobrecarregá-la e reduzir sua participação nas decisões.",
+          "acao": "Distribua a facilitação e o registro da próxima reunião entre duas pessoas. Encerre cada tema com decisão, responsável e prazo, sem atribuir automaticamente o acompanhamento a quem mais escutou.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Feedback com continuidade principal — presente",
-          "leitura": "A recepção de orientações tende a ser paciente e cuidadosa, característica associada à Estabilidade presente. Em uma conversa de feedback, há disposição para ouvir antes de propor ajustes.",
-          "atencao": "Na gestão de feedback com Estabilidade presente em posição principal, o risco está em ampliar responsabilidades de apoio sem discutir capacidade.",
-          "acao": "Para orientar feedback com esse recurso principal em intensidade presente, delegue a continuidade com espaço para comunicar limites e adote um acordo que diferencie concordância e compreensão. Observe em 30 dias a aplicação do ajuste solicitado no contexto de feedback, verificando se o suporte principal em intensidade presente precisa de ajuste.",
+          "leitura": "Durante um feedback, costuma haver espaço para ouvir a orientação antes de responder ou propor ajustes. A conversa pode avançar com cuidado, sem exigir uma reação imediata.",
+          "atencao": "Ouvir sem contestar não confirma compreensão nem disponibilidade para executar o ajuste solicitado.",
+          "acao": "Depois de apresentar um exemplo observado, peça que a pessoa descreva o que fará diferente. Combinem uma situação da semana seguinte para verificar a aplicação e discutir obstáculos.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Prazo com continuidade principal — presente",
           "leitura": "A constância favorece o acompanhamento das etapas sem depender de cobranças a todo momento. Num projeto com entrega na sexta-feira, a execução tende a avançar em blocos diários, permitindo identificar atrasos antes do fechamento.",
-          "atencao": "Na gestão de prazo com Estabilidade presente em posição principal, o risco está em ampliar responsabilidades de apoio sem discutir capacidade.",
-          "acao": "Para orientar prazo com esse recurso principal em intensidade presente, delegue a continuidade com espaço para comunicar limites e adote marcos de entrega e avisos de impedimento. Observe em 30 dias a continuidade entre as entregas no contexto de prazo, verificando se o suporte principal em intensidade presente precisa de ajuste.",
+          "atencao": "A regularidade das entregas pode levar a liderança a acrescentar demandas sem rever a capacidade disponível até sexta-feira.",
+          "acao": "Revise os blocos diários com quem executa e identifique qual tarefa sairá se entrar uma demanda extra. Na quarta-feira, confira a etapa concluída e qualquer dependência que ameace a entrega.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Conflito com continuidade principal — presente",
           "leitura": "A paciência ajuda a preservar cooperação quando surge um desacordo. Se dois colegas divergem sobre a cobertura de uma ausência, há disposição para ouvir as necessidades antes de organizar a divisão do trabalho.",
-          "atencao": "Na gestão de conflito com Estabilidade presente em posição principal, o risco está em ampliar responsabilidades de apoio sem discutir capacidade.",
-          "acao": "Para orientar conflito com esse recurso principal em intensidade presente, delegue a continuidade com espaço para comunicar limites e adote um registro da divergência e da solução acordada. Observe em 30 dias a resolução efetiva do desacordo no contexto de conflito, verificando se o suporte principal em intensidade presente precisa de ajuste.",
+          "atencao": "A disposição para cooperar pode acabar transformando quem escuta em substituto permanente de quem está ausente.",
+          "acao": "Liste as tarefas da cobertura e distribua cada uma com seu responsável. Ao fim da ausência, confira as horas adicionais e devolva explicitamente as atribuições temporárias.",
           "status": "rascunho"
         }
       }
@@ -80,30 +80,30 @@
       "variants": {
         "1": {
           "titulo": "Delegação com continuidade principal — marcante",
-          "leitura": "A Estabilidade marcante coloca a continuidade como referência central da execução. Na delegação de uma rotina, a tendência é preservar o fluxo conhecido e evitar alterações bruscas.",
-          "atencao": "Na gestão de delegação com Estabilidade marcante em posição principal, o risco está em preservar a cadência mesmo quando os desvios exigem revisão.",
-          "acao": "Para orientar delegação com esse recurso principal em intensidade marcante, cobre revisão do fluxo quando surgirem desvios e adote limites de autonomia e critérios de passagem. Observe em 30 dias a sustentação da responsabilidade recebida no contexto de delegação, verificando se o suporte principal em intensidade marcante precisa de ajuste.",
+          "leitura": "Ao delegar uma rotina, você tende a proteger de forma consistente o fluxo que já funciona. Alterações bruscas no modo de executar podem exigir uma preparação cuidadosa.",
+          "atencao": "Cobrar apenas a repetição do fluxo conhecido pode esconder falhas que a pessoa delegada já percebeu, mas não se sente autorizada a corrigir.",
+          "acao": "Escolha com a pessoa um desvio recorrente da rotina e autorize um ajuste delimitado. Compare o retrabalho de três execuções antes de incorporar a mudança.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Negociação com continuidade principal — marcante",
-          "leitura": "Compromissos previsíveis têm peso elevado nas escolhas, efeito da Estabilidade marcante no topo do perfil. Em negociações, acordos que mantêm o funcionamento atual tendem a ser preferidos.",
-          "atencao": "Na gestão de negociação com Estabilidade marcante em posição principal, o risco está em preservar a cadência mesmo quando os desvios exigem revisão.",
-          "acao": "Para orientar negociação com esse recurso principal em intensidade marcante, cobre revisão do fluxo quando surgirem desvios e adote condições explícitas para revisar o combinado. Observe em 30 dias a viabilidade dos compromissos assumidos no contexto de negociação, verificando se o suporte principal em intensidade marcante precisa de ajuste.",
+          "leitura": "Entre uma condição nova e um compromisso conhecido, a negociação tende a favorecer a alternativa que preserva o funcionamento atual. A previsibilidade pesa bastante na aceitação de mudanças.",
+          "atencao": "A preferência forte por manter o acordo pode sustentar condições que já prejudicam a operação de uma das partes.",
+          "acao": "Abra a próxima negociação com um dado de capacidade ou custo que tenha mudado. Registre qual condição será revista e em que data as partes confirmarão sua viabilidade.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Mudança de prioridade com continuidade principal — marcante",
           "leitura": "Preservar o fluxo conhecido tem importância expressiva na reorganização do trabalho. Quando uma urgência interrompe uma rotina de atendimento, pode haver esforço para concluir os casos abertos antes de adotar a nova sequência.",
-          "atencao": "Na gestão de mudança de prioridade com Estabilidade marcante em posição principal, o risco está em preservar a cadência mesmo quando os desvios exigem revisão.",
-          "acao": "Para orientar mudança de prioridade com esse recurso principal em intensidade marcante, cobre revisão do fluxo quando surgirem desvios e adote uma sequência de transição com interrupções definidas. Observe em 30 dias a adoção da nova sequência de trabalho no contexto de mudança de prioridade, verificando se o suporte principal em intensidade marcante precisa de ajuste.",
+          "atencao": "Concluir todos os atendimentos abertos antes da mudança pode deixar a urgência descoberta e transferir o atraso para outra equipe.",
+          "acao": "Classifique os casos abertos entre concluir, transferir e suspender. Dê destino e responsável a cada grupo antes de iniciar a nova fila e confira os casos sem encaminhamento no fim do turno.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Integração de colega com continuidade principal — marcante",
           "leitura": "O acompanhamento paciente recebe atenção intensa durante a aprendizagem. Na chegada de um colega ao atendimento, há disposição para repetir a demonstração e conferir sua segurança antes de retirar o suporte.",
-          "atencao": "Na gestão de integração de colega com Estabilidade marcante em posição principal, o risco está em preservar a cadência mesmo quando os desvios exigem revisão.",
-          "acao": "Para orientar integração de colega com esse recurso principal em intensidade marcante, cobre revisão do fluxo quando surgirem desvios e adote um roteiro com retirada gradual de acompanhamento. Observe em 30 dias a conquista de autonomia na rotina no contexto de integração de colega, verificando se o suporte principal em intensidade marcante precisa de ajuste.",
+          "atencao": "Repetir demonstrações até obter segurança completa pode prolongar o treinamento sem testar a autonomia já adquirida.",
+          "acao": "Após uma demonstração, acompanhe uma execução feita pelo colega sem instruções passo a passo. Anote os erros que realmente exigem novo treino e retire ajuda nas etapas dominadas.",
           "status": "rascunho"
         }
       }
@@ -115,30 +115,30 @@
       "variants": {
         "1": {
           "titulo": "Reunião com continuidade principal — muito marcante",
-          "leitura": "Com Estabilidade muito marcante, a preservação do ritmo de trabalho torna-se um critério recorrente. Em reunião que propõe mudanças, a escuta tende a ser cuidadosa, e a adesão pode exigir preparação prévia.",
-          "atencao": "Na gestão de reunião com Estabilidade muito marcante em posição principal, o risco está em adiar decisões necessárias para evitar desconforto com alterações.",
-          "acao": "Para orientar reunião com esse recurso principal em intensidade muito marcante, determine marcos de adaptação e prepare as alterações e adote uma pauta com espaço para ouvir e decidir. Observe em 30 dias a participação acompanhada de decisões no contexto de reunião, verificando se o suporte principal em intensidade muito marcante precisa de ajuste.",
+          "leitura": "Quando uma reunião propõe mudar o trabalho, você tende a examinar com bastante cuidado o que será interrompido. A escuta pode ser longa, e a adesão costuma depender de preparação prévia.",
+          "atencao": "Retomar todas as dúvidas a cada encontro pode manter uma mudança necessária em discussão, mesmo quando já há condições de começar.",
+          "acao": "Envie antes da reunião o que muda e o que permanece. No encontro, separe impedimentos de desconfortos e encerre com uma decisão e a data do primeiro passo, reservando as demais dúvidas para a revisão.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Feedback com continuidade principal — muito marcante",
-          "leitura": "A Estabilidade muito marcante favorece uma assimilação gradual de orientações. Depois de um feedback, a aplicação dos ajustes tende a ocorrer passo a passo, com necessidade de tempo para consolidar.",
-          "atencao": "Na gestão de feedback com Estabilidade muito marcante em posição principal, o risco está em adiar decisões necessárias para evitar desconforto com alterações.",
-          "acao": "Para orientar feedback com esse recurso principal em intensidade muito marcante, determine marcos de adaptação e prepare as alterações e adote um acordo que diferencie concordância e compreensão. Observe em 30 dias a aplicação do ajuste solicitado no contexto de feedback, verificando se o suporte principal em intensidade muito marcante precisa de ajuste.",
+          "leitura": "Depois de um feedback, consolidar cada passo tende a ser muito importante antes de ampliar o ajuste. Há forte preferência por incorporar a orientação gradualmente, com tempo para firmar a nova prática.",
+          "atencao": "Conceder tempo de adaptação sem delimitar avanços pode fazer o feedback terminar em acolhimento, mas sem alteração observável da prática.",
+          "acao": "Divida o ajuste em dois comportamentos verificáveis e marque quando cada um deverá aparecer. Examine um exemplo real no primeiro retorno antes de ampliar a mudança.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Prazo com continuidade principal — muito marcante",
           "leitura": "A preferência por cadência previsível é muito acentuada. Se uma entrega mensal é antecipada, pode haver necessidade de reorganizar os marcos com cuidado antes de aceitar a compressão do cronograma.",
-          "atencao": "Na gestão de prazo com Estabilidade muito marcante em posição principal, o risco está em adiar decisões necessárias para evitar desconforto com alterações.",
-          "acao": "Para orientar prazo com esse recurso principal em intensidade muito marcante, determine marcos de adaptação e prepare as alterações e adote marcos de entrega e avisos de impedimento. Observe em 30 dias a continuidade entre as entregas no contexto de prazo, verificando se o suporte principal em intensidade muito marcante precisa de ajuste.",
+          "atencao": "A busca intensa por recompor toda a cadência pode consumir o intervalo que resta para atender ao prazo antecipado.",
+          "acao": "Recalcule o cronograma com a equipe no dia da antecipação. Separe a entrega indispensável das partes adiáveis e confirme a primeira conclusão parcial em até dois dias úteis.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Conflito com continuidade principal — muito marcante",
           "leitura": "A preservação da convivência mobiliza grande investimento de escuta. Num conflito sobre a divisão de turnos, há disposição para retomar os acordos anteriores e ouvir cada parte antes de apoiar uma alteração.",
-          "atencao": "Na gestão de conflito com Estabilidade muito marcante em posição principal, o risco está em adiar decisões necessárias para evitar desconforto com alterações.",
-          "acao": "Para orientar conflito com esse recurso principal em intensidade muito marcante, determine marcos de adaptação e prepare as alterações e adote um registro da divergência e da solução acordada. Observe em 30 dias a resolução efetiva do desacordo no contexto de conflito, verificando se o suporte principal em intensidade muito marcante precisa de ajuste.",
+          "atencao": "Retomar acordos antigos para preservar a convivência pode impedir a correção de uma divisão de turnos que deixou de ser sustentável.",
+          "acao": "Apresente a cobertura necessária e as restrições de cada pessoa. Pactue uma escala de teste por uma semana e revise faltas de cobertura e trocas não previstas antes de confirmá-la.",
           "status": "rascunho"
         }
       }
@@ -150,30 +150,30 @@
       "variants": {
         "1": {
           "titulo": "Delegação com continuidade principal — dominante",
-          "leitura": "A Estabilidade dominante faz da previsibilidade uma condição quase permanente de segurança no trabalho. Na delegação de uma rotina, interromper o padrão conhecido pode ser especialmente exigente.",
-          "atencao": "Na gestão de delegação com Estabilidade dominante em posição principal, o risco está em aceitar a manutenção do procedimento apesar de uma necessidade clara de mudança.",
-          "acao": "Para orientar delegação com esse recurso principal em intensidade dominante, fixe um limite para manter a rotina anterior e acompanhe a transição e adote limites de autonomia e critérios de passagem. Observe em 30 dias a sustentação da responsabilidade recebida no contexto de delegação, verificando se o suporte principal em intensidade dominante precisa de ajuste.",
+          "leitura": "Delegar uma rotina envolve uma necessidade excepcionalmente forte de manter referências conhecidas. Interromper o padrão estabelecido pode ser especialmente difícil, mesmo quando outra forma de execução se mostra necessária.",
+          "atencao": "Uma necessidade excepcionalmente forte de preservar o procedimento pode fazer a delegação transferir tarefas sem permitir nenhuma decisão nova.",
+          "acao": "Descreva com a pessoa o trecho que será alterado, as referências que permanecerão e o apoio disponível. Fixe a última execução pelo método antigo e acompanhe as duas primeiras pelo novo, registrando impedimentos concretos.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Negociação com continuidade principal — dominante",
-          "leitura": "Relações e acordos duradouros ocupam lugar central, com Estabilidade dominante na primeira posição. Em negociações que alteram condições estabelecidas, a resistência à mudança pode ser expressiva.",
-          "atencao": "Na gestão de negociação com Estabilidade dominante em posição principal, o risco está em aceitar a manutenção do procedimento apesar de uma necessidade clara de mudança.",
-          "acao": "Para orientar negociação com esse recurso principal em intensidade dominante, fixe um limite para manter a rotina anterior e acompanhe a transição e adote condições explícitas para revisar o combinado. Observe em 30 dias a viabilidade dos compromissos assumidos no contexto de negociação, verificando se o suporte principal em intensidade dominante precisa de ajuste.",
+          "leitura": "Renegociar condições estabelecidas pode mobilizar resistência expressiva quando coloca em questão relações e acordos duradouros. A continuidade representa uma necessidade muito intensa, não apenas uma preferência por familiaridade.",
+          "atencao": "Diante da necessidade muito intensa de continuidade, manter a parceria a qualquer custo pode adiar uma renegociação indispensável e agravar perdas.",
+          "acao": "Apresente o limite operacional que impede conservar as condições atuais. Construa uma passagem com vigência definida, garantias de continuidade do serviço e um encontro para confirmar o cumprimento do novo acordo.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Mudança de prioridade com continuidade principal — dominante",
           "leitura": "A continuidade do modo de trabalhar constitui uma necessidade muito forte. Quando um processo consolidado precisa ser substituído de imediato, pode haver resistência intensa e insistência em uma passagem previamente organizada.",
-          "atencao": "Na gestão de mudança de prioridade com Estabilidade dominante em posição principal, o risco está em aceitar a manutenção do procedimento apesar de uma necessidade clara de mudança.",
-          "acao": "Para orientar mudança de prioridade com esse recurso principal em intensidade dominante, fixe um limite para manter a rotina anterior e acompanhe a transição e adote uma sequência de transição com interrupções definidas. Observe em 30 dias a adoção da nova sequência de trabalho no contexto de mudança de prioridade, verificando se o suporte principal em intensidade dominante precisa de ajuste.",
+          "atencao": "A exigência muito forte de uma passagem organizada pode levar à manutenção do processo antigo mesmo quando a substituição imediata é necessária.",
+          "acao": "Antes da troca, identifique as referências mínimas de segurança e quem atenderá dúvidas. Comunique o horário de encerramento do processo antigo e verifique, no primeiro turno, se ainda há trabalho entrando por ele.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Integração de colega com continuidade principal — dominante",
           "leitura": "O suporte constante e a preservação de hábitos recebem investimento muito elevado. Ao treinar um novo integrante, há forte preferência por acompanhamento próximo e repetição do procedimento conhecido, mesmo após demonstrações de autonomia.",
-          "atencao": "Na gestão de integração de colega com Estabilidade dominante em posição principal, o risco está em aceitar a manutenção do procedimento apesar de uma necessidade clara de mudança.",
-          "acao": "Para orientar integração de colega com esse recurso principal em intensidade dominante, fixe um limite para manter a rotina anterior e acompanhe a transição e adote um roteiro com retirada gradual de acompanhamento. Observe em 30 dias a conquista de autonomia na rotina no contexto de integração de colega, verificando se o suporte principal em intensidade dominante precisa de ajuste.",
+          "atencao": "A necessidade excepcional de manter hábitos e apoio próximo pode transformar o treinamento em supervisão permanente, apesar da competência demonstrada.",
+          "acao": "Escolha uma tarefa já dominada para execução independente e mantenha um canal de ajuda definido. Após três execuções sem intervenção, retire a conferência prévia e preserve apenas a revisão de exceções.",
           "status": "rascunho"
         }
       }
@@ -185,30 +185,30 @@
       "variants": {
         "1": {
           "titulo": "Delegação com continuidade de apoio — quase ausente",
-          "leitura": "A Estabilidade quase ausente, mesmo em segundo lugar, tende a ter pouca participação na sustentação de rotinas. Ao receber uma tarefa recorrente delegada, a continuidade pode depender de acompanhamento explícito.",
-          "atencao": "Na gestão de delegação com Estabilidade quase ausente em posição secundária, o risco está em presumir paciência e constância sem verificar a execução.",
-          "acao": "Para orientar delegação com esse recurso secundário em intensidade quase ausente, ofereça apoio frequente para estabelecer continuidade e adote limites de autonomia e critérios de passagem. Observe em 30 dias a sustentação da responsabilidade recebida no contexto de delegação, verificando se o suporte secundário em intensidade quase ausente precisa de ajuste.",
+          "leitura": "Ao receber uma tarefa recorrente delegada, você pode precisar de lembretes e retornos frequentes para sustentar a execução. A repetição da rotina talvez não se mantenha apenas com a orientação inicial.",
+          "atencao": "Supor que uma tarefa recorrente seguirá sozinha pode deixar falhas de continuidade sem identificação até a entrega final.",
+          "acao": "Ofereça um checklist curto para a tarefa e acompanhe as três primeiras ocorrências. Se houver omissões, pratique a etapa com a pessoa e combine como ela sinalizará a conclusão.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Negociação com continuidade de apoio — quase ausente",
-          "leitura": "A paciência em negociações longas costuma depender de apoio externo, com Estabilidade quase ausente. Em uma negociação, pode haver pressa em fechar o acordo antes de verificar sua sustentação ao longo do tempo.",
-          "atencao": "Na gestão de negociação com Estabilidade quase ausente em posição secundária, o risco está em presumir paciência e constância sem verificar a execução.",
-          "acao": "Para orientar negociação com esse recurso secundário em intensidade quase ausente, ofereça apoio frequente para estabelecer continuidade e adote condições explícitas para revisar o combinado. Observe em 30 dias a viabilidade dos compromissos assumidos no contexto de negociação, verificando se o suporte secundário em intensidade quase ausente precisa de ajuste.",
+          "leitura": "Se uma negociação exige várias rodadas, pode surgir vontade de concluir antes de examinar como o acordo será mantido. Um apoio explícito para revisar os compromissos pode ajudar a sustentar essa etapa.",
+          "atencao": "A pressa em fechar pode deixar sem exame as condições necessárias para sustentar o compromisso depois da negociação.",
+          "acao": "Antes de confirmar, ajude a conferir quem executará cada obrigação e quais recursos estarão disponíveis. Agende a primeira verificação de cumprimento já na saída da negociação.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Mudança de prioridade com continuidade de apoio — quase ausente",
           "leitura": "Manter referências durante uma mudança pode depender de orientação explícita. Se o atendimento passa a usar uma nova fila de pedidos, a troca pode acontecer antes de combinar como serão concluídos os casos antigos.",
-          "atencao": "Na gestão de mudança de prioridade com Estabilidade quase ausente em posição secundária, o risco está em presumir paciência e constância sem verificar a execução.",
-          "acao": "Para orientar mudança de prioridade com esse recurso secundário em intensidade quase ausente, ofereça apoio frequente para estabelecer continuidade e adote uma sequência de transição com interrupções definidas. Observe em 30 dias a adoção da nova sequência de trabalho no contexto de mudança de prioridade, verificando se o suporte secundário em intensidade quase ausente precisa de ajuste.",
+          "atencao": "Sem orientação para a passagem, casos da fila antiga podem ficar sem responsável quando a nova entra em funcionamento.",
+          "acao": "Monte com a pessoa uma lista dos casos ainda abertos e atribua um destino a cada um. No encerramento do primeiro dia da nova fila, confira se algum caso ficou sem atendimento.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Integração de colega com continuidade de apoio — quase ausente",
           "leitura": "A continuidade do apoio à aprendizagem pode exigir uma rotina combinada. Depois de apresentar o sistema a um colega, o retorno para conferir suas dificuldades pode não ocorrer sem um lembrete da liderança.",
-          "atencao": "Na gestão de integração de colega com Estabilidade quase ausente em posição secundária, o risco está em presumir paciência e constância sem verificar a execução.",
-          "acao": "Para orientar integração de colega com esse recurso secundário em intensidade quase ausente, ofereça apoio frequente para estabelecer continuidade e adote um roteiro com retirada gradual de acompanhamento. Observe em 30 dias a conquista de autonomia na rotina no contexto de integração de colega, verificando se o suporte secundário em intensidade quase ausente precisa de ajuste.",
+          "atencao": "Considerar a apresentação inicial suficiente pode deixar o novo colega sem apoio nas primeiras dificuldades reais.",
+          "acao": "Marque dois retornos breves na primeira semana e envie os convites antes de encerrar a apresentação. Em cada conversa, examine uma tarefa que o colega tentou executar e a dúvida que surgiu.",
           "status": "rascunho"
         }
       }
@@ -220,30 +220,30 @@
       "variants": {
         "1": {
           "titulo": "Reunião com continuidade de apoio — discreta",
-          "leitura": "A Estabilidade discreta pode aparecer em momentos específicos, com peso menor que o do fator principal. Em reunião, a escuta antes dos encaminhamentos tende a ocorrer de maneira pontual.",
-          "atencao": "Na gestão de reunião com Estabilidade discreta em posição secundária, o risco está em deixar o apoio à rotina depender apenas da iniciativa individual.",
-          "acao": "Para orientar reunião com esse recurso secundário em intensidade discreta, combine uma rotina breve de acompanhamento e adote uma pauta com espaço para ouvir e decidir. Observe em 30 dias a participação acompanhada de decisões no contexto de reunião, verificando se o suporte secundário em intensidade discreta precisa de ajuste.",
+          "leitura": "Nas reuniões, a escuta pode acontecer em momentos breves, sem se manter durante toda a exploração das dificuldades. Uma pauta delimitada pode ajudar a ouvir antes de encaminhar.",
+          "atencao": "Sem um espaço breve e definido para ouvir, dúvidas relevantes podem aparecer apenas depois que o encaminhamento já foi assumido.",
+          "acao": "Reserve uma rodada curta de impedimentos antes de fechar a pauta. Peça a cada responsável que confirme o próximo passo e registre as dúvidas que exigem retorno fora do encontro.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Feedback com continuidade de apoio — discreta",
-          "leitura": "Com Estabilidade discreta, a recepção paciente de orientações costuma depender do contexto. Em uma conversa de feedback, pode haver tendência a responder rapidamente antes de assimilar o conteúdo.",
-          "atencao": "Na gestão de feedback com Estabilidade discreta em posição secundária, o risco está em deixar o apoio à rotina depender apenas da iniciativa individual.",
-          "acao": "Para orientar feedback com esse recurso secundário em intensidade discreta, combine uma rotina breve de acompanhamento e adote um acordo que diferencie concordância e compreensão. Observe em 30 dias a aplicação do ajuste solicitado no contexto de feedback, verificando se o suporte secundário em intensidade discreta precisa de ajuste.",
+          "leitura": "Responder ao feedback pode vir antes de uma pausa para assimilar a orientação. Conforme o contexto, um intervalo para retomar o exemplo pode favorecer uma escuta mais cuidadosa.",
+          "atencao": "Uma resposta rápida ao feedback pode ser tomada como assimilação, embora a pessoa ainda não tenha examinado o exemplo apresentado.",
+          "acao": "Apresente uma ocorrência por vez e dê tempo para a pessoa explicar o que entendeu. Combine uma tentativa do ajuste e retome seu resultado na próxima conversa individual.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Prazo com continuidade de apoio — discreta",
           "leitura": "A execução em etapas pode ser pouco regular sem pontos de acompanhamento. Numa entrega semanal, o avanço pode se concentrar perto do vencimento, deixando dúvidas de dependência para o último dia.",
-          "atencao": "Na gestão de prazo com Estabilidade discreta em posição secundária, o risco está em deixar o apoio à rotina depender apenas da iniciativa individual.",
-          "acao": "Para orientar prazo com esse recurso secundário em intensidade discreta, combine uma rotina breve de acompanhamento e adote marcos de entrega e avisos de impedimento. Observe em 30 dias a continuidade entre as entregas no contexto de prazo, verificando se o suporte secundário em intensidade discreta precisa de ajuste.",
+          "atencao": "Concentrar o avanço no vencimento pode deixar pouco tempo para resolver dependências que só se tornam visíveis no último dia.",
+          "acao": "Ajude a dividir a entrega semanal em um primeiro resultado e uma conclusão. Confira o resultado intermediário no meio da semana e encaminhe ali as dependências ainda abertas.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Conflito com continuidade de apoio — discreta",
           "leitura": "Escutar um desacordo com paciência pode depender de uma conversa delimitada. Se colegas divergem sobre o uso de uma sala, pode haver ajuda pontual para ouvi-los, sem disponibilidade prolongada para retomar a discussão.",
-          "atencao": "Na gestão de conflito com Estabilidade discreta em posição secundária, o risco está em deixar o apoio à rotina depender apenas da iniciativa individual.",
-          "acao": "Para orientar conflito com esse recurso secundário em intensidade discreta, combine uma rotina breve de acompanhamento e adote um registro da divergência e da solução acordada. Observe em 30 dias a resolução efetiva do desacordo no contexto de conflito, verificando se o suporte secundário em intensidade discreta precisa de ajuste.",
+          "atencao": "Uma escuta pontual pode encerrar a disputa pela sala sem resolver a necessidade de uso que voltará a provocar atrito.",
+          "acao": "Delimite uma conversa para identificar horários e finalidade de uso de cada parte. Registre uma reserva experimental e confira, após a próxima disputa de horário, se a regra foi suficiente.",
           "status": "rascunho"
         }
       }
@@ -255,30 +255,30 @@
       "variants": {
         "1": {
           "titulo": "Delegação com continuidade de apoio — moderada-baixa",
-          "leitura": "A Estabilidade moderada-baixa oferece alguma constância, que pode oscilar com a carga de trabalho. Na delegação de uma rotina, o ritmo de execução tende a variar entre períodos intensos e intervalos de menor acompanhamento.",
-          "atencao": "Na gestão de delegação com Estabilidade moderada-baixa em posição secundária, o risco está em confundir disponibilidade pontual com sustentação contínua.",
-          "acao": "Para orientar delegação com esse recurso secundário em intensidade moderada-baixa, crie pontos de checagem sem presumir constância espontânea e adote limites de autonomia e critérios de passagem. Observe em 30 dias a sustentação da responsabilidade recebida no contexto de delegação, verificando se o suporte secundário em intensidade moderada-baixa precisa de ajuste.",
+          "leitura": "Uma rotina delegada pode receber atenção em blocos intensos e perder acompanhamento quando outras entregas se acumulam. Há alguma constância disponível, mas sua sustentação pode variar com a carga de trabalho.",
+          "atencao": "Uma boa resposta inicial pode levar a liderança a retirar o acompanhamento antes de verificar se a rotina se sustenta nos períodos mais carregados.",
+          "acao": "Combine uma checagem breve após o primeiro ciclo e outra na semana de maior demanda. Compare tarefas concluídas e pendências nas duas ocasiões antes de reduzir os retornos.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Negociação com continuidade de apoio — moderada-baixa",
-          "leitura": "Em segunda posição, a Estabilidade moderada-baixa contribui com previsibilidade em grau limitado. Em uma negociação, compromissos de longo prazo podem receber atenção apenas após a definição dos termos imediatos.",
-          "atencao": "Na gestão de negociação com Estabilidade moderada-baixa em posição secundária, o risco está em confundir disponibilidade pontual com sustentação contínua.",
-          "acao": "Para orientar negociação com esse recurso secundário em intensidade moderada-baixa, crie pontos de checagem sem presumir constância espontânea e adote condições explícitas para revisar o combinado. Observe em 30 dias a viabilidade dos compromissos assumidos no contexto de negociação, verificando se o suporte secundário em intensidade moderada-baixa precisa de ajuste.",
+          "leitura": "Ao negociar, você pode se concentrar primeiro nos termos imediatos e só depois considerar os compromissos futuros. A preocupação com a continuidade pode aparecer, embora nem sempre conduza o fechamento.",
+          "atencao": "A atenção aos termos imediatos pode deixar obrigações futuras pouco examinadas, sobretudo se a negociação terminar assim que o valor for definido.",
+          "acao": "Acrescente ao fechamento uma revisão das obrigações do primeiro mês. Peça que cada parte indique um possível impedimento e registre a condição que exigirá renegociação.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Mudança de prioridade com continuidade de apoio — moderada-baixa",
           "leitura": "A atenção à continuidade pode oscilar quando vários pedidos chegam juntos. Ao trocar a prioridade de uma encomenda, pode ser necessário registrar a etapa interrompida para não perder sua retomada entre outras demandas.",
-          "atencao": "Na gestão de mudança de prioridade com Estabilidade moderada-baixa em posição secundária, o risco está em confundir disponibilidade pontual com sustentação contínua.",
-          "acao": "Para orientar mudança de prioridade com esse recurso secundário em intensidade moderada-baixa, crie pontos de checagem sem presumir constância espontânea e adote uma sequência de transição com interrupções definidas. Observe em 30 dias a adoção da nova sequência de trabalho no contexto de mudança de prioridade, verificando se o suporte secundário em intensidade moderada-baixa precisa de ajuste.",
+          "atencao": "Trocar a prioridade sem registrar a interrupção pode tornar difícil retomar a encomenda e gerar trabalho duplicado.",
+          "acao": "Ajude a registrar a última etapa concluída, o próximo passo e a data de retomada antes da troca. Na retomada, use esse registro para conferir se foi necessário refazer alguma atividade.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Integração de colega com continuidade de apoio — moderada-baixa",
           "leitura": "O apoio a quem aprende pode ser mais acessível com encontros definidos. Durante a primeira semana de um colega, a ajuda pode ocorrer nas tarefas mais visíveis e se reduzir quando aumentam as próprias entregas.",
-          "atencao": "Na gestão de integração de colega com Estabilidade moderada-baixa em posição secundária, o risco está em confundir disponibilidade pontual com sustentação contínua.",
-          "acao": "Para orientar integração de colega com esse recurso secundário em intensidade moderada-baixa, crie pontos de checagem sem presumir constância espontânea e adote um roteiro com retirada gradual de acompanhamento. Observe em 30 dias a conquista de autonomia na rotina no contexto de integração de colega, verificando se o suporte secundário em intensidade moderada-baixa precisa de ajuste.",
+          "atencao": "A ajuda disponível no início pode diminuir quando crescem as próprias entregas, deixando dúvidas do colega sem resposta.",
+          "acao": "Reserve dois horários de apoio na semana e indique uma referência alternativa para os intervalos. No segundo encontro, confira quais dúvidas permaneceram abertas e ajuste a disponibilidade combinada.",
           "status": "rascunho"
         }
       }
@@ -290,30 +290,30 @@
       "variants": {
         "1": {
           "titulo": "Reunião com continuidade de apoio — equilibrada",
-          "leitura": "A Estabilidade equilibrada acompanha o fator principal com escuta e ritmo regular. Em reunião, a atenção aos relatos pode se ajustar ao tempo disponível sem perder o fio dos encaminhamentos.",
-          "atencao": "Na gestão de reunião com Estabilidade equilibrada em posição secundária, o risco está em impor previsibilidade onde o contexto pede ajuste.",
-          "acao": "Para orientar reunião com esse recurso secundário em intensidade equilibrada, ajuste a cadência às necessidades concretas e adote uma pauta com espaço para ouvir e decidir. Observe em 30 dias a participação acompanhada de decisões no contexto de reunião, verificando se o suporte secundário em intensidade equilibrada precisa de ajuste.",
+          "leitura": "O tempo disponível na reunião pode orientar quanto aprofundar cada relato. Há espaço para escutar com paciência e manter o fio dos encaminhamentos, ajustando o ritmo à necessidade da pauta.",
+          "atencao": "Manter o mesmo tempo de fala para todos os temas pode consumir o encontro sem distinguir relatos informativos de decisões urgentes.",
+          "acao": "Classifique a pauta entre informe, consulta e decisão. Dê a cada decisão um horário de fechamento e encaminhe relatos adicionais para um retorno com os envolvidos.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Feedback com continuidade de apoio — equilibrada",
-          "leitura": "A paciência para receber orientações é um recurso estável, apoiado por Estabilidade equilibrada em segundo lugar. Em feedback, há tendência a ouvir com atenção e pedir tempo razoável para aplicar os ajustes.",
-          "atencao": "Na gestão de feedback com Estabilidade equilibrada em posição secundária, o risco está em impor previsibilidade onde o contexto pede ajuste.",
-          "acao": "Para orientar feedback com esse recurso secundário em intensidade equilibrada, ajuste a cadência às necessidades concretas e adote um acordo que diferencie concordância e compreensão. Observe em 30 dias a aplicação do ajuste solicitado no contexto de feedback, verificando se o suporte secundário em intensidade equilibrada precisa de ajuste.",
+          "leitura": "Em uma conversa de feedback, você tende a ouvir com atenção e buscar um intervalo razoável para aplicar o ajuste. A paciência pode ajudar a receber a orientação sem afastar a necessidade de colocá-la em prática.",
+          "atencao": "Conceder um prazo habitual para todo ajuste pode ignorar tanto uma correção simples quanto uma mudança que exige prática acompanhada.",
+          "acao": "Pergunte qual parte do ajuste pode começar hoje e qual requer apoio. Combine a revisão de um exemplo de cada parte em datas compatíveis com sua execução.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Prazo com continuidade de apoio — equilibrada",
           "leitura": "A cadência de execução pode ser ajustada sem abandonar os compromissos. Ao planejar uma entrega em três etapas, há recurso para acompanhar o avanço e rever a sequência quando uma dependência muda.",
-          "atencao": "Na gestão de prazo com Estabilidade equilibrada em posição secundária, o risco está em impor previsibilidade onde o contexto pede ajuste.",
-          "acao": "Para orientar prazo com esse recurso secundário em intensidade equilibrada, ajuste a cadência às necessidades concretas e adote marcos de entrega e avisos de impedimento. Observe em 30 dias a continuidade entre as entregas no contexto de prazo, verificando se o suporte secundário em intensidade equilibrada precisa de ajuste.",
+          "atencao": "Tratar a sequência planejada como compromisso imutável pode manter uma etapa bloqueada enquanto outra já poderia avançar.",
+          "acao": "Quando uma dependência mudar, reveja as três etapas com o responsável. Registre a nova ordem e confirme, na próxima entrega parcial, se o bloqueio deixou de reter o restante do trabalho.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Conflito com continuidade de apoio — equilibrada",
           "leitura": "A escuta pode sustentar uma solução sem exigir que o desacordo termine imediatamente. Num conflito sobre uma escala, há espaço para compreender as limitações e combinar um teste de divisão de horários.",
-          "atencao": "Na gestão de conflito com Estabilidade equilibrada em posição secundária, o risco está em impor previsibilidade onde o contexto pede ajuste.",
-          "acao": "Para orientar conflito com esse recurso secundário em intensidade equilibrada, ajuste a cadência às necessidades concretas e adote um registro da divergência e da solução acordada. Observe em 30 dias a resolução efetiva do desacordo no contexto de conflito, verificando se o suporte secundário em intensidade equilibrada precisa de ajuste.",
+          "atencao": "Um teste de escala sem critérios de revisão pode virar arranjo permanente mesmo deixando necessidades sem cobertura.",
+          "acao": "Defina com as partes a duração do teste e quais horários precisam permanecer cobertos. Ao final, compare lacunas de atendimento e trocas adicionais antes de decidir pela continuidade.",
           "status": "rascunho"
         }
       }
@@ -325,30 +325,30 @@
       "variants": {
         "1": {
           "titulo": "Delegação com continuidade de apoio — presente",
-          "leitura": "A Estabilidade presente reforça o fator principal com constância perceptível. Na delegação de uma rotina, a continuidade da execução tende a favorecer um andamento regular.",
-          "atencao": "Na gestão de delegação com Estabilidade presente em posição secundária, o risco está em ampliar responsabilidades de apoio sem discutir capacidade.",
-          "acao": "Para orientar delegação com esse recurso secundário em intensidade presente, delegue a continuidade com espaço para comunicar limites e adote limites de autonomia e critérios de passagem. Observe em 30 dias a sustentação da responsabilidade recebida no contexto de delegação, verificando se o suporte secundário em intensidade presente precisa de ajuste.",
+          "leitura": "Quem delega uma rotina pode encontrar em você um acompanhamento consistente das etapas combinadas. A manutenção dos compromissos tende a dar regularidade à execução.",
+          "atencao": "A execução regular pode atrair sucessivas tarefas de sustentação até que a pessoa se torne responsável informal por toda a rotina.",
+          "acao": "Mapeie as atividades de apoio já assumidas antes de delegar outra. Para incluir uma nova responsabilidade, redistribua uma das atuais e registre quem passa a responder por ela.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Negociação com continuidade de apoio — presente",
-          "leitura": "Acordos previsíveis ganham peso nas escolhas, com Estabilidade presente na segunda posição. Em negociações, a sustentação dos compromissos ao longo do tempo tende a receber atenção.",
-          "atencao": "Na gestão de negociação com Estabilidade presente em posição secundária, o risco está em ampliar responsabilidades de apoio sem discutir capacidade.",
-          "acao": "Para orientar negociação com esse recurso secundário em intensidade presente, delegue a continuidade com espaço para comunicar limites e adote condições explícitas para revisar o combinado. Observe em 30 dias a viabilidade dos compromissos assumidos no contexto de negociação, verificando se o suporte secundário em intensidade presente precisa de ajuste.",
+          "leitura": "A negociação tende a incluir uma pergunta importante: será possível cumprir o combinado ao longo do tempo? Condições previsíveis e compromissos sustentáveis costumam receber atenção na escolha.",
+          "atencao": "Valorizar compromissos duradouros pode favorecer promessas adicionais sem avaliar a capacidade de atendê-las durante toda a vigência.",
+          "acao": "Peça uma estimativa de esforço para cada obrigação recorrente antes do aceite. Inclua no acordo um limite de demanda e o procedimento para negociar o que o ultrapassar.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Mudança de prioridade com continuidade de apoio — presente",
           "leitura": "A continuidade ajuda a tornar uma transição mais compreensível para a equipe. Quando uma tarefa é substituída por um pedido urgente, tende a haver cuidado em explicar o que fica suspenso e quando será retomado.",
-          "atencao": "Na gestão de mudança de prioridade com Estabilidade presente em posição secundária, o risco está em ampliar responsabilidades de apoio sem discutir capacidade.",
-          "acao": "Para orientar mudança de prioridade com esse recurso secundário em intensidade presente, delegue a continuidade com espaço para comunicar limites e adote uma sequência de transição com interrupções definidas. Observe em 30 dias a adoção da nova sequência de trabalho no contexto de mudança de prioridade, verificando se o suporte secundário em intensidade presente precisa de ajuste.",
+          "atencao": "Explicar a suspensão com cuidado não impede que a equipe tente manter a tarefa anterior em paralelo ao pedido urgente.",
+          "acao": "Comunique o que fica suspenso, quem será avisado e qual evento autoriza a retomada. No dia seguinte, verifique se as cobranças da tarefa interrompida foram de fato retiradas.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Integração de colega com continuidade de apoio — presente",
           "leitura": "A disponibilidade para apoiar a aprendizagem aparece de forma consistente. Ao acompanhar a primeira entrega de um colega, há disposição para esclarecer dúvidas e voltar ao assunto depois da execução.",
-          "atencao": "Na gestão de integração de colega com Estabilidade presente em posição secundária, o risco está em ampliar responsabilidades de apoio sem discutir capacidade.",
-          "acao": "Para orientar integração de colega com esse recurso secundário em intensidade presente, delegue a continuidade com espaço para comunicar limites e adote um roteiro com retirada gradual de acompanhamento. Observe em 30 dias a conquista de autonomia na rotina no contexto de integração de colega, verificando se o suporte secundário em intensidade presente precisa de ajuste.",
+          "atencao": "A disponibilidade consistente pode transformar dúvidas de aprendizagem em pedidos de execução que deveriam ficar com o novo colega.",
+          "acao": "Na primeira entrega, responda às dúvidas sem assumir a tarefa. Peça ao colega que apresente a solução tentada e usem o retorno posterior para identificar o que já pode seguir sem ajuda.",
           "status": "rascunho"
         }
       }
@@ -360,30 +360,30 @@
       "variants": {
         "1": {
           "titulo": "Reunião com continuidade de apoio — marcante",
-          "leitura": "Próxima do fator principal, a Estabilidade marcante torna a escuta paciente visível na rotina das reuniões. Em encontros de equipe, a preservação do fluxo conhecido tende a ser defendida antes de novas propostas.",
-          "atencao": "Na gestão de reunião com Estabilidade marcante em posição secundária, o risco está em preservar a cadência mesmo quando os desvios exigem revisão.",
-          "acao": "Para orientar reunião com esse recurso secundário em intensidade marcante, cobre revisão do fluxo quando surgirem desvios e adote uma pauta com espaço para ouvir e decidir. Observe em 30 dias a participação acompanhada de decisões no contexto de reunião, verificando se o suporte secundário em intensidade marcante precisa de ajuste.",
+          "leitura": "Antes de apoiar novas propostas em reunião, você tende a defender com firmeza o fluxo conhecido. A escuta paciente permanece disponível, acompanhada de forte preocupação com a continuidade do trabalho.",
+          "atencao": "A defesa persistente do fluxo conhecido pode fazer novas propostas serem descartadas antes de seus benefícios operacionais serem examinados.",
+          "acao": "Escolha uma proposta de alteração e compare-a com o fluxo atual usando tempo de execução e retrabalho. Autorize um teste delimitado e leve os resultados à reunião seguinte.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Feedback com continuidade de apoio — marcante",
-          "leitura": "A Estabilidade marcante favorece assimilação cuidadosa das orientações recebidas. Em feedback, a mudança de prática tende a acontecer de forma gradual e com necessidade de acompanhamento.",
-          "atencao": "Na gestão de feedback com Estabilidade marcante em posição secundária, o risco está em preservar a cadência mesmo quando os desvios exigem revisão.",
-          "acao": "Para orientar feedback com esse recurso secundário em intensidade marcante, cobre revisão do fluxo quando surgirem desvios e adote um acordo que diferencie concordância e compreensão. Observe em 30 dias a aplicação do ajuste solicitado no contexto de feedback, verificando se o suporte secundário em intensidade marcante precisa de ajuste.",
+          "leitura": "Orientações de feedback tendem a ser examinadas com bastante cuidado antes de se converterem em outra prática. A mudança costuma avançar gradualmente, com acompanhamento para consolidar o ajuste.",
+          "atencao": "A assimilação cuidadosa pode virar adiamento se o acompanhamento revisar apenas a compreensão, sem examinar mudanças de prática.",
+          "acao": "Peça um exemplo recente do comportamento discutido e escolha uma alteração para a próxima ocorrência. No retorno, compare o que foi feito com o combinado e trate o obstáculo específico encontrado.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Prazo com continuidade de apoio — marcante",
           "leitura": "A constância tem força expressiva no cumprimento de compromissos. Sob um prazo apertado, há tendência a manter blocos de trabalho regulares e evitar alterações que fragmentem a execução.",
-          "atencao": "Na gestão de prazo com Estabilidade marcante em posição secundária, o risco está em preservar a cadência mesmo quando os desvios exigem revisão.",
-          "acao": "Para orientar prazo com esse recurso secundário em intensidade marcante, cobre revisão do fluxo quando surgirem desvios e adote marcos de entrega e avisos de impedimento. Observe em 30 dias a continuidade entre as entregas no contexto de prazo, verificando se o suporte secundário em intensidade marcante precisa de ajuste.",
+          "atencao": "Proteger blocos regulares de trabalho pode manter a execução organizada, mas atrasar uma dependência que exige resposta fora da sequência.",
+          "acao": "Identifique as solicitações externas que não podem esperar o fim do bloco. Defina um canal para essas exceções e confira, no fechamento da entrega, se alguma espera comprometeu o prazo de outra pessoa.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Conflito com continuidade de apoio — marcante",
           "leitura": "A cooperação recebe suporte paciente mesmo quando a tensão se prolonga. Se duas áreas discordam sobre a passagem de pedidos, pode haver insistência em ouvir os impactos e preservar um canal de conversa.",
-          "atencao": "Na gestão de conflito com Estabilidade marcante em posição secundária, o risco está em preservar a cadência mesmo quando os desvios exigem revisão.",
-          "acao": "Para orientar conflito com esse recurso secundário em intensidade marcante, cobre revisão do fluxo quando surgirem desvios e adote um registro da divergência e da solução acordada. Observe em 30 dias a resolução efetiva do desacordo no contexto de conflito, verificando se o suporte secundário em intensidade marcante precisa de ajuste.",
+          "atencao": "Sustentar o diálogo por muito tempo pode conservar o canal de conversa sem resolver onde começa e termina a responsabilidade de cada área.",
+          "acao": "Desenhe a passagem de um pedido real entre as duas áreas. Marque o ponto de transferência, quem aceita o recebimento e como tratar recusas; revisem os três pedidos seguintes para testar o combinado.",
           "status": "rascunho"
         }
       }
@@ -395,30 +395,30 @@
       "variants": {
         "1": {
           "titulo": "Delegação com continuidade de apoio — muito marcante",
-          "leitura": "Com Estabilidade muito marcante em segundo lugar, a constância aproxima-se do peso do fator principal. Na delegação de uma rotina, alterações no modo de execução podem demandar preparação cuidadosa.",
-          "atencao": "Na gestão de delegação com Estabilidade muito marcante em posição secundária, o risco está em adiar decisões necessárias para evitar desconforto com alterações.",
-          "acao": "Para orientar delegação com esse recurso secundário em intensidade muito marcante, determine marcos de adaptação e prepare as alterações e adote limites de autonomia e critérios de passagem. Observe em 30 dias a sustentação da responsabilidade recebida no contexto de delegação, verificando se o suporte secundário em intensidade muito marcante precisa de ajuste.",
+          "leitura": "Mudar a execução de uma rotina delegada pode exigir bastante preparação, mesmo quando a responsabilidade já foi transferida. A necessidade de manter uma cadência conhecida continua muito forte.",
+          "atencao": "Preparar cada alteração em detalhe pode deixar a pessoa delegada aguardando autorização mesmo quando o trabalho já exige outro caminho.",
+          "acao": "Defina uma mudança limitada que a pessoa poderá executar sem nova aprovação. Combine a primeira aplicação e revise o resultado nessa data, em vez de reabrir toda a preparação.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Negociação com continuidade de apoio — muito marcante",
-          "leitura": "A preferência por compromissos estáveis ocupa parcela expressiva das escolhas, mesmo fora da primeira posição. Em negociações, propostas que alteram condições habituais podem exigir tempo adicional de análise.",
-          "atencao": "Na gestão de negociação com Estabilidade muito marcante em posição secundária, o risco está em adiar decisões necessárias para evitar desconforto com alterações.",
-          "acao": "Para orientar negociação com esse recurso secundário em intensidade muito marcante, determine marcos de adaptação e prepare as alterações e adote condições explícitas para revisar o combinado. Observe em 30 dias a viabilidade dos compromissos assumidos no contexto de negociação, verificando se o suporte secundário em intensidade muito marcante precisa de ajuste.",
+          "leitura": "Propostas que alteram condições habituais podem prolongar sua análise da negociação. A preferência acentuada por compromissos estáveis tende a pedir tempo para examinar como preservar a continuidade.",
+          "atencao": "A necessidade acentuada de examinar condições novas pode prolongar rodadas até perder a oportunidade de rever um acordo inadequado.",
+          "acao": "Separe a proposta em condições preservadas e condições alteradas. Dê prazo para esclarecer os impactos das alterações e feche a decisão com base nas pendências impeditivas, não na ausência de desconforto.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Mudança de prioridade com continuidade de apoio — muito marcante",
           "leitura": "Mudanças bruscas podem despertar forte necessidade de segurança sobre a transição. Quando um novo pedido substitui a programação da semana, pode haver busca de responsáveis, etapas de passagem e garantias para as entregas interrompidas.",
-          "atencao": "Na gestão de mudança de prioridade com Estabilidade muito marcante em posição secundária, o risco está em adiar decisões necessárias para evitar desconforto com alterações.",
-          "acao": "Para orientar mudança de prioridade com esse recurso secundário em intensidade muito marcante, determine marcos de adaptação e prepare as alterações e adote uma sequência de transição com interrupções definidas. Observe em 30 dias a adoção da nova sequência de trabalho no contexto de mudança de prioridade, verificando se o suporte secundário em intensidade muito marcante precisa de ajuste.",
+          "atencao": "Buscar garantias para todas as entregas interrompidas pode atrasar a nova programação e deixar a equipe dividida entre duas prioridades.",
+          "acao": "Escolha quais compromissos exigem uma passagem formal e quais podem ser suspensos com aviso. Registre responsáveis e datas de retomada e libere a equipe da programação anterior no momento combinado.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Integração de colega com continuidade de apoio — muito marcante",
           "leitura": "O acompanhamento próximo é um recurso muito valorizado na adaptação de colegas. Na transferência de alguém para uma nova função, há tendência a manter demonstrações e retornos frequentes antes de reduzir o apoio.",
-          "atencao": "Na gestão de integração de colega com Estabilidade muito marcante em posição secundária, o risco está em adiar decisões necessárias para evitar desconforto com alterações.",
-          "acao": "Para orientar integração de colega com esse recurso secundário em intensidade muito marcante, determine marcos de adaptação e prepare as alterações e adote um roteiro com retirada gradual de acompanhamento. Observe em 30 dias a conquista de autonomia na rotina no contexto de integração de colega, verificando se o suporte secundário em intensidade muito marcante precisa de ajuste.",
+          "atencao": "O acompanhamento muito próximo pode postergar a transferência efetiva para a nova função, mesmo quando já há capacidade para atuar.",
+          "acao": "Escolha uma responsabilidade da nova função para assumir sem demonstração prévia adicional. Mantenha um retorno após a primeira execução e reduza as intervenções conforme os critérios de qualidade forem atendidos.",
           "status": "rascunho"
         }
       }
@@ -430,30 +430,30 @@
       "variants": {
         "1": {
           "titulo": "Reunião com continuidade de apoio — dominante",
-          "leitura": "A Estabilidade dominante logo após o fator principal faz da previsibilidade uma exigência frequente. Em reunião que altera a rotina, interromper o padrão conhecido pode ser especialmente exigente.",
-          "atencao": "Na gestão de reunião com Estabilidade dominante em posição secundária, o risco está em aceitar a manutenção do procedimento apesar de uma necessidade clara de mudança.",
-          "acao": "Para orientar reunião com esse recurso secundário em intensidade dominante, fixe um limite para manter a rotina anterior e acompanhe a transição e adote uma pauta com espaço para ouvir e decidir. Observe em 30 dias a participação acompanhada de decisões no contexto de reunião, verificando se o suporte secundário em intensidade dominante precisa de ajuste.",
+          "leitura": "Uma reunião que altera a rotina pode mobilizar uma necessidade excepcionalmente forte de segurança sobre o que continuará funcionando. Romper o padrão conhecido tende a ser especialmente exigente, mesmo com os motivos da mudança esclarecidos.",
+          "atencao": "Uma necessidade excepcionalmente forte de previsibilidade pode levar a reunião a reabrir a mudança sucessivamente, sem autorizar sua execução.",
+          "acao": "Apresente por escrito a rotina que deixará de valer e as referências que serão mantidas. Feche a reunião com data de entrada em vigor, responsável pelo apoio e um encontro de revisão que não condicione o início da mudança.",
           "status": "rascunho"
         },
         "2": {
           "titulo": "Feedback com continuidade de apoio — dominante",
           "leitura": "A segurança e a continuidade constituem necessidades muito fortes na recepção de orientações. Quando o feedback pede substituir imediatamente uma rotina consolidada, pode haver resistência intensa e defesa do método conhecido até que a transição ofereça referências claras.",
-          "atencao": "Na gestão de feedback com Estabilidade dominante em posição secundária, o risco está em aceitar a manutenção do procedimento apesar de uma necessidade clara de mudança.",
-          "acao": "Para orientar feedback com esse recurso secundário em intensidade dominante, fixe um limite para manter a rotina anterior e acompanhe a transição e adote um acordo que diferencie concordância e compreensão. Observe em 30 dias a aplicação do ajuste solicitado no contexto de feedback, verificando se o suporte secundário em intensidade dominante precisa de ajuste.",
+          "atencao": "A defesa intensa do método conhecido pode impedir a aplicação de um feedback urgente, ainda que a orientação tenha sido compreendida.",
+          "acao": "Demonstre por que a prática atual precisa cessar e ensaie a substituta em um caso real. Combine a última utilização do método anterior e acompanhe a primeira aplicação do novo, com apoio disponível para dificuldades específicas.",
           "status": "rascunho"
         },
         "3": {
           "titulo": "Prazo com continuidade de apoio — dominante",
           "leitura": "A manutenção de uma sequência previsível recebe investimento muito elevado. Se uma entrega longa ganha etapas urgentes, pode haver resistência forte a desmontar a rotina e exigência de um plano claro para preservar os compromissos.",
-          "atencao": "Na gestão de prazo com Estabilidade dominante em posição secundária, o risco está em aceitar a manutenção do procedimento apesar de uma necessidade clara de mudança.",
-          "acao": "Para orientar prazo com esse recurso secundário em intensidade dominante, fixe um limite para manter a rotina anterior e acompanhe a transição e adote marcos de entrega e avisos de impedimento. Observe em 30 dias a continuidade entre as entregas no contexto de prazo, verificando se o suporte secundário em intensidade dominante precisa de ajuste.",
+          "atencao": "A necessidade muito elevada de proteger a sequência pode tornar inviável a inclusão de etapas urgentes sem uma renegociação explícita das demais entregas.",
+          "acao": "Reconstrua o plano com as etapas urgentes e retire ou adie as que não cabem. Registre quais compromissos permanecem protegidos e confira diariamente, durante a transição, se o trabalho segue a sequência acordada.",
           "status": "rascunho"
         },
         "4": {
           "titulo": "Conflito com continuidade de apoio — dominante",
           "leitura": "A segurança das relações e dos acordos pesa fortemente na resposta a conflitos. Quando uma equipe contesta uma escala habitual, pode haver defesa intensa do combinado e necessidade de uma negociação paciente para aceitar a revisão.",
-          "atencao": "Na gestão de conflito com Estabilidade dominante em posição secundária, o risco está em aceitar a manutenção do procedimento apesar de uma necessidade clara de mudança.",
-          "acao": "Para orientar conflito com esse recurso secundário em intensidade dominante, fixe um limite para manter a rotina anterior e acompanhe a transição e adote um registro da divergência e da solução acordada. Observe em 30 dias a resolução efetiva do desacordo no contexto de conflito, verificando se o suporte secundário em intensidade dominante precisa de ajuste.",
+          "atencao": "A proteção intensa do acordo habitual pode fazer a contestação da escala parecer uma ameaça à relação e bloquear a discussão sobre sua viabilidade.",
+          "acao": "Examine com as partes as restrições que a escala atual não atende. Construa uma alternativa com referências de cobertura preservadas, início definido e revisão após um ciclo completo, sem exigir concordância sobre o arranjo antigo.",
           "status": "rascunho"
         }
       }
