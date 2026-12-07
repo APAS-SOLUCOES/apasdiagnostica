@@ -9,28 +9,28 @@
       "label": "1º lugar — equilibrada",
       "variants": {
         "1": {
-          "titulo": "Delegação com continuidade — equilibrada",
+          "titulo": "Delegação com continuidade",
           "leitura": "A Estabilidade equilibrada aparece em proporção próxima à dos demais fatores, sem preferência comportamental predominante. Na delegação de uma rotina, a continuidade da execução pode se ajustar às exigências de cada situação.",
           "atencao": "Exigir autorização para cada ajuste da rotina pode esvaziar a autonomia que a delegação deveria criar.",
-          "acao": "Combine limites de autonomia e pontos de passagem para a rotina delegada. Ao longo de trinta dias, observe se o acompanhamento ajuda a sustentar a responsabilidade sem restringir ajustes necessários.",
+          "acao": "Combine limites de autonomia e pontos de passagem para a rotina delegada. Ao longo de 30 dias, observe se o acompanhamento ajuda a sustentar a responsabilidade sem restringir ajustes necessários.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Negociação com continuidade — equilibrada",
+          "titulo": "Negociação com continuidade",
           "leitura": "Na negociação, a busca de compromissos previsíveis pode conviver com iniciativa e análise das condições. A paciência integra esse equilíbrio, sem determinar sozinha a condução do acordo.",
           "atencao": "Fixar condições antes de ouvir as restrições da outra parte pode produzir um acordo previsível, mas inviável.",
-          "acao": "Estabeleça quais condições justificam rever o acordo e acompanhe a viabilidade dos compromissos ao longo de trinta dias. Preserve espaço para negociar mudanças quando as necessidades das partes se alterarem.",
+          "acao": "Estabeleça quais condições justificam rever o acordo e acompanhe a viabilidade dos compromissos ao longo de 30 dias. Preserve espaço para negociar mudanças quando as necessidades das partes se alterarem.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Mudança de prioridade com continuidade — equilibrada",
+          "titulo": "Mudança de prioridade com continuidade",
           "leitura": "Ritmo e constância têm peso semelhante ao dos demais recursos, com Estabilidade equilibrada. Diante de uma mudança de prioridade, a preparação para alterar a rotina pode ocorrer sem resistência acentuada.",
           "atencao": "Conservar todas as atividades anteriores pode sobrepor demandas e deixar a nova prioridade sem capacidade de execução.",
           "acao": "Defina uma sequência de transição e identifique as atividades a interromper. Nas semanas seguintes, verifique se as referências preservadas ajudam a equipe a adotar a nova prioridade.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Integração de colega com continuidade — equilibrada",
+          "titulo": "Integração de colega com continuidade",
           "leitura": "A Estabilidade equilibrada convive com os outros três fatores em proporção semelhante. Na integração de um colega, o suporte paciente à aprendizagem pode ser combinado com cobrança de autonomia.",
           "atencao": "Um roteiro único de integração pode manter ajuda onde já existe autonomia e faltar justamente na etapa mais difícil.",
           "acao": "Ofereça um roteiro de aprendizagem com retirada gradual do acompanhamento. Confirme, durante o primeiro mês, quais dúvidas ainda exigem suporte e quais tarefas já podem ser realizadas com autonomia.",
@@ -44,28 +44,28 @@
       "label": "1º lugar — presente",
       "variants": {
         "1": {
-          "titulo": "Reunião com continuidade principal — presente",
+          "titulo": "Reunião com continuidade principal",
           "leitura": "Em reunião, você tende a dar continuidade à pauta ouvindo os participantes antes de encaminhar decisões. Essa escuta paciente ajuda a manter um andamento regular.",
           "atencao": "Contar sempre com a mesma pessoa para acolher dúvidas e registrar encaminhamentos pode sobrecarregá-la e reduzir sua participação nas decisões.",
           "acao": "Distribua a facilitação e o registro da próxima reunião entre duas pessoas. Encerre cada tema com decisão, responsável e prazo, sem atribuir automaticamente o acompanhamento a quem mais escutou.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Feedback com continuidade principal — presente",
+          "titulo": "Feedback com continuidade principal",
           "leitura": "Durante um feedback, costuma haver espaço para ouvir a orientação antes de responder ou propor ajustes. A conversa pode avançar com cuidado, sem exigir uma reação imediata.",
           "atencao": "Ouvir sem contestar não confirma compreensão nem disponibilidade para executar o ajuste solicitado.",
           "acao": "Depois de apresentar um exemplo observado, peça que a pessoa descreva o que fará diferente. Combinem uma situação da semana seguinte para verificar a aplicação e discutir obstáculos.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Prazo com continuidade principal — presente",
+          "titulo": "Prazo com continuidade principal",
           "leitura": "A constância favorece o acompanhamento das etapas sem depender de cobranças a todo momento. Num projeto com entrega na sexta-feira, a execução tende a avançar em blocos diários, permitindo identificar atrasos antes do fechamento.",
           "atencao": "A regularidade das entregas pode levar a liderança a acrescentar demandas sem rever a capacidade disponível até sexta-feira.",
           "acao": "Revise os blocos diários com quem executa e identifique qual tarefa sairá se entrar uma demanda extra. Na quarta-feira, confira a etapa concluída e qualquer dependência que ameace a entrega.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Conflito com continuidade principal — presente",
+          "titulo": "Conflito com continuidade principal",
           "leitura": "A paciência ajuda a preservar cooperação quando surge um desacordo. Se dois colegas divergem sobre a cobertura de uma ausência, há disposição para ouvir as necessidades antes de organizar a divisão do trabalho.",
           "atencao": "A disposição para cooperar pode acabar transformando quem escuta em substituto permanente de quem está ausente.",
           "acao": "Liste as tarefas da cobertura e distribua cada uma com seu responsável. Ao fim da ausência, confira as horas adicionais e devolva explicitamente as atribuições temporárias.",
@@ -79,28 +79,28 @@
       "label": "1º lugar — marcante",
       "variants": {
         "1": {
-          "titulo": "Delegação com continuidade principal — marcante",
+          "titulo": "Delegação com continuidade principal",
           "leitura": "Ao delegar uma rotina, você tende a proteger de forma consistente o fluxo que já funciona. Alterações bruscas no modo de executar podem exigir uma preparação cuidadosa.",
           "atencao": "Cobrar apenas a repetição do fluxo conhecido pode esconder falhas que a pessoa delegada já percebeu, mas não se sente autorizada a corrigir.",
           "acao": "Escolha com a pessoa um desvio recorrente da rotina e autorize um ajuste delimitado. Compare o retrabalho de três execuções antes de incorporar a mudança.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Negociação com continuidade principal — marcante",
+          "titulo": "Negociação com continuidade principal",
           "leitura": "Entre uma condição nova e um compromisso conhecido, a negociação tende a favorecer a alternativa que preserva o funcionamento atual. A previsibilidade pesa bastante na aceitação de mudanças.",
           "atencao": "A preferência forte por manter o acordo pode sustentar condições que já prejudicam a operação de uma das partes.",
           "acao": "Abra a próxima negociação com um dado de capacidade ou custo que tenha mudado. Registre qual condição será revista e em que data as partes confirmarão sua viabilidade.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Mudança de prioridade com continuidade principal — marcante",
+          "titulo": "Mudança de prioridade com continuidade principal",
           "leitura": "Preservar o fluxo conhecido tem importância expressiva na reorganização do trabalho. Quando uma urgência interrompe uma rotina de atendimento, pode haver esforço para concluir os casos abertos antes de adotar a nova sequência.",
           "atencao": "Concluir todos os atendimentos abertos antes da mudança pode deixar a urgência descoberta e transferir o atraso para outra equipe.",
           "acao": "Classifique os casos abertos entre concluir, transferir e suspender. Dê destino e responsável a cada grupo antes de iniciar a nova fila e confira os casos sem encaminhamento no fim do turno.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Integração de colega com continuidade principal — marcante",
+          "titulo": "Integração de colega com continuidade principal",
           "leitura": "O acompanhamento paciente recebe atenção intensa durante a aprendizagem. Na chegada de um colega ao atendimento, há disposição para repetir a demonstração e conferir sua segurança antes de retirar o suporte.",
           "atencao": "Repetir demonstrações até obter segurança completa pode prolongar o treinamento sem testar a autonomia já adquirida.",
           "acao": "Após uma demonstração, acompanhe uma execução feita pelo colega sem instruções passo a passo. Anote os erros que realmente exigem novo treino e retire ajuda nas etapas dominadas.",
@@ -149,28 +149,28 @@
       "label": "1º lugar — dominante",
       "variants": {
         "1": {
-          "titulo": "Delegação com continuidade principal — dominante",
+          "titulo": "Delegação com referências preservadas",
           "leitura": "Delegar uma rotina envolve uma necessidade excepcionalmente forte de manter referências conhecidas. Interromper o padrão estabelecido pode ser especialmente difícil, mesmo quando outra forma de execução se mostra necessária.",
           "atencao": "Uma necessidade excepcionalmente forte de preservar o procedimento pode fazer a delegação transferir tarefas sem permitir nenhuma decisão nova.",
           "acao": "Descreva com a pessoa o trecho que será alterado, as referências que permanecerão e o apoio disponível. Fixe a última execução pelo método antigo e acompanhe as duas primeiras pelo novo, registrando impedimentos concretos.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Negociação com continuidade principal — dominante",
+          "titulo": "Negociação com vínculos duradouros",
           "leitura": "Renegociar condições estabelecidas pode mobilizar resistência expressiva quando coloca em questão relações e acordos duradouros. A continuidade representa uma necessidade muito intensa, não apenas uma preferência por familiaridade.",
           "atencao": "Diante da necessidade muito intensa de continuidade, manter a parceria a qualquer custo pode adiar uma renegociação indispensável e agravar perdas.",
           "acao": "Apresente o limite operacional que impede conservar as condições atuais. Construa uma passagem com vigência definida, garantias de continuidade do serviço e um encontro para confirmar o cumprimento do novo acordo.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Mudança de prioridade com continuidade principal — dominante",
+          "titulo": "Mudança de prioridade com transição estruturada",
           "leitura": "A continuidade do modo de trabalhar constitui uma necessidade muito forte. Quando um processo consolidado precisa ser substituído de imediato, pode haver resistência intensa e insistência em uma passagem previamente organizada.",
           "atencao": "A exigência muito forte de uma passagem organizada pode levar à manutenção do processo antigo mesmo quando a substituição imediata é necessária.",
-          "acao": "Antes da troca, identifique as referências mínimas de segurança e quem atenderá dúvidas. Comunique o horário de encerramento do processo antigo e verifique, no primeiro turno, se ainda há trabalho entrando por ele.",
+          "acao": "Antes da troca, identifique as referências mínimas de segurança e quem atenderá dúvidas. Comunique o horário de encerramento do processo antigo e verifique, no primeiro turno, se ainda há trabalho entrando por esse canal.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Integração de colega com continuidade principal — dominante",
+          "titulo": "Integração de colega com suporte constante",
           "leitura": "O suporte constante e a preservação de hábitos recebem investimento muito elevado. Ao treinar um novo integrante, há forte preferência por acompanhamento próximo e repetição do procedimento conhecido, mesmo após demonstrações de autonomia.",
           "atencao": "A necessidade excepcional de manter hábitos e apoio próximo pode transformar o treinamento em supervisão permanente, apesar da competência demonstrada.",
           "acao": "Escolha uma tarefa já dominada para execução independente e mantenha um canal de ajuda definido. Após três execuções sem intervenção, retire a conferência prévia e preserve apenas a revisão de exceções.",
@@ -187,7 +187,7 @@
           "titulo": "Lembretes para sustentar a rotina recebida",
           "leitura": "Ao receber uma tarefa recorrente delegada, você pode precisar de lembretes e retornos frequentes para sustentar a execução. A repetição da rotina talvez não se mantenha apenas com a orientação inicial.",
           "atencao": "Supor que uma tarefa recorrente seguirá sozinha pode deixar falhas de continuidade sem identificação até a entrega final.",
-          "acao": "Ofereça um checklist curto para a tarefa e acompanhe as três primeiras ocorrências. Se houver omissões, pratique a etapa com a pessoa e combine como ela sinalizará a conclusão.",
+          "acao": "Ofereça um checklist curto para a tarefa e acompanhe as três primeiras ocorrências. Se houver omissões, pratique a etapa com a pessoa e combine como a conclusão será sinalizada.",
           "status": "rascunho"
         },
         "2": {
@@ -327,7 +327,7 @@
           "titulo": "Acompanhamento regular da rotina recebida",
           "leitura": "Quem delega uma rotina pode encontrar em você um acompanhamento consistente das etapas combinadas. A manutenção dos compromissos tende a dar regularidade à execução.",
           "atencao": "A execução regular pode atrair sucessivas tarefas de sustentação até que a pessoa se torne responsável informal por toda a rotina.",
-          "acao": "Mapeie as atividades de apoio já assumidas antes de delegar outra. Para incluir uma nova responsabilidade, redistribua uma das atuais e registre quem passa a responder por ela.",
+          "acao": "Mapeie as atividades de apoio já assumidas antes de delegar outra. Para incluir uma nova responsabilidade, redistribua uma das atuais e registre o novo responsável.",
           "status": "rascunho"
         },
         "2": {

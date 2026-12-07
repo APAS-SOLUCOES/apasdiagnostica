@@ -7,6 +7,7 @@ import sectionText from "@/lib/disc/technical-section-text.json";
 import { COMBINATION_NARRATIVES } from "@/lib/disc/report-content";
 import { getTechnicalReportNarrative } from "@/lib/disc/report-narrative-presentation";
 import { firstNameOf, technicalVoice, type TechnicalSubjectContext } from "@/lib/disc/technical-voice";
+import { shortModularText, type ModularEntry } from "@/lib/disc/narrative-composer";
 
 const apasLogoDark = "/apas-logo-dark.svg?v=approved-technical";
 const apasLogoWhite = "/apas-logo.svg?v=approved-technical";
@@ -155,8 +156,9 @@ export function DiscTechnicalReport({
   const selectedNarrative = COMBINATION_NARRATIVES[scores.combination] ?? COMBINATION_NARRATIVES[`${scores.predominant}${scores.secondary}`];
   if (!selectedNarrative) return null;
 
-  const adaptive = getTechnicalReportNarrative(scores);
+  const adaptive = getTechnicalReportNarrative(scores, assessment.id);
   const narrative = adaptive;
+  const modular = adaptive.modular;
   const p = scores.predominant;
   const s = scores.secondary;
   const content = DIMENSION_CONTENT[p];
@@ -178,6 +180,9 @@ export function DiscTechnicalReport({
   const who = "a pessoa avaliada";
   const sections = sectionText as Record<string, typeof sectionText.DI>;
   const editorial = sections[scores.combination] ?? sections[`${p}${s}`] ?? sectionText.DI;
+  const entryTitle = (entry: ModularEntry) => `${entry.position}º · ${DIMENSION_NAMES[entry.factor]} — ${entry.diagnostic.titulo}`;
+  const labeledEntries = (entries: ModularEntry[], short = false) => entries.map((entry) =>
+    `${DIMENSION_NAMES[entry.factor]}: ${short ? shortModularText(entry.text) : entry.text}`).join(" ");
 
   const alertLimit = String(DEFAULT_SCORING.adaptationAlert).replace(".", ",");
   const adaptationBand = scores.adaptationAlert ? "alta" : "baixa";
@@ -221,62 +226,88 @@ export function DiscTechnicalReport({
       </ApprovedPage>
 
       <ApprovedPage number={5} title="Análise do Perfil">
-        <div className="tech-analysis-heading">
-          <span>{p}</span>
-          <div><h3>{DIMENSION_NAMES[p]} — {content.headline}</h3><p>{adaptive.title.split(" · ")[0] ?? adaptive.title}</p></div>
-        </div>
-        <div className="tech-analysis-grid">
-          <Box title="PRINCIPAIS CARACTERÍSTICAS" tone="red">{v5(content.characteristics.slice(0, 4).join(" "))}</Box>
-          <Box title="PONTOS FORTES">{v5(narrative.best.slice(0, 3).join(" "))}</Box>
-          <Box title="PONTOS DE ATENÇÃO" tone="gray">{v5(content.attention.slice(0, 3).join(" "))}</Box>
-          <Box title="LEITURA GERENCIAL" tone="red">{v5(editorial.managementReading)}</Box>
-        </div>
-        <div className="tech-analysis-heading">
-          <span>{s}</span>
-          <div><h3>{DIMENSION_NAMES[s]} — {secondaryContent.headline}</h3><p>Fator secundário</p></div>
-        </div>
-        <div className="tech-analysis-grid">
-          <Box title="PRINCIPAIS CARACTERÍSTICAS" tone="red">{v5(secondaryContent.characteristics.slice(0, 3).join(" "))}</Box>
-          <Box title="PONTOS FORTES">{v5(secondaryContent.strengths.slice(0, 3).join(" "))}</Box>
-          <Box title="PONTOS DE ATENÇÃO" tone="gray">{v5(secondaryContent.attention.slice(0, 3).join(" "))}</Box>
-          <Box title="LEITURA GERENCIAL" tone="red">{v5(secondaryContent.motivators.slice(0, 2).join(" "))}</Box>
-        </div>
+        {modular ? <>
+          <div className="tech-analysis-heading">
+            <span>{modular.sections.comportamento.entries[0]?.factor ?? p}</span>
+            <div><h3>Diagnósticos no plano Natural</h3><p>{adaptive.title.split(" · ")[0] ?? adaptive.title}</p></div>
+          </div>
+          <div className="tech-analysis-grid">
+            {modular.sections.comportamento.entries.map((entry) => <Box key={entry.factor} title={entryTitle(entry)} tone="red">{v5(entry.text)}</Box>)}
+          </div>
+          <div className="tech-analysis-heading">
+            <span>{modular.sections.comportamento.entries[1]?.factor ?? s}</span>
+            <div><h3>Leitura completa dos quatro fatores</h3><p>Pontos de atenção e ações gerenciais</p></div>
+          </div>
+          <div className="tech-analysis-grid">
+            {modular.sections.comportamento.entries.map((entry) => <Box key={entry.factor} title={`${DIMENSION_NAMES[entry.factor]} — ATENÇÃO E AÇÃO`} tone="gray">{v5(`${entry.diagnostic.atencao} ${entry.diagnostic.acao}`)}</Box>)}
+          </div>
+        </> : <>
+          <div className="tech-analysis-heading">
+            <span>{p}</span>
+            <div><h3>{DIMENSION_NAMES[p]} — {content.headline}</h3><p>{adaptive.title.split(" · ")[0] ?? adaptive.title}</p></div>
+          </div>
+          <div className="tech-analysis-grid">
+            <Box title="PRINCIPAIS CARACTERÍSTICAS" tone="red">{v5(content.characteristics.slice(0, 4).join(" "))}</Box>
+            <Box title="PONTOS FORTES">{v5(narrative.best.slice(0, 3).join(" "))}</Box>
+            <Box title="PONTOS DE ATENÇÃO" tone="gray">{v5(content.attention.slice(0, 3).join(" "))}</Box>
+            <Box title="LEITURA GERENCIAL" tone="red">{v5(editorial.managementReading)}</Box>
+          </div>
+          <div className="tech-analysis-heading">
+            <span>{s}</span>
+            <div><h3>{DIMENSION_NAMES[s]} — {secondaryContent.headline}</h3><p>Fator secundário</p></div>
+          </div>
+          <div className="tech-analysis-grid">
+            <Box title="PRINCIPAIS CARACTERÍSTICAS" tone="red">{v5(secondaryContent.characteristics.slice(0, 3).join(" "))}</Box>
+            <Box title="PONTOS FORTES">{v5(secondaryContent.strengths.slice(0, 3).join(" "))}</Box>
+            <Box title="PONTOS DE ATENÇÃO" tone="gray">{v5(secondaryContent.attention.slice(0, 3).join(" "))}</Box>
+            <Box title="LEITURA GERENCIAL" tone="red">{v5(secondaryContent.motivators.slice(0, 2).join(" "))}</Box>
+          </div>
+        </>}
       </ApprovedPage>
 
       <ApprovedPage number={6} title="Comunicação">
         <div className="tech-communication-approved">
-          <Box title="COMO SE COMUNICA" tone="red">{v6(content.communication)}</Box>
-          <Box title="COMO PREFERE RECEBER INFORMAÇÕES">{v6(editorial.receive)}</Box>
-          <Box title="PARA O LÍDER" tone="red">{v6(narrative.communication)}</Box>
-          <Box title="FEEDBACK">{v6(editorial.feedback)}</Box>
-          <Box title="POSSÍVEIS PONTOS DE TENSÃO" tone="gray">{v6(editorial.tension)}</Box>
+          {modular ? <>
+            <Box title="RELAÇÃO ENTRE O PRIMEIRO E O SEGUNDO FATORES" tone="red">{v6(modular.relation)}</Box>
+            {modular.sections.comunicacao.entries.map((entry) => <Box key={entry.factor} title={entryTitle(entry)}>{v6(entry.text)}</Box>)}
+          </> : <>
+            <Box title="COMO SE COMUNICA" tone="red">{v6(content.communication)}</Box>
+            <Box title="COMO PREFERE RECEBER INFORMAÇÕES">{v6(editorial.receive)}</Box>
+            <Box title="PARA O LÍDER" tone="red">{v6(narrative.communication)}</Box>
+            <Box title="FEEDBACK">{v6(editorial.feedback)}</Box>
+            <Box title="POSSÍVEIS PONTOS DE TENSÃO" tone="gray">{v6(editorial.tension)}</Box>
+          </>}
         </div>
       </ApprovedPage>
 
       <ApprovedPage number={7} title="Liderança e Gestão">
         <div className="tech-management-grid">
-          <Box title="COMO LIDERAR" tone="red">{v7(narrative.leadership)}</Box>
-          <Box title="DELEGAÇÃO">{v7(editorial.delegation)}</Box>
-          <Box title="COBRANÇA E FEEDBACK">{v7(editorial.accountability)}</Box>
-          <Box title="RECONHECIMENTO E DESENVOLVIMENTO">{v7(editorial.recognition)}</Box>
+          {modular ? modular.sections.decisao.entries.map((entry) => <Box key={entry.factor} title={entryTitle(entry)} tone={entry.position === 1 ? "red" : "dark"}>{v7(entry.text)}</Box>) : <>
+            <Box title="COMO LIDERAR" tone="red">{v7(narrative.leadership)}</Box>
+            <Box title="DELEGAÇÃO">{v7(editorial.delegation)}</Box>
+            <Box title="COBRANÇA E FEEDBACK">{v7(editorial.accountability)}</Box>
+            <Box title="RECONHECIMENTO E DESENVOLVIMENTO">{v7(editorial.recognition)}</Box>
+          </>}
         </div>
-        <Box title="ATENÇÃO DO GESTOR" tone="red">{v7(editorial.managerAttention)}</Box>
+        <Box title="ATENÇÃO DO GESTOR" tone="red">{v7(modular?.leaderChange ?? editorial.managerAttention)}</Box>
       </ApprovedPage>
 
       <ApprovedPage number={8} title="Trabalho em Equipe">
-        <Box title="COMO CONTRIBUI" tone="red">{v8(narrative.team)}</Box>
+        <Box title="COMO CONTRIBUI" tone="red">{v8(modular?.adaptation.text ?? narrative.team)}</Box>
         <div className="tech-team-grid">
-          <Box title="RITMO">{v8(content.habits.slice(0, 2).join(" "))}</Box>
-          <Box title="COMUNICAÇÃO">{v8(editorial.teamCommunication)}</Box>
-          <Box title="DECISÃO">{v8(narrative.decision)}</Box>
-          <Box title="INTEGRAÇÃO">{v8(editorial.integration)}</Box>
+          {modular ? modular.sections.equipe.entries.map((entry) => <Box key={entry.factor} title={entryTitle(entry)}>{v8(entry.text)}</Box>) : <>
+            <Box title="RITMO">{v8(content.habits.slice(0, 2).join(" "))}</Box>
+            <Box title="COMUNICAÇÃO">{v8(editorial.teamCommunication)}</Box>
+            <Box title="DECISÃO">{v8(narrative.decision)}</Box>
+            <Box title="INTEGRAÇÃO">{v8(editorial.integration)}</Box>
+          </>}
         </div>
       </ApprovedPage>
 
       <ApprovedPage number={9} title="Pressão, Mudanças e Desenvolvimento">
         <div className="tech-pressure-grid">
-          <Box title="SOB PRESSÃO" tone="red">{v9(narrative.pressure)}</Box>
-          <Box title="DIANTE DE MUDANÇAS">{v9(narrative.change)}</Box>
+          <Box title="SOB PRESSÃO" tone="red">{v9(modular ? labeledEntries(modular.sections.pressao.entries) : narrative.pressure)}</Box>
+          <Box title="DIANTE DE MUDANÇAS">{v9(modular ? labeledEntries(modular.sections.mudanca.entries, true) : narrative.change)}</Box>
           <Box title="ÍNDICE DE ADAPTAÇÃO" tone="red">
             <b>{decimal(scores.adaptationIndex)} — faixa {adaptationBand}.</b> {v9(adaptationReading)}
             <div role="list" aria-label="Escala do índice de adaptação">
@@ -284,11 +315,11 @@ export function DiscTechnicalReport({
               <div role="listitem">{scores.adaptationAlert ? "●" : "○"} Alto: {alertLimit} ou mais, com alerta de adaptação.</div>
             </div>
           </Box>
-          <Box title="DESENVOLVIMENTO">{v9(editorial.development)}</Box>
+          <Box title="DESENVOLVIMENTO">{v9(modular ? labeledEntries(modular.sections.desenvolvimento.entries, true) : editorial.development)}</Box>
         </div>
         <Box title="EXPERIMENTOS DE DESENVOLVIMENTO" tone="red">
           <div role="list" aria-label="Experimentos de desenvolvimento">
-            {(adaptive.experiments?.slice(0, 3).length ? adaptive.experiments.slice(0, 3) : narrative.experiments.slice(0, 3)).map((experiment, index) => (
+            {(modular ? modular.planes.adapted.slice(0, 3).map((entry) => shortModularText(entry.diagnostic.acao)) : adaptive.experiments.slice(0, 3)).map((experiment, index) => (
               <div role="listitem" key={index}>• {v9(experiment)}</div>
             ))}
           </div>
@@ -297,12 +328,12 @@ export function DiscTechnicalReport({
 
       <ApprovedPage number={10} title="Conclusão e Aplicação Gerencial">
         <Box title="SÍNTESE DO PERFIL" tone="red">
-          {v10(adaptive.profilePortrait ?? narrative.essence)} Combinação {scores.combination}: predominante {factorLabel(p)} e secundário {factorLabel(s)}.
+          {v10(modular ? `${modular.relation} ${modular.leaderChange}` : adaptive.profilePortrait ?? narrative.essence)} Combinação {scores.combination}: predominante {factorLabel(p)} e secundário {factorLabel(s)}.
         </Box>
         <div className="tech-conclusion-grid">
-          <Box title="RESULTADOS">{v10(editorial.resultsPlan)}</Box>
-          <Box title="PESSOAS">{v10(editorial.peoplePlan)}</Box>
-          <Box title="PROCESSOS">{v10(editorial.processPlan)}</Box>
+          <Box title="RESULTADOS">{v10(modular ? modular.planes.adapted.slice(0, 2).map((entry) => entry.text).join(" ") : editorial.resultsPlan)}</Box>
+          <Box title="PESSOAS">{v10(modular ? modular.planes.adapted.slice(2).map((entry) => entry.text).join(" ") : editorial.peoplePlan)}</Box>
+          <Box title="PROCESSOS">{v10(modular ? modular.planes.social.map((entry) => entry.text).join(" ") : editorial.processPlan)}</Box>
         </div>
         <Box title="O QUE O GESTOR DEVE OBSERVAR" tone="red">
           Comunicação • Delegação • Acompanhamento • Feedback • Desenvolvimento. Acompanhe esses pontos nas conversas de gestão, comparando a leitura com entregas, competências, experiência e contexto.

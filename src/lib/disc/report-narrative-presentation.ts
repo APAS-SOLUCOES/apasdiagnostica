@@ -8,6 +8,8 @@ import technicalEditorial from "./technical-editorial-replacements.json";
 import premiumAdaptive from "./premium-adaptive-wording.json";
 import technicalAdaptive from "./technical-adaptive-wording.json";
 import { writeFactorNames } from "./factor-prose";
+import { composeModularNarrative, type ReportNarrative } from "./narrative-composer";
+import { MODULAR_NARRATIVE_ENABLED } from "./modular-library";
 
 /** Literal wording only, applied after the engine has made every adaptive selection. */
 function editorialText(value: string, pairs: string[][]) {
@@ -59,10 +61,12 @@ function presentNarrative(
   };
 }
 
-export function getPremiumReportNarrative(scores: ScoreResult) {
+export function getPremiumReportNarrative(scores: ScoreResult, assessmentId?: string): ReportNarrative {
+  if (MODULAR_NARRATIVE_ENABLED && assessmentId) return composeModularNarrative("premium", scores, assessmentId);
   return presentNarrative(getAdaptiveNarrative(scores), PREMIUM_NARRATIVE_REPLACEMENTS, premiumEditorial, premiumAdaptive);
 }
 
-export function getTechnicalReportNarrative(scores: ScoreResult) {
+export function getTechnicalReportNarrative(scores: ScoreResult, assessmentId?: string): ReportNarrative {
+  if (MODULAR_NARRATIVE_ENABLED && assessmentId) return composeModularNarrative("technical", scores, assessmentId);
   return presentNarrative(getAdaptiveNarrative(scores), TECHNICAL_NARRATIVE_REPLACEMENTS, technicalEditorial, technicalAdaptive);
 }

@@ -70,7 +70,8 @@ function DetalhePage() {
         const natural = scores.natural.percent;
         const adapted = scores.adapted.percent;
         const social = scores.social.percent;
-        const narrative = getPremiumReportNarrative(scores);
+        const narrative = getPremiumReportNarrative(scores, assessment.id);
+        const modular = narrative.modular;
         const p = scores.predominant;
         const s = scores.secondary;
         const sections = sectionText as Record<string, typeof sectionText.DI>;
@@ -78,35 +79,44 @@ function DetalhePage() {
         const factorName = (f: keyof typeof adapted) =>
           f === "D" ? "Dominância" : f === "I" ? "Influência" : f === "S" ? "Estabilidade" : "Conformidade";
         const intensity = narrative.title.split(" · ")[1] ?? "presente";
+        const modularCards = (section: keyof NonNullable<typeof modular>["sections"], tones: Array<"verde" | "laranja" | "vermelho" | "azul" | "escuro">) =>
+          modular?.sections[section].entries.map((entry, index) => ({
+            titulo: `${factorName(entry.factor)} · ${entry.diagnostic.titulo}`,
+            texto: entry.text,
+            cor: tones[index % tones.length] ?? "escuro" as const,
+          }));
+        const planeTitles = (plane: "adapted" | "social") => modular?.planes[plane]
+          .map((entry) => `${factorName(entry.factor)}: ${entry.diagnostic.titulo}`)
+          .join("; ") ?? "";
         const paginas: RelatorioDados["paginas"] = {
           pontosFortes: {
             secao: "Seus pontos fortes",
             titulo: "Seus pontos fortes",
             subtitulo: "Recursos que você já leva com você",
             intro: "Você pode reconhecer essas contribuições em entregas que já realizou. Observe em que situação cada uma faz diferença.",
-            cards: narrative.best.slice(0, 4).map((texto, index) => ({ titulo: texto, texto: DIMENSION_CONTENT[p].characteristics[index] ?? narrative.essence, cor: "verde" as const })),
-            nota: { titulo: "No contexto", texto: editorial.strengthContext },
+            cards: modularCards("comportamento", ["verde"]) ?? narrative.best.slice(0, 4).map((texto, index) => ({ titulo: texto, texto: DIMENSION_CONTENT[p].characteristics[index] ?? narrative.essence, cor: "verde" as const })),
+            nota: { titulo: "No contexto", texto: modular?.relation ?? editorial.strengthContext },
           },
           atencao: {
             secao: "O que pode exigir mais atenção",
             titulo: "O que pode exigir mais atenção",
             subtitulo: "Equilíbrio também é resultado",
             intro: "Uma força nem sempre atende a toda situação. Perceber seus excessos abre espaço para ajustes, sem diminuir o que você tem de bom.",
-            cards: narrative.excess.slice(0, 3).map((texto) => ({ titulo: "Vale observar", texto, cor: "vermelho" as const })),
+            cards: modularCards("pressao", ["vermelho", "laranja"]) ?? narrative.excess.slice(0, 3).map((texto) => ({ titulo: "Vale observar", texto, cor: "vermelho" as const })),
             nota: { titulo: "Lembre-se", texto: "Leia esses cuidados como possibilidades de ajuste, não como defeitos ou conclusões sobre quem você é." },
           },
           percebido: {
             secao: "Como você pode ser percebido",
             titulo: "Como você pode ser percebido",
             subtitulo: "A impressão que você provoca nos outros",
-            intro: narrative.perceived
+            intro: modular ? modular.leaderChange : narrative.perceived
               .replace("Os dois fatores estão lado a lado; você pode alternar o ponto de partida conforme a situação.", "Os outros podem perceber diferentes maneiras de você entrar na conversa, conforme o que a situação pede.")
               .replace("Os dois fatores aparecem próximos e oferecem caminhos igualmente acessíveis a você.", "Sua participação pode reunir abordagens próximas; deixar clara sua intenção ajuda os outros a acompanhar essa alternância.")
               .replace("Há uma direção um pouco mais frequente, com participação relevante do segundo recurso.", "Uma abordagem pode aparecer um pouco mais nas suas interações, sem deixar de lado outras formas de participar.")
               .replace("Seu primeiro recurso tende a orientar a resposta; o segundo ajuda a ajustar o percurso.", "A forma como você inicia uma resposta pode marcar a impressão que deixa; abrir espaço à contribuição dos outros ajuda a calibrar esse impacto.")
               .replace("A preferência principal fica mais nítida, sem eliminar a contribuição complementar.", "Seu modo mais habitual de participar pode ser facilmente reconhecido; mostrar disponibilidade para outra abordagem amplia o diálogo.")
               .replace("A direção principal é especialmente definida; vale dar espaço intencional ao recurso complementar.", "Seu estilo pode deixar uma impressão especialmente nítida; acolher outros ritmos ajuda a evitar que essa presença limite a participação."),
-            cards: [
+            cards: modularCards("mudanca", ["vermelho", "escuro", "laranja", "azul"]) ?? [
               { titulo: "Nas relações", texto: narrative.situations?.relationships, cor: "vermelho" as const },
               { titulo: "Na comunicação", texto: editorial.perceivedCommunication, cor: "escuro" as const },
               { titulo: "Sob pressão", texto: narrative.pressure, cor: "laranja" as const },
@@ -117,9 +127,9 @@ function DetalhePage() {
             secao: "Comunicação",
             titulo: "Comunicação",
             subtitulo: "Como você tende a se expressar",
-            intro: narrative.communication,
+            intro: modular?.relation ?? narrative.communication,
             colunas: 2,
-            cards: [
+            cards: modularCards("comunicacao", ["verde", "laranja", "vermelho", "azul"]) ?? [
               { titulo: "Quando está no seu melhor", texto: editorial.communicationBest, cor: "verde" as const },
               { titulo: "Vale observar", texto: editorial.communicationWatch, cor: "laranja" as const },
               { titulo: "Ponto de atenção", texto: editorial.communicationAttention, cor: "vermelho" as const },
@@ -130,8 +140,8 @@ function DetalhePage() {
             secao: "Decisão",
             titulo: "Decisão",
             subtitulo: "Como você tende a escolher",
-            intro: narrative.decision,
-            cards: [
+            intro: modular?.leaderChange ?? narrative.decision,
+            cards: modularCards("decisao", ["verde", "laranja", "vermelho", "azul"]) ?? [
               { titulo: "No seu melhor", texto: editorial.decisionBest, cor: "verde" as const },
               { titulo: "Vale observar", texto: editorial.decisionWatch, cor: "laranja" as const },
               { titulo: "Ponto de atenção", texto: editorial.decisionAttention, cor: "vermelho" as const },
@@ -142,8 +152,8 @@ function DetalhePage() {
             secao: "Relacionamentos e equipe",
             titulo: "Relacionamentos e equipe",
             subtitulo: "Juntos, os resultados vão mais longe",
-            intro: narrative.team,
-            cards: [
+            intro: modular ? "Os quatro fatores contribuem em uma ordem própria; observe como cada recurso participa da cooperação e dos acordos de trabalho." : narrative.team,
+            cards: modularCards("equipe", ["verde", "laranja", "vermelho", "azul"]) ?? [
               { titulo: "O que te fortalece", texto: narrative.leadership, cor: "verde" as const },
               { titulo: "Vale observar", texto: editorial.teamWatch, cor: "laranja" as const },
               { titulo: "Ponto de atenção", texto: editorial.teamAttention, cor: "vermelho" as const },
@@ -154,8 +164,8 @@ function DetalhePage() {
             secao: "Seu desenvolvimento",
             titulo: "Seu desenvolvimento",
             subtitulo: "Mais consciência, mais escolha",
-            intro: "O desenvolvimento não exige negar o seu estilo. Exige ampliar opções para responder melhor ao que cada situação pede.",
-            cards: [
+            intro: modular?.adaptation.text ?? "O desenvolvimento não exige negar o seu estilo. Exige ampliar opções para responder melhor ao que cada situação pede.",
+            cards: modularCards("desenvolvimento", ["vermelho", "laranja", "vermelho", "azul"]) ?? [
               { titulo: "O que já está no seu repertório", texto: editorial.developmentResource, cor: "vermelho" as const },
               { titulo: "O que pode ser ajustado", texto: editorial.developmentAdjust, cor: "laranja" as const },
               { titulo: "O que pode ser ampliado", texto: editorial.developmentExpand, cor: "vermelho" as const },
@@ -174,11 +184,11 @@ function DetalhePage() {
                 { letra: s, valor: adapted[s], rotulo: factorName(s) },
               ],
               titulo: narrative.title.split(" · ")[0] ?? narrative.title,
-              texto: narrative.profilePortrait ?? narrative.essence ?? "",
+              texto: modular ? modular.planes.social.map((entry) => entry.text).join(" ") : narrative.profilePortrait ?? narrative.essence ?? "",
             },
             cards: [
               { titulo: "O que levar com você", texto: "Os quatro fatores DISC fazem parte do seu repertório.", cor: "verde" as const },
-              { titulo: "O próximo passo", texto: editorial.finalStep, cor: "laranja" as const },
+              { titulo: "O próximo passo", texto: modular?.planes.adapted[0]?.text ?? editorial.finalStep, cor: "laranja" as const },
               { titulo: "Uma mensagem final", texto: "Você pode escolher o que repetir, o que ajustar e o que aprender. Seu próximo passo não precisa ser grande para fazer diferença.", cor: "azul" as const },
             ],
             nota: { texto: "O APAS DISC é uma ferramenta de análise de tendências comportamentais e não constitui diagnóstico psicológico, clínico ou psiquiátrico." },
@@ -199,7 +209,7 @@ function DetalhePage() {
             paragrafos: [
               "Este relatório abre uma conversa sobre seu jeito de trabalhar, não uma definição de quem você é.",
               "Ao longo da leitura, você encontrará contribuições, cuidados e propostas de prática para levar ao cotidiano.",
-              editorial.introduction,
+              modular ? "Cada seção reúne os quatro fatores em sua ordem no plano Natural e transforma a leitura em exemplos e ações para o trabalho." : editorial.introduction,
             ],
             citacao: "Conhecer seu jeito de agir abre espaço para escolher o próximo passo.",
             referencia: "Este relatório é baseado em tendências comportamentais DISC. A leitura deve ser validada no contexto do avaliado.",
@@ -221,10 +231,12 @@ function DetalhePage() {
             subtitulo: "Combinação: " + (scores.combinationLabel ?? scores.combination),
             arquetipo: narrative.title.split(" · ")[0] ?? narrative.title,
             intensidade: intensity,
-            paragrafos: [narrative.essence, narrative.situations?.work ?? narrative.communication],
-            destaqueTitulo: "Olhar de pessoas",
-            destaqueTexto: editorial.dailyImpact,
-            resumo: editorial.dailySummary,
+            paragrafos: modular
+              ? [modular.sections.comportamento.entries[0]?.text ?? narrative.essence, modular.relation]
+              : [narrative.essence, narrative.situations?.work ?? narrative.communication],
+            destaqueTitulo: modular ? "Entre os planos" : "Olhar de pessoas",
+            destaqueTexto: modular?.leaderChange ?? editorial.dailyImpact,
+            resumo: modular ? `${planeTitles("adapted")}. ${modular.adaptation.text}` : editorial.dailySummary,
           },
           paginas,
         };

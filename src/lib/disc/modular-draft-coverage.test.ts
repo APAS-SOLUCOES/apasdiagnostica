@@ -43,8 +43,8 @@ describe("Cobertura dos rascunhos dos quatro fatores", () => {
       });
     }
   }
-  it("mantém todos os lotes em rascunho e a transição desligada", () => {
-    expect(MODULAR_NARRATIVE_ENABLED).toBe(false);
+  it("preserva os lotes-fonte e liga a transição nesta versão de trabalho", () => {
+    expect(MODULAR_NARRATIVE_ENABLED).toBe(true);
     for (const library of drafts) {
       expect(library.status).toBe("rascunho");
       // Dominância retains literal samples marked approved inside its draft batch.

@@ -34,8 +34,8 @@ describe("Conformidade — lote editorial não ativado", () => {
     expect(total).toBe(92);
   });
 
-  it("mantém o lote como rascunho e a chave de transição desligada", () => {
-    expect(MODULAR_NARRATIVE_ENABLED).toBe(false);
+  it("preserva o lote-fonte com a chave de transição ligada nesta versão", () => {
+    expect(MODULAR_NARRATIVE_ENABLED).toBe(true);
     for (const library of [premium, technical]) {
       expect(library.status).toBe("rascunho");
       for (const cell of Object.values(library.diagnostics)) {

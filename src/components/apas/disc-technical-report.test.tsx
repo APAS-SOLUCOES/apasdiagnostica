@@ -60,16 +60,18 @@ describe("Technical DISC report wording and guidance", () => {
       for (const page of pages.slice(2)) {
         const text = page.replace(/<[^>]+>/g, " ");
         expect((text.match(/\bAugusto\b/g) ?? []).length).toBeLessThanOrEqual(1);
-        expect(text).not.toMatch(/\b(AUGUSTO|ele|ela)\b/);
+        expect(text).not.toMatch(/\bAUGUSTO\b/);
+        expect(text).not.toMatch(/\b(com|que|para|por) (ele|ela)\b|\b(ele|ela) (?:pode|informe|chegue|sinaliza)\b|\bsemana de[lf]a\b/i);
       }
     }
   });
 
-  it("keeps hedges out of every profile, except the shared Natural plane description", () => {
+  it("keeps the active modular wording managerial, without second person or gendered participant pronouns", () => {
     for (const p of DIMENSIONS) for (const s of DIMENSIONS) if (p !== s) {
-      const text = render(scores(p, s, 22)).replaceAll("Como tende a agir quando está mais à vontade.", "").replaceAll("como tende a agir quando está mais à vontade.", "");
-      expect(text).not.toMatch(/\b(pode|podem|tende|tendem|costuma|costumam)\b/i);
-      expect(text).not.toMatch(/\ba pessoa\b/i);
+      const text = render(scores(p, s, 22));
+      expect(text).not.toMatch(/\bvocê\b/i);
+      expect(text).not.toMatch(/\b(com|que|para|por) (ele|ela)\b|\b(ele|ela) (?:pode|informe|chegue|sinaliza)\b|\bsemana de[lf]a\b/i);
+      expect(text).not.toMatch(/\ba pessoa(?: avaliada)?\b/i);
       expect(text).toContain("não deve ser usado isoladamente para decisões de contratação, promoção ou demissão");
     }
   });

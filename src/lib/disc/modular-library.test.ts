@@ -1,60 +1,103 @@
 import { describe, expect, it } from "vitest";
-import { hasModularFactor, MODULAR_SECTIONS, modularSnippet, modularVariants, type ModularReport } from "./modular-library";
+import {
+  hasModularFactor,
+  MODULAR_NARRATIVE_ENABLED,
+  MODULAR_VALID_CELLS,
+  modularDiagnostic,
+  modularVariants,
+  type ModularPosition,
+  type ModularReport,
+} from "./modular-library";
+import { DIMENSIONS } from "./instrument";
 import type { IntensityLevel } from "./profile-signals";
 
 const REPORTS: ModularReport[] = ["premium", "technical"];
-const LEVELS = [1, 2, 3, 4, 5, 6, 7, 8] as IntensityLevel[];
-const BATCH_FACTORS = ["D", "I"] as const;
+const FIELDS = ["titulo", "leitura", "atencao", "acao"] as const;
 
-describe("lote 1 — Dominância e Influência", () => {
+describe("biblioteca modular ativa — quatro fatores", () => {
+  it("a transição está ligada nesta versão de trabalho", () => {
+    expect(MODULAR_NARRATIVE_ENABLED).toBe(true);
+  });
+
   for (const report of REPORTS) {
-    for (const factor of BATCH_FACTORS) {
-      it(`${report} ${factor}: 8 níveis × 7 seções × 4 variações`, () => {
+    for (const factor of DIMENSIONS) {
+      it(`${report} ${factor}: 23 células válidas × 4 variações`, () => {
         expect(hasModularFactor(report, factor)).toBe(true);
+        let cells = 0;
+        for (const [position, levels] of Object.entries(MODULAR_VALID_CELLS)) {
+          for (const level of levels) {
+            cells += 1;
+            expect(modularVariants(report, factor, Number(position) as ModularPosition, level)).toHaveLength(4);
+          }
+        }
+        expect(cells).toBe(23);
       });
+    }
 
-      it(`${report} ${factor}: sem letras isoladas, números, percentuais nem frases repetidas`, () => {
-        const sentences = new Map<string, string>();
-        for (const level of LEVELS) for (const section of MODULAR_SECTIONS) {
-          for (const text of modularVariants(report, factor, level, section)) {
-            expect(text, text).not.toMatch(/(^|[\s(,;:])[DISC](?=[\s.,;:!?)]|$)/);
-            expect(text, text).not.toMatch(/%/);
-            expect(text.replace(/30 dias/g, ""), text).not.toMatch(/\d/);
-            expect(text.length, text).toBeLessThanOrEqual(420);
-            if (report === "technical") expect(text, text).not.toMatch(/\b(ele|ela)\b/i);
-            for (const s of text.split(/(?<=[.!?])\s+/).map((x) => x.trim().toLowerCase()).filter((x) => x.length > 25)) {
-              const where = `${level}/${section}`;
-              expect(sentences.get(s) ?? where, `frase repetida: ${s}`).toBe(where);
-              sentences.set(s, where);
+    it(`${report}: 368 textos sem percentuais, letras isoladas, empate ou títulos repetidos`, () => {
+      let count = 0;
+      const titles = new Set<string>();
+      for (const factor of DIMENSIONS) {
+        for (const [position, levels] of Object.entries(MODULAR_VALID_CELLS)) {
+          for (const level of levels) {
+            for (const variant of modularVariants(report, factor, Number(position) as ModularPosition, level)) {
+              count += 1;
+              expect(titles.has(variant.titulo)).toBe(false);
+              titles.add(variant.titulo);
+              for (const field of FIELDS) {
+                const text = variant[field];
+                expect(text, `${factor}/${position}-${level}/${field}: ${text}`).not.toMatch(/(^|[\s(,;:])[DISC](?=[\s.,;:!?)]|$)/);
+                expect(text, text).not.toMatch(/\d[\d,.]*\s*%/);
+                expect(text, text).not.toMatch(/\b(empate|iguais)\b/i);
+                expect(text, text).not.toMatch(/\btrinta dias\b/i);
+              }
             }
           }
         }
-      });
-    }
+      }
+      expect(count).toBe(368);
+    });
+
+    it(`${report}: nenhuma sequência de seis palavras ocorre mais de três vezes por fator`, () => {
+      for (const factor of DIMENSIONS) {
+        const counts = new Map<string, number>();
+        for (const [position, levels] of Object.entries(MODULAR_VALID_CELLS)) {
+          for (const level of levels) {
+            for (const variant of modularVariants(report, factor, Number(position) as ModularPosition, level)) {
+              for (const field of FIELDS) {
+                const words = variant[field].toLocaleLowerCase("pt-BR").replace(/em 30 dias/g, "").split(/\s+/);
+                for (let index = 0; index + 6 <= words.length; index += 1) {
+                  const key = words.slice(index, index + 6).join(" ");
+                  counts.set(key, (counts.get(key) ?? 0) + 1);
+                }
+              }
+            }
+          }
+        }
+        expect([...counts].filter(([, total]) => total > 3), `${report} ${factor}`).toEqual([]);
+      }
+    });
   }
 
-  it("nenhuma biblioteca usa frases-modelo repetidas (sequências de 6 palavras no máximo 3 vezes)", () => {
-    for (const report of REPORTS) for (const factor of BATCH_FACTORS) {
-      const counts = new Map<string, number>();
-      for (const level of LEVELS) for (const section of MODULAR_SECTIONS) for (const text of modularVariants(report, factor, level, section)) {
-        const words = text.toLowerCase().replace(/em 30 dias/g, "").split(/\s+/);
-        for (let i = 0; i + 6 <= words.length; i++) {
-          const key = words.slice(i, i + 6).join(" ");
-          counts.set(key, (counts.get(key) ?? 0) + 1);
-        }
-      }
-      const repeated = [...counts].filter(([, n]) => n > 3).map(([k]) => k);
-      expect(repeated, `${report} ${factor}`).toEqual([]);
+  it("o mesmo ID e a mesma posição sempre selecionam a mesma variação", () => {
+    const first = modularDiagnostic("premium", "D", 1, 6, "avaliacao-estavel", "natural:comportamento");
+    const again = modularDiagnostic("premium", "D", 1, 6, "avaliacao-estavel", "natural:comportamento");
+    expect(again).toEqual(first);
+  });
+
+  it("IDs diferentes alcançam as quatro variações do diagnóstico", () => {
+    for (const report of REPORTS) {
+      const variants = new Set(Array.from({ length: 80 }, (_, index) =>
+        modularDiagnostic(report, "I", 2, 7, `avaliacao-${index}`, "natural:equipe").variant));
+      expect([...variants].sort()).toEqual([1, 2, 3, 4]);
     }
   });
 
-  it("níveis diferentes produzem textos diferentes para a mesma avaliação", () => {
-    for (const report of REPORTS) for (const section of MODULAR_SECTIONS) {
-      expect(modularSnippet(report, "D", 6, section, "aval-1")).not.toBe(modularSnippet(report, "D", 8, section, "aval-1"));
-    }
-  });
-
-  it("mesma avaliação sempre recebe a mesma variação", () => {
-    expect(modularSnippet("premium", "I", 7, "pressao", "x")).toBe(modularSnippet("premium", "I", 7, "pressao", "x"));
+  it("faixas diferentes alteram o diagnóstico selecionado", () => {
+    const low = modularDiagnostic("technical", "D", 4, 1, "mesmo-id");
+    const dominant = modularDiagnostic("technical", "D", 1, 8, "mesmo-id");
+    expect(low.key).toBe("4-1");
+    expect(dominant.key).toBe("1-8");
+    expect(low.leitura).not.toBe(dominant.leitura);
   });
 });

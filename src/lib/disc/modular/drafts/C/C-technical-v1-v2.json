@@ -83,7 +83,7 @@
           "titulo": "Ação provisória diante de oscilações",
           "leitura": "Padrões explícitos funcionam como condição de segurança para a execução, efeito de uma Conformidade muito marcante. No acompanhamento de indicadores, cada oscilação tende a exigir explicação completa antes de qualquer ação.",
           "atencao": "A espera pela explicação integral permite que desvios se ampliem.",
-          "acao": "Registrar por trinta dias uma ação possível para cada variação relevante, mesmo sem causa definida.",
+          "acao": "Registrar por 30 dias uma ação possível para cada variação relevante, mesmo sem causa definida.",
           "status": "rascunho"
         }
       }
@@ -307,7 +307,7 @@
           "titulo": "Gestão orientada por indicadores",
           "leitura": "Com Conformidade discreta em terceiro lugar, indicadores tendem a ter menos peso que outros sinais de avanço. O acompanhamento de resultados pode se apoiar mais na percepção de progresso do que em métricas.",
           "atencao": "A percepção favorável pode encobrir desvios já em curso.",
-          "acao": "Definir um indicador de referência e registrar sua evolução semanal por trinta dias.",
+          "acao": "Definir um indicador de referência e registrar sua evolução semanal por 30 dias.",
           "status": "rascunho"
         },
         "2": {
@@ -377,7 +377,7 @@
           "titulo": "Preparação de auditoria em cadência",
           "leitura": "A identificação de inconsistências tende a ocorrer com facilidade, apoiada por Conformidade presente. Diante de auditorias, as comprovações são organizadas com antecedência e verificadas quanto à completude.",
           "atencao": "A preparação pode competir com entregas de mesmo prazo.",
-          "acao": "Reservar um horário semanal fixo para a organização durante trinta dias.",
+          "acao": "Reservar um horário semanal fixo para a organização durante 30 dias.",
           "status": "rascunho"
         }
       }
@@ -433,7 +433,7 @@
           "titulo": "Registro de etapas concluídas",
           "leitura": "A Conformidade discreta, em último plano, pode ser acionada apenas quando há exigência formal de registro. Ao concluir etapas, a passagem para a seguinte pode ocorrer sem documentação do que foi realizado.",
           "atencao": "A continuidade por outras pessoas fica sujeita a repetições e reversões.",
-          "acao": "Manter por trinta dias um registro sucinto ao final de cada etapa.",
+          "acao": "Manter por 30 dias um registro sucinto ao final de cada etapa.",
           "status": "rascunho"
         },
         "2": {

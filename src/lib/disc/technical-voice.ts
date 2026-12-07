@@ -64,5 +64,6 @@ export function personalize(text: string, firstName: string, context: TechnicalS
 }
 
 export function technicalVoice(text: string, firstName: string, context?: TechnicalSubjectContext) {
-  return personalize(standardizeFactors(text), firstName, context);
+  const neutralSubject = text.replace(/(?<![\p{L}])você(?![\p{L}])/giu, "a pessoa avaliada");
+  return personalize(standardizeFactors(neutralSubject), firstName, context);
 }
