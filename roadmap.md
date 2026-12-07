@@ -59,6 +59,7 @@ Evolução do projeto APAS DISC Profile para a plataforma **APAS DIAGNÓSTICA** 
 - [x] Manter nomes atuais das combinações nos dois relatórios (sem renomear); relatório individual intacto
 
 ## Textos DISC por percentuais (plano aprovado 2026-11-07)
+- [x] Revisar linguagem absoluta nas três faixas baixas dos 736 rascunhos: 20 ocorrências encontradas, 11 Leituras suavizadas (Influência 7/Conformidade 4), 32 amostras intactas e 12 testes aprovados; preparar 12 textos completos para leitura, sem ativação/publicação.
 - [x] Eliminar somente as repetições autorizadas nos rascunhos dos sete itens do novo anexo; preservar as 32 amostras, conferir trechos de seis palavras sem corrigir os excessos e entregar contagens/exemplos; sem ativação/publicação.
 - [x] Reescrever as repetições restantes nos rascunhos (Dominância Técnico 3º/4º, Estabilidade Técnico/Premium, Conformidade Premium): 104 campos; zero trechos de seis palavras acima de três repetições nos 736 textos, 32 amostras intactas; sem ativação/publicação.
 - [x] Corrigir os rascunhos afetados nos sete itens do anexo: 137 textos distintos, 32 amostras de Dominância intactas, 12 testes de cobertura/proteção aprovados e zero ocorrências de empate, percentuais ou letras isoladas nos 736 textos; sem alterar os testes antigos, ativar ou publicar.

@@ -123,7 +123,7 @@
         },
         "2": {
           "titulo": "Origem dos dados em decisões",
-          "leitura": "A verificação da origem das informações costuma depender de solicitação externa, com Conformidade quase ausente. Em reuniões de decisão, propostas plausíveis podem ser aceitas sem questionamento sobre a fonte dos dados.",
+          "leitura": "A verificação da origem das informações pode depender de solicitação externa, com Conformidade quase ausente. Em reuniões de decisão, propostas plausíveis podem ser aceitas sem questionamento sobre a fonte dos dados.",
           "atencao": "Decisões baseadas em dados não verificados elevam o risco de revisão posterior.",
           "acao": "Estabelecer como prática uma pergunta sobre a fonte dos dados em cada pauta decisória.",
           "status": "rascunho"
@@ -291,7 +291,7 @@
         },
         "2": {
           "titulo": "Detalhamento de custos menores",
-          "leitura": "O detalhamento costuma depender do contexto, com Conformidade quase ausente em posição intermediária. Na elaboração de orçamentos, a estimativa pode ser global, sem detalhamento de itens de menor valor.",
+          "leitura": "O detalhamento pode depender do contexto, com Conformidade quase ausente em posição intermediária. Na elaboração de orçamentos, a estimativa pode ser global, sem detalhamento de itens de menor valor.",
           "atencao": "Custos pequenos omitidos acumulam desvios relevantes no total.",
           "acao": "Discriminar os itens de menor valor e recalcular o total a partir deles.",
           "status": "rascunho"
@@ -417,7 +417,7 @@
         },
         "2": {
           "titulo": "Comparação mínima de alternativas",
-          "leitura": "A comparação estruturada de alternativas costuma depender de demanda explícita, com Conformidade quase ausente. Na contratação de manutenção, a primeira proposta que cobre o reparo pode ser aceita sem conferir o custo das visitas adicionais e a disponibilidade do atendimento.",
+          "leitura": "A comparação estruturada de alternativas pode depender de demanda explícita, com Conformidade quase ausente. Na contratação de manutenção, a primeira proposta que cobre o reparo pode ser aceita sem conferir o custo das visitas adicionais e a disponibilidade do atendimento.",
           "atencao": "Sem comparação estruturada, alternativas de melhor relação custo-benefício são ignoradas.",
           "acao": "Comparar ao menos duas propostas sob os mesmos critérios antes de decidir.",
           "status": "rascunho"

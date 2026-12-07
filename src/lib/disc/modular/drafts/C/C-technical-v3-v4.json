@@ -312,7 +312,7 @@
         },
         "4": {
           "titulo": "Feedback com evidência localizada",
-          "leitura": "O cuidado analítico tende a aparecer de forma discreta e costuma depender do contexto. Durante um feedback, o exame minucioso não constitui a primeira resposta à orientação recebida.",
+          "leitura": "O cuidado analítico tende a aparecer de forma discreta e pode depender do contexto. Durante um feedback, o exame minucioso não constitui a primeira resposta à orientação recebida.",
           "atencao": "Uma recomendação abstrata não fornece referência suficiente para mudar a execução.",
           "acao": "Mostre a ocorrência que motivou a orientação e acompanhe sua correção na próxima entrega semelhante.",
           "status": "rascunho"
