@@ -1,0 +1,1610 @@
+[
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-1",
+  "variant": "1",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância quase ausente em 3º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a clareza dos critérios não for verificada.",
+  "grams": [
+   "3º lugar, a decisão pode ser",
+   "a clareza dos critérios não for",
+   "a decisão pode ser encerrada sem"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-1",
+  "variant": "1",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a clareza dos critérios na Dominância quase ausente em 3º lugar, ofereça apoio e ensaie a apresentação de uma ressalva. Em 30 dias, observe a clareza dos critérios nas situações de reunião acompanhadas no contexto da Dominância quase ausente em 3º lugar.",
+  "grams": [
+   ", observe a clareza dos critérios",
+   "3º lugar, ofereça apoio e ensaie",
+   "a apresentação de uma ressalva. ,"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-1",
+  "variant": "2",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância quase ausente em 3º lugar, o ajuste esperado pode permanecer indefinido se a autonomia combinada não for verificada.",
+  "grams": [
+   "3º lugar, o ajuste esperado pode",
+   "a autonomia combinada não for verificada.",
+   "ajuste esperado pode permanecer indefinido se"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-1",
+  "variant": "2",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a autonomia combinada na Dominância quase ausente em 3º lugar, ofereça apoio e ensaie a solicitação de uma correção. Em 30 dias, observe a autonomia combinada nas situações de feedback acompanhadas no contexto da Dominância quase ausente em 3º lugar.",
+  "grams": [
+   ", observe a autonomia combinada nas",
+   "3º lugar, ofereça apoio e ensaie",
+   "a autonomia combinada nas situações de"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-1",
+  "variant": "3",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância quase ausente em 3º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
+  "grams": [
+   "3º lugar, uma condição importante pode",
+   "a expressão dos limites não for",
+   "acordo se a expressão dos limites"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-1",
+  "variant": "3",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a expressão dos limites na Dominância quase ausente em 3º lugar, ofereça apoio e ensaie a defesa de uma necessidade operacional. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância quase ausente em 3º lugar.",
+  "grams": [
+   ", observe a expressão dos limites",
+   "3º lugar, ofereça apoio e ensaie",
+   "a defesa de uma necessidade operacional."
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-1",
+  "variant": "4",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância quase ausente em 3º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
+  "grams": [
+   "3º lugar, a troca pode acumular",
+   "a responsabilidade pelo encaminhamento não for",
+   "a troca pode acumular compromissos incompatíveis"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-1",
+  "variant": "4",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a responsabilidade pelo encaminhamento na Dominância quase ausente em 3º lugar, ofereça apoio e ensaie a definição do trabalho a interromper. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância quase ausente em 3º lugar.",
+  "grams": [
+   ", observe a responsabilidade pelo encaminhamento",
+   "3º lugar, ofereça apoio e ensaie",
+   "a definição do trabalho a interromper."
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-2",
+  "variant": "1",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância discreta em 3º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a clareza dos critérios não for verificada.",
+  "grams": [
+   "3º lugar, a decisão pode ser",
+   "a clareza dos critérios não for",
+   "a decisão pode ser encerrada sem"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-2",
+  "variant": "1",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a clareza dos critérios na Dominância discreta em 3º lugar, ofereça apoio e ensaie a apresentação de uma ressalva. Em 30 dias, observe a clareza dos critérios nas situações de reunião acompanhadas no contexto da Dominância discreta em 3º lugar.",
+  "grams": [
+   ", observe a clareza dos critérios",
+   "3º lugar, ofereça apoio e ensaie",
+   "a apresentação de uma ressalva. ,"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-2",
+  "variant": "2",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância discreta em 3º lugar, o ajuste esperado pode permanecer indefinido se a autonomia combinada não for verificada.",
+  "grams": [
+   "3º lugar, o ajuste esperado pode",
+   "a autonomia combinada não for verificada.",
+   "ajuste esperado pode permanecer indefinido se"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-2",
+  "variant": "2",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a autonomia combinada na Dominância discreta em 3º lugar, ofereça apoio e ensaie a solicitação de uma correção. Em 30 dias, observe a autonomia combinada nas situações de feedback acompanhadas no contexto da Dominância discreta em 3º lugar.",
+  "grams": [
+   ", observe a autonomia combinada nas",
+   "3º lugar, ofereça apoio e ensaie",
+   "a autonomia combinada nas situações de"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-2",
+  "variant": "3",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância discreta em 3º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
+  "grams": [
+   "3º lugar, uma condição importante pode",
+   "a expressão dos limites não for",
+   "acordo se a expressão dos limites"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-2",
+  "variant": "3",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a expressão dos limites na Dominância discreta em 3º lugar, ofereça apoio e ensaie a defesa de uma necessidade operacional. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância discreta em 3º lugar.",
+  "grams": [
+   ", observe a expressão dos limites",
+   "3º lugar, ofereça apoio e ensaie",
+   "a defesa de uma necessidade operacional."
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-2",
+  "variant": "4",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância discreta em 3º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
+  "grams": [
+   "3º lugar, a troca pode acumular",
+   "a responsabilidade pelo encaminhamento não for",
+   "a troca pode acumular compromissos incompatíveis"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-2",
+  "variant": "4",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a responsabilidade pelo encaminhamento na Dominância discreta em 3º lugar, ofereça apoio e ensaie a definição do trabalho a interromper. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância discreta em 3º lugar.",
+  "grams": [
+   ", observe a responsabilidade pelo encaminhamento",
+   "3º lugar, ofereça apoio e ensaie",
+   "a definição do trabalho a interromper."
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-3",
+  "variant": "3",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância moderada-baixa em 3º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a expressão dos limites não for verificada.",
+  "grams": [
+   "3º lugar, a decisão pode ser",
+   "a decisão pode ser encerrada sem",
+   "a expressão dos limites não for"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-3",
+  "variant": "3",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a expressão dos limites na Dominância moderada-baixa em 3º lugar, ofereça apoio e ensaie a apresentação de uma ressalva. Em 30 dias, observe a expressão dos limites nas situações de reunião acompanhadas no contexto da Dominância moderada-baixa em 3º lugar.",
+  "grams": [
+   ", observe a expressão dos limites",
+   "3º lugar, ofereça apoio e ensaie",
+   "a apresentação de uma ressalva. ,"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-3",
+  "variant": "4",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância moderada-baixa em 3º lugar, o ajuste esperado pode permanecer indefinido se a responsabilidade pelo encaminhamento não for verificada.",
+  "grams": [
+   "3º lugar, o ajuste esperado pode",
+   "a responsabilidade pelo encaminhamento não for",
+   "ajuste esperado pode permanecer indefinido se"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-3",
+  "variant": "4",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a responsabilidade pelo encaminhamento na Dominância moderada-baixa em 3º lugar, ofereça apoio e ensaie a solicitação de uma correção. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de feedback acompanhadas no contexto da Dominância moderada-baixa em 3º lugar.",
+  "grams": [
+   ", observe a responsabilidade pelo encaminhamento",
+   "3º lugar, ofereça apoio e ensaie",
+   "a responsabilidade pelo encaminhamento na dominância"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-4",
+  "variant": "1",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância equilibrada em 3º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a clareza dos critérios não for verificada.",
+  "grams": [
+   "3º lugar, a decisão pode ser",
+   "a clareza dos critérios não for",
+   "a decisão pode ser encerrada sem"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-4",
+  "variant": "1",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a clareza dos critérios na Dominância equilibrada em 3º lugar, delegue a apresentação de uma ressalva com critérios explícitos. Em 30 dias, observe a clareza dos critérios nas situações de reunião acompanhadas no contexto da Dominância equilibrada em 3º lugar.",
+  "grams": [
+   ", observe a clareza dos critérios",
+   "a clareza dos critérios na dominância",
+   "a clareza dos critérios nas situações"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-4",
+  "variant": "2",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância equilibrada em 3º lugar, o ajuste esperado pode permanecer indefinido se a autonomia combinada não for verificada.",
+  "grams": [
+   "3º lugar, o ajuste esperado pode",
+   "a autonomia combinada não for verificada.",
+   "ajuste esperado pode permanecer indefinido se"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-4",
+  "variant": "2",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a autonomia combinada na Dominância equilibrada em 3º lugar, delegue a solicitação de uma correção com critérios explícitos. Em 30 dias, observe a autonomia combinada nas situações de feedback acompanhadas no contexto da Dominância equilibrada em 3º lugar.",
+  "grams": [
+   ", observe a autonomia combinada nas",
+   "a autonomia combinada nas situações de",
+   "acompanhadas no contexto da dominância equilibrada"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-4",
+  "variant": "3",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância equilibrada em 3º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
+  "grams": [
+   "3º lugar, uma condição importante pode",
+   "a expressão dos limites não for",
+   "acordo se a expressão dos limites"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-4",
+  "variant": "3",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a expressão dos limites na Dominância equilibrada em 3º lugar, delegue a defesa de uma necessidade operacional com critérios explícitos. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância equilibrada em 3º lugar.",
+  "grams": [
+   ", observe a expressão dos limites",
+   "a defesa de uma necessidade operacional",
+   "a expressão dos limites na dominância"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-4",
+  "variant": "4",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância equilibrada em 3º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
+  "grams": [
+   "3º lugar, a troca pode acumular",
+   "a responsabilidade pelo encaminhamento não for",
+   "a troca pode acumular compromissos incompatíveis"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-4",
+  "variant": "4",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a responsabilidade pelo encaminhamento na Dominância equilibrada em 3º lugar, delegue a definição do trabalho a interromper com critérios explícitos. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância equilibrada em 3º lugar.",
+  "grams": [
+   ", observe a responsabilidade pelo encaminhamento",
+   "a definição do trabalho a interromper",
+   "a interromper com critérios explícitos. ,"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-5",
+  "variant": "3",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância presente em 3º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
+  "grams": [
+   "3º lugar, uma condição importante pode",
+   "a expressão dos limites não for",
+   "acordo se a expressão dos limites"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-5",
+  "variant": "3",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a expressão dos limites na Dominância presente em 3º lugar, delegue a defesa de uma necessidade operacional com critérios explícitos. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância presente em 3º lugar.",
+  "grams": [
+   ", observe a expressão dos limites",
+   "a defesa de uma necessidade operacional",
+   "a expressão dos limites na dominância"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-5",
+  "variant": "4",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância presente em 3º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
+  "grams": [
+   "3º lugar, a troca pode acumular",
+   "a responsabilidade pelo encaminhamento não for",
+   "a troca pode acumular compromissos incompatíveis"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-5",
+  "variant": "4",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a responsabilidade pelo encaminhamento na Dominância presente em 3º lugar, delegue a definição do trabalho a interromper com critérios explícitos. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância presente em 3º lugar.",
+  "grams": [
+   ", observe a responsabilidade pelo encaminhamento",
+   "a definição do trabalho a interromper",
+   "a interromper com critérios explícitos. ,"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-6",
+  "variant": "1",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância marcante em 3º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a clareza dos critérios não for verificada.",
+  "grams": [
+   "3º lugar, a decisão pode ser",
+   "a clareza dos critérios não for",
+   "a decisão pode ser encerrada sem"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-6",
+  "variant": "1",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a clareza dos critérios na Dominância marcante em 3º lugar, delegue a apresentação de uma ressalva com critérios explícitos. Em 30 dias, observe a clareza dos critérios nas situações de reunião acompanhadas no contexto da Dominância marcante em 3º lugar.",
+  "grams": [
+   ", observe a clareza dos critérios",
+   "a clareza dos critérios na dominância",
+   "a clareza dos critérios nas situações"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-6",
+  "variant": "2",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância marcante em 3º lugar, o ajuste esperado pode permanecer indefinido se a autonomia combinada não for verificada.",
+  "grams": [
+   "3º lugar, o ajuste esperado pode",
+   "a autonomia combinada não for verificada.",
+   "ajuste esperado pode permanecer indefinido se"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-6",
+  "variant": "2",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a autonomia combinada na Dominância marcante em 3º lugar, delegue a solicitação de uma correção com critérios explícitos. Em 30 dias, observe a autonomia combinada nas situações de feedback acompanhadas no contexto da Dominância marcante em 3º lugar.",
+  "grams": [
+   ", observe a autonomia combinada nas",
+   "a autonomia combinada nas situações de",
+   "acompanhadas no contexto da dominância marcante"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-6",
+  "variant": "3",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância marcante em 3º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
+  "grams": [
+   "3º lugar, uma condição importante pode",
+   "a expressão dos limites não for",
+   "acordo se a expressão dos limites"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-6",
+  "variant": "3",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a expressão dos limites na Dominância marcante em 3º lugar, delegue a defesa de uma necessidade operacional com critérios explícitos. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância marcante em 3º lugar.",
+  "grams": [
+   ", observe a expressão dos limites",
+   "a defesa de uma necessidade operacional",
+   "a expressão dos limites na dominância"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-6",
+  "variant": "4",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância marcante em 3º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
+  "grams": [
+   "3º lugar, a troca pode acumular",
+   "a responsabilidade pelo encaminhamento não for",
+   "a troca pode acumular compromissos incompatíveis"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "3-6",
+  "variant": "4",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a responsabilidade pelo encaminhamento na Dominância marcante em 3º lugar, delegue a definição do trabalho a interromper com critérios explícitos. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância marcante em 3º lugar.",
+  "grams": [
+   ", observe a responsabilidade pelo encaminhamento",
+   "a definição do trabalho a interromper",
+   "a interromper com critérios explícitos. ,"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-1",
+  "variant": "3",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância quase ausente em 4º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a expressão dos limites não for verificada.",
+  "grams": [
+   "a decisão pode ser encerrada sem",
+   "a expressão dos limites não for",
+   "da dominância quase ausente em 4º"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-1",
+  "variant": "3",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a expressão dos limites na Dominância quase ausente em 4º lugar, ofereça apoio e ensaie a apresentação de uma ressalva. Em 30 dias, observe a expressão dos limites nas situações de reunião acompanhadas no contexto da Dominância quase ausente em 4º lugar.",
+  "grams": [
+   ", observe a expressão dos limites",
+   "4º lugar, ofereça apoio e ensaie",
+   "a apresentação de uma ressalva. ,"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-1",
+  "variant": "4",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância quase ausente em 4º lugar, o ajuste esperado pode permanecer indefinido se a responsabilidade pelo encaminhamento não for verificada.",
+  "grams": [
+   "a responsabilidade pelo encaminhamento não for",
+   "ajuste esperado pode permanecer indefinido se",
+   "da dominância quase ausente em 4º"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-1",
+  "variant": "4",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a responsabilidade pelo encaminhamento na Dominância quase ausente em 4º lugar, ofereça apoio e ensaie a solicitação de uma correção. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de feedback acompanhadas no contexto da Dominância quase ausente em 4º lugar.",
+  "grams": [
+   ", observe a responsabilidade pelo encaminhamento",
+   "4º lugar, ofereça apoio e ensaie",
+   "a responsabilidade pelo encaminhamento na dominância"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-2",
+  "variant": "3",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância discreta em 4º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
+  "grams": [
+   "a expressão dos limites não for",
+   "acordo se a expressão dos limites",
+   "condição importante pode ficar fora do"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-2",
+  "variant": "3",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a expressão dos limites na Dominância discreta em 4º lugar, ofereça apoio e ensaie a defesa de uma necessidade operacional. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância discreta em 4º lugar.",
+  "grams": [
+   ", observe a expressão dos limites",
+   "4º lugar, ofereça apoio e ensaie",
+   "a defesa de uma necessidade operacional."
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-2",
+  "variant": "4",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância discreta em 4º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
+  "grams": [
+   "a responsabilidade pelo encaminhamento não for",
+   "a troca pode acumular compromissos incompatíveis",
+   "acumular compromissos incompatíveis se a responsabilidade"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-2",
+  "variant": "4",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a responsabilidade pelo encaminhamento na Dominância discreta em 4º lugar, ofereça apoio e ensaie a definição do trabalho a interromper. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância discreta em 4º lugar.",
+  "grams": [
+   ", observe a responsabilidade pelo encaminhamento",
+   "4º lugar, ofereça apoio e ensaie",
+   "a definição do trabalho a interromper."
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-3",
+  "variant": "1",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância moderada-baixa em 4º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a clareza dos critérios não for verificada.",
+  "grams": [
+   "a clareza dos critérios não for",
+   "a decisão pode ser encerrada sem",
+   "clareza dos critérios não for verificada."
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-3",
+  "variant": "1",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a clareza dos critérios na Dominância moderada-baixa em 4º lugar, ofereça apoio e ensaie a apresentação de uma ressalva. Em 30 dias, observe a clareza dos critérios nas situações de reunião acompanhadas no contexto da Dominância moderada-baixa em 4º lugar.",
+  "grams": [
+   ", observe a clareza dos critérios",
+   "4º lugar, ofereça apoio e ensaie",
+   "a apresentação de uma ressalva. ,"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-3",
+  "variant": "2",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância moderada-baixa em 4º lugar, o ajuste esperado pode permanecer indefinido se a autonomia combinada não for verificada.",
+  "grams": [
+   "a autonomia combinada não for verificada.",
+   "ajuste esperado pode permanecer indefinido se",
+   "da dominância moderada-baixa em 4º lugar,"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-3",
+  "variant": "2",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a autonomia combinada na Dominância moderada-baixa em 4º lugar, ofereça apoio e ensaie a solicitação de uma correção. Em 30 dias, observe a autonomia combinada nas situações de feedback acompanhadas no contexto da Dominância moderada-baixa em 4º lugar.",
+  "grams": [
+   ", observe a autonomia combinada nas",
+   "4º lugar, ofereça apoio e ensaie",
+   "a autonomia combinada nas situações de"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-3",
+  "variant": "3",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância moderada-baixa em 4º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
+  "grams": [
+   "a expressão dos limites não for",
+   "acordo se a expressão dos limites",
+   "condição importante pode ficar fora do"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-3",
+  "variant": "3",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a expressão dos limites na Dominância moderada-baixa em 4º lugar, ofereça apoio e ensaie a defesa de uma necessidade operacional. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância moderada-baixa em 4º lugar.",
+  "grams": [
+   ", observe a expressão dos limites",
+   "4º lugar, ofereça apoio e ensaie",
+   "a defesa de uma necessidade operacional."
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-3",
+  "variant": "4",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância moderada-baixa em 4º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
+  "grams": [
+   "a responsabilidade pelo encaminhamento não for",
+   "a troca pode acumular compromissos incompatíveis",
+   "acumular compromissos incompatíveis se a responsabilidade"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-3",
+  "variant": "4",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para desenvolver a responsabilidade pelo encaminhamento na Dominância moderada-baixa em 4º lugar, ofereça apoio e ensaie a definição do trabalho a interromper. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância moderada-baixa em 4º lugar.",
+  "grams": [
+   ", observe a responsabilidade pelo encaminhamento",
+   "4º lugar, ofereça apoio e ensaie",
+   "a definição do trabalho a interromper."
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-4",
+  "variant": "1",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância equilibrada em 4º lugar, a decisão pode ser encerrada sem conhecer uma restrição se a clareza dos critérios não for verificada.",
+  "grams": [
+   "a clareza dos critérios não for",
+   "a decisão pode ser encerrada sem",
+   "clareza dos critérios não for verificada."
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-4",
+  "variant": "1",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a clareza dos critérios na Dominância equilibrada em 4º lugar, delegue a apresentação de uma ressalva com critérios explícitos. Em 30 dias, observe a clareza dos critérios nas situações de reunião acompanhadas no contexto da Dominância equilibrada em 4º lugar.",
+  "grams": [
+   ", observe a clareza dos critérios",
+   "a clareza dos critérios na dominância",
+   "a clareza dos critérios nas situações"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-4",
+  "variant": "2",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância equilibrada em 4º lugar, o ajuste esperado pode permanecer indefinido se a autonomia combinada não for verificada.",
+  "grams": [
+   "a autonomia combinada não for verificada.",
+   "ajuste esperado pode permanecer indefinido se",
+   "da dominância equilibrada em 4º lugar,"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-4",
+  "variant": "2",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a autonomia combinada na Dominância equilibrada em 4º lugar, delegue a solicitação de uma correção com critérios explícitos. Em 30 dias, observe a autonomia combinada nas situações de feedback acompanhadas no contexto da Dominância equilibrada em 4º lugar.",
+  "grams": [
+   ", observe a autonomia combinada nas",
+   "a autonomia combinada nas situações de",
+   "acompanhadas no contexto da dominância equilibrada"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-4",
+  "variant": "3",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância equilibrada em 4º lugar, uma condição importante pode ficar fora do acordo se a expressão dos limites não for verificada.",
+  "grams": [
+   "a expressão dos limites não for",
+   "acordo se a expressão dos limites",
+   "condição importante pode ficar fora do"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-4",
+  "variant": "3",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a expressão dos limites na Dominância equilibrada em 4º lugar, delegue a defesa de uma necessidade operacional com critérios explícitos. Em 30 dias, observe a expressão dos limites nas situações de conflito acompanhadas no contexto da Dominância equilibrada em 4º lugar.",
+  "grams": [
+   ", observe a expressão dos limites",
+   "a defesa de uma necessidade operacional",
+   "a expressão dos limites na dominância"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-4",
+  "variant": "4",
+  "field": "atencao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Na gestão da Dominância equilibrada em 4º lugar, a troca pode acumular compromissos incompatíveis se a responsabilidade pelo encaminhamento não for verificada.",
+  "grams": [
+   "a responsabilidade pelo encaminhamento não for",
+   "a troca pode acumular compromissos incompatíveis",
+   "acumular compromissos incompatíveis se a responsabilidade"
+  ]
+ },
+ {
+  "factor": "D",
+  "report": "technical",
+  "key": "4-4",
+  "variant": "4",
+  "field": "acao",
+  "file": "technical-pos3-4.json",
+  "protected": false,
+  "text": "Para avaliar a responsabilidade pelo encaminhamento na Dominância equilibrada em 4º lugar, delegue a definição do trabalho a interromper com critérios explícitos. Em 30 dias, observe a responsabilidade pelo encaminhamento nas situações de mudança de prioridade acompanhadas no contexto da Dominância equilibrada em 4º lugar.",
+  "grams": [
+   ", observe a responsabilidade pelo encaminhamento",
+   "a definição do trabalho a interromper",
+   "a interromper com critérios explícitos. ,"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "1-7",
+  "variant": "1",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Reunião com continuidade principal — muito marcante",
+  "grams": [
+   "com continuidade principal — muito marcante"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "1-7",
+  "variant": "2",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Feedback com continuidade principal — muito marcante",
+  "grams": [
+   "com continuidade principal — muito marcante"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "1-7",
+  "variant": "3",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Prazo com continuidade principal — muito marcante",
+  "grams": [
+   "com continuidade principal — muito marcante"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "1-7",
+  "variant": "4",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Conflito com continuidade principal — muito marcante",
+  "grams": [
+   "com continuidade principal — muito marcante"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-1",
+  "variant": "1",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Delegação com continuidade de apoio — quase ausente",
+  "grams": [
+   "com continuidade de apoio — quase",
+   "continuidade de apoio — quase ausente",
+   "delegação com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-1",
+  "variant": "2",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Negociação com continuidade de apoio — quase ausente",
+  "grams": [
+   "com continuidade de apoio — quase",
+   "continuidade de apoio — quase ausente",
+   "negociação com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-1",
+  "variant": "3",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Mudança de prioridade com continuidade de apoio — quase ausente",
+  "grams": [
+   "com continuidade de apoio — quase",
+   "continuidade de apoio — quase ausente",
+   "de prioridade com continuidade de apoio"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-1",
+  "variant": "4",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Integração de colega com continuidade de apoio — quase ausente",
+  "grams": [
+   "colega com continuidade de apoio —",
+   "com continuidade de apoio — quase",
+   "continuidade de apoio — quase ausente"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-2",
+  "variant": "1",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Reunião com continuidade de apoio — discreta",
+  "grams": [
+   "com continuidade de apoio — discreta",
+   "reunião com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-2",
+  "variant": "2",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Feedback com continuidade de apoio — discreta",
+  "grams": [
+   "com continuidade de apoio — discreta",
+   "feedback com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-2",
+  "variant": "3",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Prazo com continuidade de apoio — discreta",
+  "grams": [
+   "com continuidade de apoio — discreta",
+   "prazo com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-2",
+  "variant": "4",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Conflito com continuidade de apoio — discreta",
+  "grams": [
+   "com continuidade de apoio — discreta",
+   "conflito com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-3",
+  "variant": "1",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Delegação com continuidade de apoio — moderada-baixa",
+  "grams": [
+   "com continuidade de apoio — moderada-baixa",
+   "delegação com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-3",
+  "variant": "2",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Negociação com continuidade de apoio — moderada-baixa",
+  "grams": [
+   "com continuidade de apoio — moderada-baixa",
+   "negociação com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-3",
+  "variant": "3",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Mudança de prioridade com continuidade de apoio — moderada-baixa",
+  "grams": [
+   "com continuidade de apoio — moderada-baixa",
+   "de prioridade com continuidade de apoio",
+   "mudança de prioridade com continuidade de"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-3",
+  "variant": "4",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Integração de colega com continuidade de apoio — moderada-baixa",
+  "grams": [
+   "colega com continuidade de apoio —",
+   "com continuidade de apoio — moderada-baixa",
+   "de colega com continuidade de apoio"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-4",
+  "variant": "1",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Reunião com continuidade de apoio — equilibrada",
+  "grams": [
+   "com continuidade de apoio — equilibrada",
+   "reunião com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-4",
+  "variant": "2",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Feedback com continuidade de apoio — equilibrada",
+  "grams": [
+   "com continuidade de apoio — equilibrada",
+   "feedback com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-4",
+  "variant": "3",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Prazo com continuidade de apoio — equilibrada",
+  "grams": [
+   "com continuidade de apoio — equilibrada",
+   "prazo com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-4",
+  "variant": "4",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Conflito com continuidade de apoio — equilibrada",
+  "grams": [
+   "com continuidade de apoio — equilibrada",
+   "conflito com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-5",
+  "variant": "1",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Delegação com continuidade de apoio — presente",
+  "grams": [
+   "com continuidade de apoio — presente",
+   "delegação com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-5",
+  "variant": "2",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Negociação com continuidade de apoio — presente",
+  "grams": [
+   "com continuidade de apoio — presente",
+   "negociação com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-5",
+  "variant": "3",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Mudança de prioridade com continuidade de apoio — presente",
+  "grams": [
+   "com continuidade de apoio — presente",
+   "de prioridade com continuidade de apoio",
+   "mudança de prioridade com continuidade de"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-5",
+  "variant": "4",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Integração de colega com continuidade de apoio — presente",
+  "grams": [
+   "colega com continuidade de apoio —",
+   "com continuidade de apoio — presente",
+   "de colega com continuidade de apoio"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-6",
+  "variant": "1",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Reunião com continuidade de apoio — marcante",
+  "grams": [
+   "com continuidade de apoio — marcante",
+   "reunião com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-6",
+  "variant": "2",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Feedback com continuidade de apoio — marcante",
+  "grams": [
+   "com continuidade de apoio — marcante",
+   "feedback com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-6",
+  "variant": "3",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Prazo com continuidade de apoio — marcante",
+  "grams": [
+   "com continuidade de apoio — marcante",
+   "prazo com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-6",
+  "variant": "4",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Conflito com continuidade de apoio — marcante",
+  "grams": [
+   "com continuidade de apoio — marcante",
+   "conflito com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-7",
+  "variant": "1",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Delegação com continuidade de apoio — muito marcante",
+  "grams": [
+   "com continuidade de apoio — muito",
+   "continuidade de apoio — muito marcante",
+   "delegação com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-7",
+  "variant": "2",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Negociação com continuidade de apoio — muito marcante",
+  "grams": [
+   "com continuidade de apoio — muito",
+   "continuidade de apoio — muito marcante",
+   "negociação com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-7",
+  "variant": "3",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Mudança de prioridade com continuidade de apoio — muito marcante",
+  "grams": [
+   "com continuidade de apoio — muito",
+   "continuidade de apoio — muito marcante",
+   "de prioridade com continuidade de apoio"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-7",
+  "variant": "4",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Integração de colega com continuidade de apoio — muito marcante",
+  "grams": [
+   "colega com continuidade de apoio —",
+   "com continuidade de apoio — muito",
+   "continuidade de apoio — muito marcante"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-8",
+  "variant": "1",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Reunião com continuidade de apoio — dominante",
+  "grams": [
+   "com continuidade de apoio — dominante",
+   "reunião com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-8",
+  "variant": "2",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Feedback com continuidade de apoio — dominante",
+  "grams": [
+   "com continuidade de apoio — dominante",
+   "feedback com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-8",
+  "variant": "3",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Prazo com continuidade de apoio — dominante",
+  "grams": [
+   "com continuidade de apoio — dominante",
+   "prazo com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "technical",
+  "key": "2-8",
+  "variant": "4",
+  "field": "titulo",
+  "file": "S-technical-pos1-2.json",
+  "protected": false,
+  "text": "Conflito com continuidade de apoio — dominante",
+  "grams": [
+   "com continuidade de apoio — dominante",
+   "conflito com continuidade de apoio —"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "premium",
+  "key": "1-5",
+  "variant": "3",
+  "field": "leitura",
+  "file": "S-premium-pos1-2.json",
+  "protected": false,
+  "text": "A Estabilidade presente favorece sua disponibilidade para apoiar a equipe. Na integração de um colega, você pode explicar a rotina com paciência e oferecer referências práticas.",
+  "grams": [
+   "integração de um colega, você pode",
+   "na integração de um colega, você"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "premium",
+  "key": "2-1",
+  "variant": "3",
+  "field": "leitura",
+  "file": "S-premium-pos1-2.json",
+  "protected": false,
+  "text": "A Estabilidade quase ausente pode tornar trabalhoso acompanhar o tempo de adaptação de outra pessoa. Na integração de um colega, você pode passar adiante antes de ele conseguir experimentar a rotina.",
+  "grams": [
+   "integração de um colega, você pode",
+   "na integração de um colega, você"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "premium",
+  "key": "2-3",
+  "variant": "3",
+  "field": "leitura",
+  "file": "S-premium-pos1-2.json",
+  "protected": false,
+  "text": "A Estabilidade moderada-baixa pode tornar variável sua paciência com a repetição. Na integração de um colega, você pode explicar bem uma vez e estranhar a necessidade de retomar o assunto.",
+  "grams": [
+   "integração de um colega, você pode",
+   "na integração de um colega, você"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "premium",
+  "key": "2-5",
+  "variant": "3",
+  "field": "leitura",
+  "file": "S-premium-pos1-2.json",
+  "protected": false,
+  "text": "A Estabilidade presente favorece sua disposição para acompanhar a adaptação de alguém. Na integração de um colega, você pode tornar a rotina mais compreensível com orientações consistentes.",
+  "grams": [
+   "integração de um colega, você pode",
+   "na integração de um colega, você"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "premium",
+  "key": "2-7",
+  "variant": "3",
+  "field": "leitura",
+  "file": "S-premium-pos1-2.json",
+  "protected": false,
+  "text": "A Estabilidade muito marcante torna seu apoio uma referência importante para quem chega. Na integração de um colega, você pode acompanhar tantas etapas que a pessoa passa a consultar você para tudo.",
+  "grams": [
+   "integração de um colega, você pode",
+   "na integração de um colega, você"
+  ]
+ },
+ {
+  "factor": "S",
+  "report": "premium",
+  "key": "3-5",
+  "variant": "4",
+  "field": "leitura",
+  "file": "S-premium-pos3-4.json",
+  "protected": false,
+  "text": "A Estabilidade presente em terceiro lugar pode favorecer uma presença tranquilizadora em períodos de adaptação. Na integração de um colega, você pode explicar os hábitos da equipe e se manter disponível para dúvidas sucessivas.",
+  "grams": [
+   "integração de um colega, você pode",
+   "na integração de um colega, você"
+  ]
+ },
+ {
+  "factor": "C",
+  "report": "premium",
+  "key": "2-3",
+  "variant": "3",
+  "field": "leitura",
+  "file": "C-premium-v3-v4.json",
+  "protected": false,
+  "text": "A Conformidade moderada-baixa oferece um apoio pontual ao seu fator principal. Ao delegar uma tarefa, você pode mencionar o padrão geral e deixar o detalhamento para quem vai executar.",
+  "grams": [
+   "ao delegar uma tarefa, você pode"
+  ]
+ },
+ {
+  "factor": "C",
+  "report": "premium",
+  "key": "3-1",
+  "variant": "3",
+  "field": "leitura",
+  "file": "C-premium-v3-v4.json",
+  "protected": false,
+  "text": "A Conformidade quase ausente fica em segundo plano na sua forma de trabalhar. Ao delegar uma tarefa, você pode concentrar o pedido na realização e não explorar as exigências de execução.",
+  "grams": [
+   "ao delegar uma tarefa, você pode"
+  ]
+ },
+ {
+  "factor": "C",
+  "report": "premium",
+  "key": "3-4",
+  "variant": "3",
+  "field": "leitura",
+  "file": "C-premium-v3-v4.json",
+  "protected": false,
+  "text": "A Conformidade equilibrada amplia seus recursos sem ocupar a direção principal. Ao delegar uma tarefa, você pode recorrer a um critério objetivo para explicar o resultado que espera.",
+  "grams": [
+   "ao delegar uma tarefa, você pode"
+  ]
+ },
+ {
+  "factor": "C",
+  "report": "premium",
+  "key": "4-4",
+  "variant": "3",
+  "field": "leitura",
+  "file": "C-premium-v3-v4.json",
+  "protected": false,
+  "text": "A Conformidade equilibrada está disponível, mesmo sendo menos acionada que os demais fatores. Ao delegar uma tarefa, você pode usar um padrão como apoio para explicar a qualidade esperada.",
+  "grams": [
+   "ao delegar uma tarefa, você pode"
+  ]
+ }
+]
