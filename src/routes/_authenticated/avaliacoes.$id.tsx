@@ -85,9 +85,6 @@ function DetalhePage() {
             texto: entry.text,
             cor: tones[index % tones.length] ?? "escuro" as const,
           }));
-        const planeTitles = (plane: "adapted" | "social") => modular?.planes[plane]
-          .map((entry) => `${factorName(entry.factor)}: ${entry.diagnostic.titulo}`)
-          .join("; ") ?? "";
         const paginas: RelatorioDados["paginas"] = {
           pontosFortes: {
             secao: "Seus pontos fortes",
@@ -236,7 +233,7 @@ function DetalhePage() {
               : [narrative.essence, narrative.situations?.work ?? narrative.communication],
             destaqueTitulo: modular ? "Entre os planos" : "Olhar de pessoas",
             destaqueTexto: modular?.leaderChange ?? editorial.dailyImpact,
-            resumo: modular ? `${planeTitles("adapted")}. ${modular.adaptation.text}` : editorial.dailySummary,
+            resumo: modular ? `${modular.planes.adapted.map((entry) => entry.text).join(" ")} ${modular.adaptation.text}` : editorial.dailySummary,
           },
           paginas,
         };
