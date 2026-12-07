@@ -114,28 +114,28 @@
       "label": "1º lugar — muito marcante",
       "variants": {
         "1": {
-          "titulo": "Reunião com continuidade principal — muito marcante",
+          "titulo": "Pauta de mudança avaliada com cautela",
           "leitura": "Quando uma reunião propõe mudar o trabalho, você tende a examinar com bastante cuidado o que será interrompido. A escuta pode ser longa, e a adesão costuma depender de preparação prévia.",
           "atencao": "Retomar todas as dúvidas a cada encontro pode manter uma mudança necessária em discussão, mesmo quando já há condições de começar.",
           "acao": "Envie antes da reunião o que muda e o que permanece. No encontro, separe impedimentos de desconfortos e encerre com uma decisão e a data do primeiro passo, reservando as demais dúvidas para a revisão.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Feedback com continuidade principal — muito marcante",
+          "titulo": "Ajuste incorporado passo a passo",
           "leitura": "Depois de um feedback, consolidar cada passo tende a ser muito importante antes de ampliar o ajuste. Há forte preferência por incorporar a orientação gradualmente, com tempo para firmar a nova prática.",
           "atencao": "Conceder tempo de adaptação sem delimitar avanços pode fazer o feedback terminar em acolhimento, mas sem alteração observável da prática.",
           "acao": "Divida o ajuste em dois comportamentos verificáveis e marque quando cada um deverá aparecer. Examine um exemplo real no primeiro retorno antes de ampliar a mudança.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Prazo com continuidade principal — muito marcante",
+          "titulo": "Marcos revistos antes de antecipar",
           "leitura": "A preferência por cadência previsível é muito acentuada. Se uma entrega mensal é antecipada, pode haver necessidade de reorganizar os marcos com cuidado antes de aceitar a compressão do cronograma.",
           "atencao": "A busca intensa por recompor toda a cadência pode consumir o intervalo que resta para atender ao prazo antecipado.",
           "acao": "Recalcule o cronograma com a equipe no dia da antecipação. Separe a entrega indispensável das partes adiáveis e confirme a primeira conclusão parcial em até dois dias úteis.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Conflito com continuidade principal — muito marcante",
+          "titulo": "Acordos anteriores como ponto de partida",
           "leitura": "A preservação da convivência mobiliza grande investimento de escuta. Num conflito sobre a divisão de turnos, há disposição para retomar os acordos anteriores e ouvir cada parte antes de apoiar uma alteração.",
           "atencao": "Retomar acordos antigos para preservar a convivência pode impedir a correção de uma divisão de turnos que deixou de ser sustentável.",
           "acao": "Apresente a cobertura necessária e as restrições de cada pessoa. Pactue uma escala de teste por uma semana e revise faltas de cobertura e trocas não previstas antes de confirmá-la.",
@@ -184,28 +184,28 @@
       "label": "2º lugar — quase ausente",
       "variants": {
         "1": {
-          "titulo": "Delegação com continuidade de apoio — quase ausente",
+          "titulo": "Lembretes para sustentar a rotina recebida",
           "leitura": "Ao receber uma tarefa recorrente delegada, você pode precisar de lembretes e retornos frequentes para sustentar a execução. A repetição da rotina talvez não se mantenha apenas com a orientação inicial.",
           "atencao": "Supor que uma tarefa recorrente seguirá sozinha pode deixar falhas de continuidade sem identificação até a entrega final.",
           "acao": "Ofereça um checklist curto para a tarefa e acompanhe as três primeiras ocorrências. Se houver omissões, pratique a etapa com a pessoa e combine como ela sinalizará a conclusão.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Negociação com continuidade de apoio — quase ausente",
+          "titulo": "Acordo revisado antes de encerrar a rodada",
           "leitura": "Se uma negociação exige várias rodadas, pode surgir vontade de concluir antes de examinar como o acordo será mantido. Um apoio explícito para revisar os compromissos pode ajudar a sustentar essa etapa.",
           "atencao": "A pressa em fechar pode deixar sem exame as condições necessárias para sustentar o compromisso depois da negociação.",
           "acao": "Antes de confirmar, ajude a conferir quem executará cada obrigação e quais recursos estarão disponíveis. Agende a primeira verificação de cumprimento já na saída da negociação.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Mudança de prioridade com continuidade de apoio — quase ausente",
+          "titulo": "Nova fila adotada com orientação explícita",
           "leitura": "Manter referências durante uma mudança pode depender de orientação explícita. Se o atendimento passa a usar uma nova fila de pedidos, a troca pode acontecer antes de combinar como serão concluídos os casos antigos.",
           "atencao": "Sem orientação para a passagem, casos da fila antiga podem ficar sem responsável quando a nova entra em funcionamento.",
           "acao": "Monte com a pessoa uma lista dos casos ainda abertos e atribua um destino a cada um. No encerramento do primeiro dia da nova fila, confira se algum caso ficou sem atendimento.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Integração de colega com continuidade de apoio — quase ausente",
+          "titulo": "Retorno combinado ao colega iniciante",
           "leitura": "A continuidade do apoio à aprendizagem pode exigir uma rotina combinada. Depois de apresentar o sistema a um colega, o retorno para conferir suas dificuldades pode não ocorrer sem um lembrete da liderança.",
           "atencao": "Considerar a apresentação inicial suficiente pode deixar o novo colega sem apoio nas primeiras dificuldades reais.",
           "acao": "Marque dois retornos breves na primeira semana e envie os convites antes de encerrar a apresentação. Em cada conversa, examine uma tarefa que o colega tentou executar e a dúvida que surgiu.",
@@ -219,28 +219,28 @@
       "label": "2º lugar — discreta",
       "variants": {
         "1": {
-          "titulo": "Reunião com continuidade de apoio — discreta",
+          "titulo": "Pauta curta para manter a escuta",
           "leitura": "Nas reuniões, a escuta pode acontecer em momentos breves, sem se manter durante toda a exploração das dificuldades. Uma pauta delimitada pode ajudar a ouvir antes de encaminhar.",
           "atencao": "Sem um espaço breve e definido para ouvir, dúvidas relevantes podem aparecer apenas depois que o encaminhamento já foi assumido.",
           "acao": "Reserve uma rodada curta de impedimentos antes de fechar a pauta. Peça a cada responsável que confirme o próximo passo e registre as dúvidas que exigem retorno fora do encontro.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Feedback com continuidade de apoio — discreta",
+          "titulo": "Pausa breve para assimilar a orientação",
           "leitura": "Responder ao feedback pode vir antes de uma pausa para assimilar a orientação. Conforme o contexto, um intervalo para retomar o exemplo pode favorecer uma escuta mais cuidadosa.",
           "atencao": "Uma resposta rápida ao feedback pode ser tomada como assimilação, embora a pessoa ainda não tenha examinado o exemplo apresentado.",
           "acao": "Apresente uma ocorrência por vez e dê tempo para a pessoa explicar o que entendeu. Combine uma tentativa do ajuste e retome seu resultado na próxima conversa individual.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Prazo com continuidade de apoio — discreta",
+          "titulo": "Pontos de controle na entrega semanal",
           "leitura": "A execução em etapas pode ser pouco regular sem pontos de acompanhamento. Numa entrega semanal, o avanço pode se concentrar perto do vencimento, deixando dúvidas de dependência para o último dia.",
           "atencao": "Concentrar o avanço no vencimento pode deixar pouco tempo para resolver dependências que só se tornam visíveis no último dia.",
           "acao": "Ajude a dividir a entrega semanal em um primeiro resultado e uma conclusão. Confira o resultado intermediário no meio da semana e encaminhe ali as dependências ainda abertas.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Conflito com continuidade de apoio — discreta",
+          "titulo": "Conversa delimitada sobre o uso da sala",
           "leitura": "Escutar um desacordo com paciência pode depender de uma conversa delimitada. Se colegas divergem sobre o uso de uma sala, pode haver ajuda pontual para ouvi-los, sem disponibilidade prolongada para retomar a discussão.",
           "atencao": "Uma escuta pontual pode encerrar a disputa pela sala sem resolver a necessidade de uso que voltará a provocar atrito.",
           "acao": "Delimite uma conversa para identificar horários e finalidade de uso de cada parte. Registre uma reserva experimental e confira, após a próxima disputa de horário, se a regra foi suficiente.",
@@ -254,28 +254,28 @@
       "label": "2º lugar — moderada-baixa",
       "variants": {
         "1": {
-          "titulo": "Delegação com continuidade de apoio — moderada-baixa",
+          "titulo": "Rotina delegada entre blocos de atenção",
           "leitura": "Uma rotina delegada pode receber atenção em blocos intensos e perder acompanhamento quando outras entregas se acumulam. Há alguma constância disponível, mas sua sustentação pode variar com a carga de trabalho.",
           "atencao": "Uma boa resposta inicial pode levar a liderança a retirar o acompanhamento antes de verificar se a rotina se sustenta nos períodos mais carregados.",
           "acao": "Combine uma checagem breve após o primeiro ciclo e outra na semana de maior demanda. Compare tarefas concluídas e pendências nas duas ocasiões antes de reduzir os retornos.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Negociação com continuidade de apoio — moderada-baixa",
+          "titulo": "Termos imediatos e compromissos futuros",
           "leitura": "Ao negociar, você pode se concentrar primeiro nos termos imediatos e só depois considerar os compromissos futuros. A preocupação com a continuidade pode aparecer, embora nem sempre conduza o fechamento.",
           "atencao": "A atenção aos termos imediatos pode deixar obrigações futuras pouco examinadas, sobretudo se a negociação terminar assim que o valor for definido.",
           "acao": "Acrescente ao fechamento uma revisão das obrigações do primeiro mês. Peça que cada parte indique um possível impedimento e registre a condição que exigirá renegociação.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Mudança de prioridade com continuidade de apoio — moderada-baixa",
+          "titulo": "Registro da etapa ao trocar a encomenda",
           "leitura": "A atenção à continuidade pode oscilar quando vários pedidos chegam juntos. Ao trocar a prioridade de uma encomenda, pode ser necessário registrar a etapa interrompida para não perder sua retomada entre outras demandas.",
           "atencao": "Trocar a prioridade sem registrar a interrupção pode tornar difícil retomar a encomenda e gerar trabalho duplicado.",
           "acao": "Ajude a registrar a última etapa concluída, o próximo passo e a data de retomada antes da troca. Na retomada, use esse registro para conferir se foi necessário refazer alguma atividade.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Integração de colega com continuidade de apoio — moderada-baixa",
+          "titulo": "Encontros fixos na primeira semana do colega",
           "leitura": "O apoio a quem aprende pode ser mais acessível com encontros definidos. Durante a primeira semana de um colega, a ajuda pode ocorrer nas tarefas mais visíveis e se reduzir quando aumentam as próprias entregas.",
           "atencao": "A ajuda disponível no início pode diminuir quando crescem as próprias entregas, deixando dúvidas do colega sem resposta.",
           "acao": "Reserve dois horários de apoio na semana e indique uma referência alternativa para os intervalos. No segundo encontro, confira quais dúvidas permaneceram abertas e ajuste a disponibilidade combinada.",
@@ -289,28 +289,28 @@
       "label": "2º lugar — equilibrada",
       "variants": {
         "1": {
-          "titulo": "Reunião com continuidade de apoio — equilibrada",
+          "titulo": "Relatos aprofundados conforme o tempo",
           "leitura": "O tempo disponível na reunião pode orientar quanto aprofundar cada relato. Há espaço para escutar com paciência e manter o fio dos encaminhamentos, ajustando o ritmo à necessidade da pauta.",
           "atencao": "Manter o mesmo tempo de fala para todos os temas pode consumir o encontro sem distinguir relatos informativos de decisões urgentes.",
           "acao": "Classifique a pauta entre informe, consulta e decisão. Dê a cada decisão um horário de fechamento e encaminhe relatos adicionais para um retorno com os envolvidos.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Feedback com continuidade de apoio — equilibrada",
+          "titulo": "Intervalo razoável para aplicar o ajuste",
           "leitura": "Em uma conversa de feedback, você tende a ouvir com atenção e buscar um intervalo razoável para aplicar o ajuste. A paciência pode ajudar a receber a orientação sem afastar a necessidade de colocá-la em prática.",
           "atencao": "Conceder um prazo habitual para todo ajuste pode ignorar tanto uma correção simples quanto uma mudança que exige prática acompanhada.",
           "acao": "Pergunte qual parte do ajuste pode começar hoje e qual requer apoio. Combine a revisão de um exemplo de cada parte em datas compatíveis com sua execução.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Prazo com continuidade de apoio — equilibrada",
+          "titulo": "Cadência adaptável em três etapas",
           "leitura": "A cadência de execução pode ser ajustada sem abandonar os compromissos. Ao planejar uma entrega em três etapas, há recurso para acompanhar o avanço e rever a sequência quando uma dependência muda.",
           "atencao": "Tratar a sequência planejada como compromisso imutável pode manter uma etapa bloqueada enquanto outra já poderia avançar.",
           "acao": "Quando uma dependência mudar, reveja as três etapas com o responsável. Registre a nova ordem e confirme, na próxima entrega parcial, se o bloqueio deixou de reter o restante do trabalho.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Conflito com continuidade de apoio — equilibrada",
+          "titulo": "Solução sustentada em meio à divergência de escala",
           "leitura": "A escuta pode sustentar uma solução sem exigir que o desacordo termine imediatamente. Num conflito sobre uma escala, há espaço para compreender as limitações e combinar um teste de divisão de horários.",
           "atencao": "Um teste de escala sem critérios de revisão pode virar arranjo permanente mesmo deixando necessidades sem cobertura.",
           "acao": "Defina com as partes a duração do teste e quais horários precisam permanecer cobertos. Ao final, compare lacunas de atendimento e trocas adicionais antes de decidir pela continuidade.",
@@ -324,28 +324,28 @@
       "label": "2º lugar — presente",
       "variants": {
         "1": {
-          "titulo": "Delegação com continuidade de apoio — presente",
+          "titulo": "Acompanhamento regular da rotina recebida",
           "leitura": "Quem delega uma rotina pode encontrar em você um acompanhamento consistente das etapas combinadas. A manutenção dos compromissos tende a dar regularidade à execução.",
           "atencao": "A execução regular pode atrair sucessivas tarefas de sustentação até que a pessoa se torne responsável informal por toda a rotina.",
           "acao": "Mapeie as atividades de apoio já assumidas antes de delegar outra. Para incluir uma nova responsabilidade, redistribua uma das atuais e registre quem passa a responder por ela.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Negociação com continuidade de apoio — presente",
+          "titulo": "Sustentabilidade do combinado em pauta",
           "leitura": "A negociação tende a incluir uma pergunta importante: será possível cumprir o combinado ao longo do tempo? Condições previsíveis e compromissos sustentáveis costumam receber atenção na escolha.",
           "atencao": "Valorizar compromissos duradouros pode favorecer promessas adicionais sem avaliar a capacidade de atendê-las durante toda a vigência.",
           "acao": "Peça uma estimativa de esforço para cada obrigação recorrente antes do aceite. Inclua no acordo um limite de demanda e o procedimento para negociar o que o ultrapassar.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Mudança de prioridade com continuidade de apoio — presente",
+          "titulo": "Transição explicada diante do pedido urgente",
           "leitura": "A continuidade ajuda a tornar uma transição mais compreensível para a equipe. Quando uma tarefa é substituída por um pedido urgente, tende a haver cuidado em explicar o que fica suspenso e quando será retomado.",
           "atencao": "Explicar a suspensão com cuidado não impede que a equipe tente manter a tarefa anterior em paralelo ao pedido urgente.",
           "acao": "Comunique o que fica suspenso, quem será avisado e qual evento autoriza a retomada. No dia seguinte, verifique se as cobranças da tarefa interrompida foram de fato retiradas.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Integração de colega com continuidade de apoio — presente",
+          "titulo": "Primeira entrega do colega acompanhada de perto",
           "leitura": "A disponibilidade para apoiar a aprendizagem aparece de forma consistente. Ao acompanhar a primeira entrega de um colega, há disposição para esclarecer dúvidas e voltar ao assunto depois da execução.",
           "atencao": "A disponibilidade consistente pode transformar dúvidas de aprendizagem em pedidos de execução que deveriam ficar com o novo colega.",
           "acao": "Na primeira entrega, responda às dúvidas sem assumir a tarefa. Peça ao colega que apresente a solução tentada e usem o retorno posterior para identificar o que já pode seguir sem ajuda.",
@@ -359,28 +359,28 @@
       "label": "2º lugar — marcante",
       "variants": {
         "1": {
-          "titulo": "Reunião com continuidade de apoio — marcante",
+          "titulo": "Fluxo conhecido defendido diante de propostas",
           "leitura": "Antes de apoiar novas propostas em reunião, você tende a defender com firmeza o fluxo conhecido. A escuta paciente permanece disponível, acompanhada de forte preocupação com a continuidade do trabalho.",
           "atencao": "A defesa persistente do fluxo conhecido pode fazer novas propostas serem descartadas antes de seus benefícios operacionais serem examinados.",
           "acao": "Escolha uma proposta de alteração e compare-a com o fluxo atual usando tempo de execução e retrabalho. Autorize um teste delimitado e leve os resultados à reunião seguinte.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Feedback com continuidade de apoio — marcante",
+          "titulo": "Orientação examinada antes de virar prática",
           "leitura": "Orientações de feedback tendem a ser examinadas com bastante cuidado antes de se converterem em outra prática. A mudança costuma avançar gradualmente, com acompanhamento para consolidar o ajuste.",
           "atencao": "A assimilação cuidadosa pode virar adiamento se o acompanhamento revisar apenas a compreensão, sem examinar mudanças de prática.",
           "acao": "Peça um exemplo recente do comportamento discutido e escolha uma alteração para a próxima ocorrência. No retorno, compare o que foi feito com o combinado e trate o obstáculo específico encontrado.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Prazo com continuidade de apoio — marcante",
+          "titulo": "Blocos regulares sob prazo apertado",
           "leitura": "A constância tem força expressiva no cumprimento de compromissos. Sob um prazo apertado, há tendência a manter blocos de trabalho regulares e evitar alterações que fragmentem a execução.",
           "atencao": "Proteger blocos regulares de trabalho pode manter a execução organizada, mas atrasar uma dependência que exige resposta fora da sequência.",
           "acao": "Identifique as solicitações externas que não podem esperar o fim do bloco. Defina um canal para essas exceções e confira, no fechamento da entrega, se alguma espera comprometeu o prazo de outra pessoa.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Conflito com continuidade de apoio — marcante",
+          "titulo": "Insistência paciente na passagem de pedidos",
           "leitura": "A cooperação recebe suporte paciente mesmo quando a tensão se prolonga. Se duas áreas discordam sobre a passagem de pedidos, pode haver insistência em ouvir os impactos e preservar um canal de conversa.",
           "atencao": "Sustentar o diálogo por muito tempo pode conservar o canal de conversa sem resolver onde começa e termina a responsabilidade de cada área.",
           "acao": "Desenhe a passagem de um pedido real entre as duas áreas. Marque o ponto de transferência, quem aceita o recebimento e como tratar recusas; revisem os três pedidos seguintes para testar o combinado.",
@@ -394,28 +394,28 @@
       "label": "2º lugar — muito marcante",
       "variants": {
         "1": {
-          "titulo": "Delegação com continuidade de apoio — muito marcante",
+          "titulo": "Preparação extensa para alterar a rotina transferida",
           "leitura": "Mudar a execução de uma rotina delegada pode exigir bastante preparação, mesmo quando a responsabilidade já foi transferida. A necessidade de manter uma cadência conhecida continua muito forte.",
           "atencao": "Preparar cada alteração em detalhe pode deixar a pessoa delegada aguardando autorização mesmo quando o trabalho já exige outro caminho.",
           "acao": "Defina uma mudança limitada que a pessoa poderá executar sem nova aprovação. Combine a primeira aplicação e revise o resultado nessa data, em vez de reabrir toda a preparação.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Negociação com continuidade de apoio — muito marcante",
+          "titulo": "Análise prolongada de condições novas",
           "leitura": "Propostas que alteram condições habituais podem prolongar sua análise da negociação. A preferência acentuada por compromissos estáveis tende a pedir tempo para examinar como preservar a continuidade.",
           "atencao": "A necessidade acentuada de examinar condições novas pode prolongar rodadas até perder a oportunidade de rever um acordo inadequado.",
           "acao": "Separe a proposta em condições preservadas e condições alteradas. Dê prazo para esclarecer os impactos das alterações e feche a decisão com base nas pendências impeditivas, não na ausência de desconforto.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Mudança de prioridade com continuidade de apoio — muito marcante",
+          "titulo": "Segurança buscada quando a semana é reprogramada",
           "leitura": "Mudanças bruscas podem despertar forte necessidade de segurança sobre a transição. Quando um novo pedido substitui a programação da semana, pode haver busca de responsáveis, etapas de passagem e garantias para as entregas interrompidas.",
           "atencao": "Buscar garantias para todas as entregas interrompidas pode atrasar a nova programação e deixar a equipe dividida entre duas prioridades.",
           "acao": "Escolha quais compromissos exigem uma passagem formal e quais podem ser suspensos com aviso. Registre responsáveis e datas de retomada e libere a equipe da programação anterior no momento combinado.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Integração de colega com continuidade de apoio — muito marcante",
+          "titulo": "Proximidade mantida na transferência de função",
           "leitura": "O acompanhamento próximo é um recurso muito valorizado na adaptação de colegas. Na transferência de alguém para uma nova função, há tendência a manter demonstrações e retornos frequentes antes de reduzir o apoio.",
           "atencao": "O acompanhamento muito próximo pode postergar a transferência efetiva para a nova função, mesmo quando já há capacidade para atuar.",
           "acao": "Escolha uma responsabilidade da nova função para assumir sem demonstração prévia adicional. Mantenha um retorno após a primeira execução e reduza as intervenções conforme os critérios de qualidade forem atendidos.",
@@ -429,28 +429,28 @@
       "label": "2º lugar — dominante",
       "variants": {
         "1": {
-          "titulo": "Reunião com continuidade de apoio — dominante",
+          "titulo": "Garantias sobre o que segue funcionando",
           "leitura": "Uma reunião que altera a rotina pode mobilizar uma necessidade excepcionalmente forte de segurança sobre o que continuará funcionando. Romper o padrão conhecido tende a ser especialmente exigente, mesmo com os motivos da mudança esclarecidos.",
           "atencao": "Uma necessidade excepcionalmente forte de previsibilidade pode levar a reunião a reabrir a mudança sucessivamente, sem autorizar sua execução.",
           "acao": "Apresente por escrito a rotina que deixará de valer e as referências que serão mantidas. Feche a reunião com data de entrada em vigor, responsável pelo apoio e um encontro de revisão que não condicione o início da mudança.",
           "status": "rascunho"
         },
         "2": {
-          "titulo": "Feedback com continuidade de apoio — dominante",
+          "titulo": "Rotina consolidada diante de troca imediata",
           "leitura": "A segurança e a continuidade constituem necessidades muito fortes na recepção de orientações. Quando o feedback pede substituir imediatamente uma rotina consolidada, pode haver resistência intensa e defesa do método conhecido até que a transição ofereça referências claras.",
           "atencao": "A defesa intensa do método conhecido pode impedir a aplicação de um feedback urgente, ainda que a orientação tenha sido compreendida.",
           "acao": "Demonstre por que a prática atual precisa cessar e ensaie a substituta em um caso real. Combine a última utilização do método anterior e acompanhe a primeira aplicação do novo, com apoio disponível para dificuldades específicas.",
           "status": "rascunho"
         },
         "3": {
-          "titulo": "Prazo com continuidade de apoio — dominante",
+          "titulo": "Sequência preservada sob etapas urgentes",
           "leitura": "A manutenção de uma sequência previsível recebe investimento muito elevado. Se uma entrega longa ganha etapas urgentes, pode haver resistência forte a desmontar a rotina e exigência de um plano claro para preservar os compromissos.",
           "atencao": "A necessidade muito elevada de proteger a sequência pode tornar inviável a inclusão de etapas urgentes sem uma renegociação explícita das demais entregas.",
           "acao": "Reconstrua o plano com as etapas urgentes e retire ou adie as que não cabem. Registre quais compromissos permanecem protegidos e confira diariamente, durante a transição, se o trabalho segue a sequência acordada.",
           "status": "rascunho"
         },
         "4": {
-          "titulo": "Conflito com continuidade de apoio — dominante",
+          "titulo": "Escala habitual defendida no conflito",
           "leitura": "A segurança das relações e dos acordos pesa fortemente na resposta a conflitos. Quando uma equipe contesta uma escala habitual, pode haver defesa intensa do combinado e necessidade de uma negociação paciente para aceitar a revisão.",
           "atencao": "A proteção intensa do acordo habitual pode fazer a contestação da escala parecer uma ameaça à relação e bloquear a discussão sobre sua viabilidade.",
           "acao": "Examine com as partes as restrições que a escala atual não atende. Construa uma alternativa com referências de cobertura preservadas, início definido e revisão após um ciclo completo, sem exigir concordância sobre o arranjo antigo.",
