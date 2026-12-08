@@ -159,18 +159,49 @@ function Capa({ c }: { c: Ctx }) {
 }
 
 /* ---------- Página 2: introdução ---------- */
+const PERFIS_RESUMO: Array<{ fator: Fator; descricao: string }> = [
+  { fator: "D", descricao: "foco em resultado, iniciativa e decisão." },
+  { fator: "I", descricao: "comunicação, entusiasmo e relacionamento." },
+  { fator: "S", descricao: "ritmo, paciência e constância." },
+  { fator: "C", descricao: "análise, precisão e qualidade." },
+];
+
 function Introducao({ c }: { c: Ctx }) {
   const t = c.dados.introducao;
   return (
     <Moldura n={2} foto={c.I("p02")} modo="fundo" c={c}>
-      <div style={{ position: "absolute", left: 56, top: 165, width: 480, maxHeight: H - 165 - 118, overflow: "hidden" }}>
-        <div style={eyebrow}>01 · Antes de olhar o resultado</div>
-        <h2 style={{ ...h2(C.preto, t.titulo), fontSize: titleSize(t.titulo, 64, 48) }}>{t.titulo}</h2>
-        {t.paragrafos.map((p, i) => (
-          <p key={i} style={{ fontSize: i === 0 ? 20 : 18, fontWeight: i === 0 ? 700 : 400, lineHeight: 1.45, margin: "22px 0 0" }}>{p}</p>
-        ))}
-        <div style={{ borderLeft: `5px solid ${C.vermelho}`, padding: "10px 0 10px 18px", margin: "34px 0", fontSize: 24, fontWeight: 700, lineHeight: 1.3 }}>“{t.citacao}”</div>
-        <div style={{ fontSize: 13, lineHeight: 1.5, color: "#374151" }}>{t.referencia}</div>
+      <div className="disc-intro-page" style={{ position: "absolute", left: 56, right: 56, top: 150, bottom: 110, display: "flex", flexDirection: "column" }}>
+        <section>
+          <div style={eyebrow}>01 · Antes de olhar o resultado</div>
+          <h2 style={{ ...h2(C.preto, "Os quatro perfis"), fontSize: 54 }}>Os quatro perfis</h2>
+          <p style={{ fontSize: 18, lineHeight: 1.45, margin: "16px 0 0" }}>Não existe perfil bom ou ruim. Este relatório mostra os quatro perfis de acordo com o grau obtido no resultado.</p>
+          <div className="disc-intro-profile-grid" style={{ display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gap: 12, marginTop: 20 }}>
+            {PERFIS_RESUMO.map(({ fator, descricao }) => (
+              <div key={fator} style={{ borderTop: `4px solid ${FATOR_COR[fator]}`, borderRadius: 8, background: "#FFFFFFE6", boxShadow: "0 2px 10px #00000012", padding: "12px 16px" }}>
+                <strong style={{ display: "block", fontSize: 18, lineHeight: 1.25, color: FATOR_COR[fator] }}>{FATOR_NOME[fator]}</strong>
+                <span style={{ display: "block", marginTop: 4, fontSize: 14, lineHeight: 1.4, color: "#374151" }}>{descricao}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section style={{ display: "grid", gridTemplateColumns: "1.1fr .9fr", gap: 28, marginTop: 22 }}>
+          <div>
+            <h2 style={{ ...h2(C.preto, t.titulo), fontSize: titleSize(t.titulo, 46, 40), margin: "0 0 10px" }}>{t.titulo}</h2>
+            {t.paragrafos.map((p, i) => (
+              <p key={i} style={{ fontSize: 16, fontWeight: i === 0 ? 700 : 400, lineHeight: 1.4, margin: "10px 0 0" }}>{p}</p>
+            ))}
+          </div>
+          <div>
+            <div style={{ borderLeft: `5px solid ${C.vermelho}`, padding: "10px 0 10px 18px", fontSize: 20, fontWeight: 700, lineHeight: 1.3 }}>“{t.citacao}”</div>
+            <div style={{ marginTop: 16, fontSize: 12, lineHeight: 1.5, color: "#374151" }}>{t.referencia}</div>
+          </div>
+        </section>
+
+        <div style={{ marginTop: "auto", paddingTop: 12, borderTop: "1px solid #9CA3AF", textAlign: "center", fontSize: 11, lineHeight: 1.5, color: "#4B5563" }}>
+          <div>Este material pertence à APAS Soluções e foi desenvolvido a partir da obra de William Moulton Marston.</div>
+          <div>© APAS Soluções. Todos os direitos reservados.</div>
+        </div>
       </div>
     </Moldura>
   );

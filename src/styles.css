@@ -3860,3 +3860,9 @@
   .tech-approved-report .tech-approved-page[data-page="9"] > main > .tech-info-box:last-child { margin-top:3mm; }
   .tech-approved-report .tech-final-principle { margin-top:6mm; }
 }
+
+/* Premium page 2: the profile summaries stack only on narrow screens. */
+@media screen and (max-width:700px) {
+  .disc-report-final .disc-intro-profile-grid { grid-template-columns:minmax(0,1fr)!important; }
+  .disc-report-final .disc-intro-page { overflow-y:auto; }
+}

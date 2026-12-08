@@ -29,12 +29,14 @@ function ApprovedPage({
   title,
   subtitle,
   children,
+  bottomCredit,
   dark = false,
 }: {
   number: number;
   title: string;
   subtitle?: string;
   children: ReactNode;
+  bottomCredit?: ReactNode;
   dark?: boolean;
 }) {
   return (
@@ -49,6 +51,7 @@ function ApprovedPage({
         {subtitle && <h2>{subtitle}</h2>}
         {children}
       </main>
+      {bottomCredit}
       <footer>
         <span>PESSOAS <b>|</b> ESTRATÉGIAS <b>|</b> RESULTADOS</span>
         <strong>{String(number).padStart(2, "0")}</strong>
@@ -194,7 +197,12 @@ export function DiscTechnicalReport({
     <article className="disc-technical-report tech-approved-report" aria-label={`Relatório Técnico DISC de ${assessment.candidate_name}`}>
       <CoverPage assessment={assessment} />
 
-      <ApprovedPage number={2} title="Sumário">
+      <ApprovedPage number={2} title="Sumário" bottomCredit={
+        <div style={{ position: "absolute", zIndex: 3, left: "12mm", right: "12mm", bottom: "20mm", paddingTop: "3mm", borderTop: "1px solid #ddd", textAlign: "center", fontSize: "calc(6.5 * var(--tech-type-step))", lineHeight: 1.4, color: "#555" }}>
+          <div>Material desenvolvido pela APAS Soluções, com base na obra de William Moulton Marston.</div>
+          <div>© APAS Soluções. Todos os direitos reservados.</div>
+        </div>
+      }>
         <div className="tech-summary-approved">
           {SUMMARY_SECTIONS.map(([item, page]) => (
             <div key={item}><b>{String(page).padStart(2, "0")}</b><span>{item}</span></div>
