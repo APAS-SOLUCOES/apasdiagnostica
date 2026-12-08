@@ -69,5 +69,5 @@ Evolução do projeto APAS DISC Profile para a plataforma **APAS DIAGNÓSTICA** 
 - [ ] Lote 1: trechos D e I (Premium e Técnico) — aguarda aprovação do lote
 - [ ] Lote 2: trechos S e C
 - [ ] Lote 3: pares 1º→2º, planos, índice de adaptação, troca de liderança
-- [ ] Concluir implantação dos 736 textos na prévia: padronização, compositor ativo, testes, três avaliações, PDFs 12/10 e reversão; sem publicar.
+- [x] Concluir implantação dos 736 textos na prévia: padronização, compositor ativo, testes, três avaliações, PDFs 12/10 e reversão; sem publicar.
 - [ ] Lote 1 em escrita: Premium Dominância (8 níveis) e Influência (níveis baixos) prontos; Técnico D/I e Premium I alto sendo reescritos (estavam repetitivos) → juntar em modular/parts, rodar testes, mostrar amostra D 31% × 48%

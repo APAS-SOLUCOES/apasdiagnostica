@@ -20,3 +20,5 @@
 - Data-driven DISC wording derives read-only signals in `src/lib/disc/profile-signals.ts` (8 intensity levels, gaps, blind spot, plane shifts, adaptation bands, leader change) and picks wording via `text-variant.ts` hashed by assessment id, so text varies with real percentages without touching scoring and stays stable per assessment.
 - Store unactivated factor × position × intensity editorial batches under `src/lib/disc/modular/drafts/`, outside the runtime glob; never reconstruct unavailable approved variants as if they were approved originals.
 - Keep Conformidade draft variant pairs in separate files and merge by diagnostic key only in coverage tests, so completing one pair cannot rewrite the other or activate drafts.
+
+- DISC narrative: `narrative-composer.ts` builds both reports from `modular/drafts/*` (factor × position × band, variant hashed by assessment id); `MODULAR_NARRATIVE_ENABLED` in `modular-library.ts` switches back to the legacy combination text, so reversal is one constant.
