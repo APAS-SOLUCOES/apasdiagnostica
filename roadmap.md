@@ -3,7 +3,7 @@
 Evolução do projeto APAS DISC Profile para a plataforma **APAS DIAGNÓSTICA** (diagnósticos empresariais, comportamentais e de pessoas). O módulo DISC existente é preservado como instrumento da plataforma.
 
 ## Em andamento
-- [ ] Adicionar os textos aprovados à página 2 do Premium e do Técnico, preservando o conteúdo existente e validando tela e PDFs A4 de 12/10 páginas somente na prévia; sem publicar.
+- [x] Adicionar os textos aprovados à página 2 do Premium e do Técnico, preservando o conteúdo existente; tela, celular e PDFs A4 de 12/10 páginas validados somente na prévia com avaliações de teste existentes, sem publicar.
 - [x] Limitar o primeiro nome a uma vez por seção do Técnico e remover o bloco “Como o perfil é definido” e seus helpers exclusivos; 59 testes, 12 combinações e avaliação DI autenticada com PDF de dez folhas A4 conferidos; Premium/individual e CSS intactos, sem publicar.
 - [x] Neutralizar pronomes fixos do Técnico em todas as fontes e perfis; 33 testes passaram e dois PDFs CD simulados autenticados conferidos (Premium 12/Técnico 10 A4), sem publicar.
 - [x] Aplicar oito ajustes editoriais globais Premium/Técnico do anexo: introdução genérica, resumo numérico rotulado, menos repetição, orientação explícita ao líder e experimentos em linhas; avaliação real autenticada e DI/ID/DS/IC/SC/CD simulados, 14 PDFs A4 12/10, 33 testes e prévia OK; arquivos protegidos intactos, sem publicação.
